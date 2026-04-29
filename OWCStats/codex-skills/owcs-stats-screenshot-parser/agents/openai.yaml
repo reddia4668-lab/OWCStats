@@ -1,7 +1,7 @@
 interface:
   display_name: "OWCS Stats Screenshot Parser"
-  short_description: "Parse OWCS stat screenshots into review files."
-  default_prompt: "Use $owcs-stats-screenshot-parser to turn these OWCS screenshots into a cross-checked match review file."
+  short_description: "Classify OWCS result/stat screenshots and update records."
+  default_prompt: "Use $owcs-stats-screenshot-parser to import these OWCS screenshots for the requested region, rename and file the images, cross-check them against the schedule, and update result/stat records."
 
 policy:
   allow_implicit_invocation: true

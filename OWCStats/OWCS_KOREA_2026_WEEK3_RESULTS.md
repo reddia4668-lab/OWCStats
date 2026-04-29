@@ -6,6 +6,73 @@ For schedule, match results, maps, bans, and MVP, this file uses the Overwatch L
 
 ## Week 3 Detailed Results
 
+### 2026-04-10 Match 1
+
+- team_1: ONSIDE GAMING
+- team_2: Cheeseburger
+- winner: ONSIDE GAMING
+- loser: Cheeseburger
+- series_score: 3:0
+- mvp: IRONY
+
+Maps:
+
+1. Oasis - ONSIDE GAMING win - score 2:0
+2. Aatlis - ONSIDE GAMING win - score 3:0
+3. Blizzard World - ONSIDE GAMING win - score 2:1
+
+Bans:
+
+1. Game 1 - initial ban: Cheeseburger Emre / follow-up ban: ONSIDE GAMING D.Va
+2. Game 2 - initial ban: ONSIDE GAMING Mauga / follow-up ban: Cheeseburger Tracer
+3. Game 3 - initial ban: Cheeseburger Kiriko / follow-up ban: ONSIDE GAMING Vendetta
+
+### 2026-04-10 Match 2
+
+- team_1: Team Falcons
+- team_2: Poker Face
+- winner: Team Falcons
+- loser: Poker Face
+- series_score: 3:0
+- mvp: Checkmate
+
+Maps:
+
+1. Oasis - Team Falcons win - score 2:0
+2. Numbani - Team Falcons win - score 6:5
+3. Aatlis - Team Falcons win - score 3:1
+
+Bans:
+
+1. Game 1 - initial ban: Team Falcons Jetpack Cat / follow-up ban: Poker Face D.Va
+2. Game 2 - initial ban: Poker Face Tracer / follow-up ban: Team Falcons Lifeweaver
+3. Game 3 - initial ban: Poker Face Orisa / follow-up ban: Team Falcons Vendetta
+
+### 2026-04-10 Match 3
+
+- team_1: T1
+- team_2: Crazy Raccoon
+- winner: T1
+- loser: Crazy Raccoon
+- series_score: 3:2
+- mvp: DONGHAK
+
+Maps:
+
+1. Oasis - Crazy Raccoon win - score 1:2
+2. Havana - Crazy Raccoon win - score 0:3
+3. Suravasa - T1 win - score 3:2
+4. Blizzard World - T1 win - score 2:1
+5. Aatlis - T1 win - score 3:1
+
+Bans:
+
+1. Game 1 - initial ban: Crazy Raccoon Lucio / follow-up ban: T1 Wrecking Ball
+2. Game 2 - initial ban: T1 Genji / follow-up ban: Crazy Raccoon Kiriko
+3. Game 3 - initial ban: T1 Kiriko / follow-up ban: Crazy Raccoon Tracer
+4. Game 4 - initial ban: Crazy Raccoon Ana / follow-up ban: T1 Winston
+5. Game 5 - initial ban: Crazy Raccoon Doomfist / follow-up ban: T1 Vendetta
+
 ### 2026-04-11 Match 1
 
 - team_1: New Era
@@ -138,5 +205,5 @@ Bans:
 
 ## Notes
 
-- This file currently contains the Week 3 Day 2 and Day 3 result popups supplied in review.
+- This file currently contains the Week 3 Day 1, Day 2, and Day 3 result popups supplied in review.
 - Ban order is recorded from the screenshot arrow direction: the side the arrow points toward is the initial ban, and the opposite side is the follow-up ban.

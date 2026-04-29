@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OWCS 2026 Global Player Stats Dashboard</title>
+  <style>
+    :root {
+      --bg: #071016;
+      --panel: #101923;
+      --panel-2: #152230;
+      --panel-3: #1b2b3c;
+      --line: #26384b;
+      --text: #edf5fb;
+      --muted: #a8b8c7;
+      --accent: #7dd3fc;
+      --good: #86efac;
+      --warn: #fde68a;
+      --bad: #fda4af;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #071016;
+      color: var(--text);
+    }
+    .page {
+      max-width: 1540px;
+      margin: 0 auto;
+      padding: 22px;
+    }
+    .hero, .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 16px 34px rgba(0,0,0,0.22);
+    }
+    .hero {
+      padding: 22px 24px;
+      margin-bottom: 16px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 18px;
+      align-items: end;
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(3, 108px);
+      gap: 8px;
+    }
+    .summary-card {
+      padding: 10px 12px;
+      background: var(--panel-2);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      text-align: right;
+    }
+    .summary-card b { display: block; font-size: 19px; }
+    .summary-card span { display: block; color: var(--muted); font-size: 11px; margin-top: 2px; }
+    .controls {
+      display: grid;
+      grid-template-columns: 250px 150px 150px 135px minmax(220px, 1fr) 130px 150px;
+      gap: 12px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .graph-controls {
+      display: grid;
+      grid-template-columns: 180px 180px 180px;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    label {
+      display: block;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--muted);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    select, input {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: var(--panel-2);
+      color: var(--text);
+      outline: none;
+      font-size: 14px;
+    }
+    .region-toggle {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .region-toggle label {
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 40px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel-2);
+      color: var(--text);
+      cursor: pointer;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .region-toggle input {
+      width: 15px;
+      height: 15px;
+      margin: 0;
+      accent-color: var(--accent);
+    }
+    .check-control {
+      min-height: 40px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel-2);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .check-control input {
+      width: 15px;
+      height: 15px;
+      margin: 0;
+      accent-color: var(--accent);
+    }
+    .main-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 390px;
+      gap: 16px;
+      align-items: start;
+    }
+    .panel {
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .panel h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+    }
+    .table-wrap {
+      overflow: auto;
+      max-height: 650px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 1120px;
+      font-size: 13px;
+    }
+    th, td {
+      padding: 9px 10px;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      text-align: right;
+      white-space: nowrap;
+    }
+    th {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      background: var(--panel-3);
+      color: var(--muted);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+    }
+    th:first-child, td:first-child,
+    th:nth-child(2), td:nth-child(2),
+    th:nth-child(3), td:nth-child(3),
+    th:nth-child(4), td:nth-child(4),
+    th:nth-child(5), td:nth-child(5) { text-align: left; }
+    tr:hover td { background: rgba(125,211,252,0.06); }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: rgba(125,211,252,0.12);
+      border: 1px solid rgba(125,211,252,0.22);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .role { color: var(--warn); font-weight: 800; }
+    .dup-tag {
+      display: inline-flex;
+      align-items: center;
+      margin-left: 6px;
+      padding: 2px 6px;
+      border-radius: 999px;
+      background: rgba(253,164,175,0.13);
+      border: 1px solid rgba(253,164,175,0.32);
+      color: var(--bad);
+      font-size: 10px;
+      font-weight: 900;
+      vertical-align: middle;
+    }
+    .muted { color: var(--muted); }
+    .player-btn {
+      width: 100%;
+      text-align: left;
+      padding: 9px 10px;
+      margin-bottom: 6px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: var(--panel-2);
+      color: var(--text);
+      cursor: pointer;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 8px;
+    }
+    .player-btn.active {
+      border-color: var(--accent);
+      background: rgba(125,211,252,0.13);
+    }
+    .player-name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-weight: 800;
+    }
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    .stat-card {
+      background: var(--panel-2);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px;
+    }
+    .stat-card h4 {
+      margin: 0 0 5px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .stat-card b {
+      font-size: 22px;
+    }
+    .role-board {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .role-column {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: rgba(255,255,255,0.02);
+    }
+    .role-column h3 {
+      margin: 0;
+      padding: 10px 12px;
+      background: var(--panel-3);
+      font-size: 14px;
+    }
+    .role-row {
+      display: grid;
+      grid-template-columns: 26px minmax(0, 1fr) auto;
+      gap: 8px;
+      padding: 8px 10px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      align-items: center;
+      font-size: 13px;
+    }
+    .role-row b {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .graph {
+      overflow: auto;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #09131c;
+    }
+    svg text {
+      fill: var(--muted);
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 12px;
+    }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      display: inline-block;
+    }
+    .empty {
+      padding: 18px;
+      color: var(--muted);
+      text-align: center;
+    }
+    @media (max-width: 1100px) {
+      .hero { grid-template-columns: 1fr; }
+      .summary { grid-template-columns: repeat(3, 1fr); }
+      .controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .main-grid { grid-template-columns: 1fr; }
+      .role-board { grid-template-columns: 1fr; }
+      .graph-controls { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .page { padding: 12px; }
+      .controls { grid-template-columns: 1fr; }
+      .summary { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <section class="hero">
+      <div>
+        <h1>OWCS 2026 Global Player Stats Dashboard</h1>
+        <p>KR, NA, EMEA 선수 스탯을 지역별로 선택해 비교합니다. 플레이 시간이 읽힌 게임만 분당 지표에 반영됩니다.</p>
+      </div>
+      <div class="summary" id="summaryCards"></div>
+    </section>
+
+    <section class="panel controls">
+      <div>
+        <label>Region</label>
+        <div class="region-toggle" id="regionToggle"></div>
+      </div>
+      <div>
+        <label for="startPeriod">Start</label>
+        <select id="startPeriod"></select>
+      </div>
+      <div>
+        <label for="endPeriod">End</label>
+        <select id="endPeriod"></select>
+      </div>
+      <div>
+        <label for="roleFilter">Role</label>
+        <select id="roleFilter">
+          <option value="All">All</option>
+          <option value="Tank">Tank</option>
+          <option value="DPS">DPS</option>
+          <option value="Support">Support</option>
+        </select>
+      </div>
+      <div>
+        <label for="searchBox">Search</label>
+        <input id="searchBox" placeholder="Player, team, region" />
+      </div>
+      <div>
+        <label for="minMaps">Min maps</label>
+        <input id="minMaps" type="number" min="1" step="1" value="1" />
+      </div>
+      <div>
+        <label for="duplicateOnly">Duplicate</label>
+        <span class="check-control"><input id="duplicateOnly" type="checkbox" /> 중복 선수명</span>
+      </div>
+    </section>
+
+    <div class="main-grid">
+      <main>
+        <section class="panel">
+          <h2>Player Rankings</h2>
+          <div class="table-wrap">
+            <table id="rankTable"></table>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Role Leaders</h2>
+          <div class="role-board" id="roleBoards"></div>
+        </section>
+
+        <section class="panel">
+          <h2>Trend</h2>
+          <div class="graph-controls">
+            <div>
+              <label for="graphRole">Role</label>
+              <select id="graphRole">
+                <option value="All">All</option>
+                <option value="Tank">Tank</option>
+                <option value="DPS">DPS</option>
+                <option value="Support">Support</option>
+              </select>
+            </div>
+            <div>
+              <label for="graphMetric">Metric</label>
+              <select id="graphMetric">
+                <option value="E/10">E/10</option>
+                <option value="D/10">D/10</option>
+                <option value="DMG/10">DMG/10</option>
+                <option value="H/10">H/10</option>
+                <option value="MIT/10">MIT/10</option>
+              </select>
+            </div>
+            <div>
+              <label for="graphLimit">Players</label>
+              <select id="graphLimit">
+                <option value="5">Top 5</option>
+                <option value="8">Top 8</option>
+                <option value="12">Top 12</option>
+              </select>
+            </div>
+          </div>
+          <div class="graph" id="graph"></div>
+          <div class="legend" id="legend"></div>
+        </section>
+      </main>
+
+      <aside>
+        <section class="panel">
+          <h2>Players</h2>
+          <div id="playerPicker"></div>
+        </section>
+        <section class="panel">
+          <h2>Selected Player</h2>
+          <div id="playerDetail"></div>
+        </section>
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    const PERIODS = ["Week 1","Week 2","Week 3","Week 4","Seeding Decider & LCQ","Playoff"];
+    const REGION_LABELS = {"KR":"KR","NA":"NA","EMEA":"EMEA"};
+    const REGION_PERIOD_ROWS = {"KR":{"Week 1":[{"Region":"KR","Team":"Cheeseburger","Player":"Argon","Role":"DPS","E":37,"A":1,"D":43,"DMG":38127,"H":829,"MIT":3388,"Appearances":6,"Minutes":52.05,"E/10":7.1085,"A/10":0.1921,"D/10":8.2613,"E/D":0.8605,"DMG/10":7325.072,"H/10":159.2699,"MIT/10":650.9126},{"Region":"KR","Team":"Cheeseburger","Player":"Faith","Role":"Support","E":31,"A":31,"D":29,"DMG":17483,"H":35286,"MIT":10135,"Appearances":6,"Minutes":52.05,"E/10":5.9558,"A/10":5.9558,"D/10":5.5716,"E/D":1.069,"DMG/10":3358.8857,"H/10":6779.2507,"MIT/10":1947.1662},{"Region":"KR","Team":"Cheeseburger","Player":"FARMER","Role":"Tank","E":6,"A":2,"D":10,"DMG":10501,"H":2310,"MIT":14004,"Appearances":1,"Minutes":9.0667,"E/10":6.6176,"A/10":2.2059,"D/10":11.0294,"E/D":0.6,"DMG/10":11581.9853,"H/10":2547.7941,"MIT/10":15445.5882},{"Region":"KR","Team":"Cheeseburger","Player":"SeungAn","Role":"Tank","E":43,"A":16,"D":27,"DMG":26528,"H":7526,"MIT":47917,"Appearances":5,"Minutes":42.9833,"E/10":10.0039,"A/10":3.7224,"D/10":6.2815,"E/D":1.5926,"DMG/10":6171.6945,"H/10":1750.9112,"MIT/10":11147.8092},{"Region":"KR","Team":"Cheeseburger","Player":"WoochaN","Role":"Support","E":32,"A":40,"D":32,"DMG":26307,"H":41153,"MIT":0,"Appearances":6,"Minutes":52.05,"E/10":6.1479,"A/10":7.6849,"D/10":6.1479,"E/D":1.0,"DMG/10":5054.1787,"H/10":7906.4361,"MIT/10":0.0},{"Region":"KR","Team":"Cheeseburger","Player":"Zesin","Role":"DPS","E":37,"A":0,"D":40,"DMG":38925,"H":821,"MIT":0,"Appearances":6,"Minutes":52.05,"E/10":7.1085,"A/10":0.0,"D/10":7.6849,"E/D":0.925,"DMG/10":7478.3862,"H/10":157.7329,"MIT/10":0.0},{"Region":"KR","Team":"Crazy Raccoon","Player":"CH0R0NG","Role":"Support","E":136,"A":145,"D":57,"DMG":50078,"H":98465,"MIT":23363,"Appearances":8,"Minutes":104.75,"E/10":12.9833,"A/10":13.8425,"D/10":5.4415,"E/D":2.386,"DMG/10":4780.716,"H/10":9400.0,"MIT/10":2230.358},{"Region":"KR","Team":"Crazy Raccoon","Player":"HeeSang","Role":"DPS","E":144,"A":16,"D":42,"DMG":73783,"H":2885,"MIT":21222,"Appearances":7,"Minutes":92.4833,"E/10":15.5704,"A/10":1.73,"D/10":4.5414,"E/D":3.4286,"DMG/10":7977.978,"H/10":311.9481,"MIT/10":2294.6837},{"Region":"KR","Team":"Crazy Raccoon","Player":"JunBin","Role":"Tank","E":8,"A":3,"D":7,"DMG":6137,"H":2414,"MIT":14576,"Appearances":1,"Minutes":10.4,"E/10":7.6923,"A/10":2.8846,"D/10":6.7308,"E/D":1.1429,"DMG/10":5900.9615,"H/10":2321.1538,"MIT/10":14015.3846},{"Region":"KR","Team":"Crazy Raccoon","Player":"LIP","Role":"DPS","E":16,"A":2,"D":10,"DMG":12977,"H":0,"MIT":226,"Appearances":1,"Minutes":12.2667,"E/10":13.0435,"A/10":1.6304,"D/10":8.1522,"E/D":1.6,"DMG/10":10579.0761,"H/10":0.0,"MIT/10":184.2391},{"Region":"KR","Team":"Crazy Raccoon","Player":"MAX","Role":"Tank","E":186,"A":92,"D":39,"DMG":87551,"H":17435,"MIT":124570,"Appearances":7,"Minutes":94.35,"E/10":19.7138,"A/10":9.7509,"D/10":4.1335,"E/D":4.7692,"DMG/10":9279.3853,"H/10":1847.9067,"MIT/10":13202.9677},{"Region":"KR","Team":"Crazy Raccoon","Player":"Stalk3r","Role":"DPS","E":187,"A":10,"D":55,"DMG":100334,"H":1283,"MIT":5850,"Appearances":8,"Minutes":104.75,"E/10":17.852,"A/10":0.9547,"D/10":5.2506,"E/D":3.4,"DMG/10":9578.4248,"H/10":122.4821,"MIT/10":558.4726},{"Region":"KR","Team":"Crazy Raccoon","Player":"vigilante","Role":"Support","E":116,"A":170,"D":61,"DMG":39711,"H":113944,"MIT":2483,"Appearances":8,"Minutes":104.75,"E/10":11.074,"A/10":16.2291,"D/10":5.8234,"E/D":1.9016,"DMG/10":3791.0263,"H/10":10877.7088,"MIT/10":237.0406},{"Region":"KR","Team":"New Era","Player":"D0D0","Role":"DPS","E":45,"A":4,"D":41,"DMG":31538,"H":910,"MIT":5257,"Appearances":6,"Minutes":55.1167,"E/10":8.1645,"A/10":0.7257,"D/10":7.4388,"E/D":1.0976,"DMG/10":5722.0441,"H/10":165.1043,"MIT/10":953.795},{"Region":"KR","Team":"New Era","Player":"MCD","Role":"Support","E":36,"A":50,"D":36,"DMG":28472,"H":47214,"MIT":11479,"Appearances":6,"Minutes":55.1167,"E/10":6.5316,"A/10":9.0717,"D/10":6.5316,"E/D":1.0,"DMG/10":5165.7696,"H/10":8566.1929,"MIT/10":2082.6731},{"Region":"KR","Team":"New Era","Player":"perr","Role":"DPS","E":46,"A":0,"D":36,"DMG":43777,"H":917,"MIT":437,"Appearances":6,"Minutes":55.1167,"E/10":8.3459,"A/10":0.0,"D/10":6.5316,"E/D":1.2778,"DMG/10":7942.6066,"H/10":166.3744,"MIT/10":79.2864},{"Region":"KR","Team":"New Era","Player":"Secret","Role":"Support","E":24,"A":36,"D":37,"DMG":18808,"H":48463,"MIT":481,"Appearances":6,"Minutes":55.1167,"E/10":4.3544,"A/10":6.5316,"D/10":6.713,"E/D":0.6486,"DMG/10":3412.3979,"H/10":8792.8031,"MIT/10":87.2694},{"Region":"KR","Team":"New Era","Player":"SoLA","Role":"Tank","E":45,"A":20,"D":34,"DMG":38863,"H":12499,"MIT":81322,"Appearances":6,"Minutes":55.1167,"E/10":8.1645,"A/10":3.6287,"D/10":6.1687,"E/D":1.3235,"DMG/10":7051.0432,"H/10":2267.7351,"MIT/10":14754.5207},{"Region":"KR","Team":"ONSIDE GAMING","Player":"Attack","Role":"Tank","E":202,"A":90,"D":62,"DMG":108150,"H":23303,"MIT":165809,"Appearances":10,"Minutes":117.15,"E/10":17.2429,"A/10":7.6825,"D/10":5.2924,"E/D":3.2581,"DMG/10":9231.7542,"H/10":1989.1592,"MIT/10":14153.5638},{"Region":"KR","Team":"ONSIDE GAMING","Player":"IRONY","Role":"Support","E":95,"A":169,"D":56,"DMG":52169,"H":123287,"MIT":1956,"Appearances":10,"Minutes":117.15,"E/10":8.1093,"A/10":14.4259,"D/10":4.7802,"E/D":1.6964,"DMG/10":4453.1797,"H/10":10523.8583,"MIT/10":166.9654},{"Region":"KR","Team":"ONSIDE GAMING","Player":"Kilo","Role":"DPS","E":169,"A":7,"D":72,"DMG":104278,"H":1553,"MIT":9646,"Appearances":10,"Minutes":117.15,"E/10":14.4259,"A/10":0.5975,"D/10":6.146,"E/D":2.3472,"DMG/10":8901.2377,"H/10":132.5651,"MIT/10":823.3888},{"Region":"KR","Team":"ONSIDE GAMING","Player":"OPENER","Role":"Support","E":117,"A":152,"D":58,"DMG":42955,"H":93962,"MIT":26732,"Appearances":10,"Minutes":117.15,"E/10":9.9872,"A/10":12.9748,"D/10":4.9509,"E/D":2.0172,"DMG/10":3666.6667,"H/10":8020.6573,"MIT/10":2281.8609},{"Region":"KR","Team":"ONSIDE GAMING","Player":"SP1NT","Role":"DPS","E":156,"A":35,"D":74,"DMG":93977,"H":4297,"MIT":16846,"Appearances":10,"Minutes":117.15,"E/10":13.3163,"A/10":2.9876,"D/10":6.3167,"E/D":2.1081,"DMG/10":8021.9377,"H/10":366.7947,"MIT/10":1437.9855},{"Region":"KR","Team":"Poker Face","Player":"CARU","Role":"Support","E":58,"A":118,"D":20,"DMG":21054,"H":55823,"MIT":581,"Appearances":6,"Minutes":60.5667,"E/10":9.5762,"A/10":19.4827,"D/10":3.3021,"E/D":2.9,"DMG/10":3476.1695,"H/10":9216.7859,"MIT/10":95.9274},{"Region":"KR","Team":"Poker Face","Player":"D4RT","Role":"DPS","E":126,"A":10,"D":27,"DMG":52127,"H":2228,"MIT":4910,"Appearances":6,"Minutes":60.5667,"E/10":20.8035,"A/10":1.6511,"D/10":4.4579,"E/D":4.6667,"DMG/10":8606.5493,"H/10":367.8591,"MIT/10":810.6769},{"Region":"KR","Team":"Poker Face","Player":"Gur3um","Role":"Tank","E":129,"A":59,"D":17,"DMG":51714,"H":9578,"MIT":73316,"Appearances":6,"Minutes":60.5667,"E/10":21.2988,"A/10":9.7413,"D/10":2.8068,"E/D":7.5882,"DMG/10":8538.3599,"H/10":1581.3979,"MIT/10":12105.0083},{"Region":"KR","Team":"Poker Face","Player":"M1NUT2","Role":"DPS","E":113,"A":11,"D":27,"DMG":58406,"H":2467,"MIT":4985,"Appearances":6,"Minutes":60.5667,"E/10":18.6571,"A/10":1.8162,"D/10":4.4579,"E/D":4.1852,"DMG/10":9643.2581,"H/10":407.3198,"MIT/10":823.06},{"Region":"KR","Team":"Poker Face","Player":"Sp1nel","Role":"Support","E":6,"A":9,"D":6,"DMG":3048,"H":6928,"MIT":1265,"Appearances":1,"Minutes":10.0667,"E/10":5.9603,"A/10":8.9404,"D/10":5.9603,"E/D":1.0,"DMG/10":3027.8146,"H/10":6882.1192,"MIT/10":1256.6225},{"Region":"KR","Team":"Poker Face","Player":"TenTen","Role":"Support","E":76,"A":90,"D":17,"DMG":24004,"H":31680,"MIT":4775,"Appearances":5,"Minutes":50.5,"E/10":15.0495,"A/10":17.8218,"D/10":3.3663,"E/D":4.4706,"DMG/10":4753.2673,"H/10":6273.2673,"MIT/10":945.5446},{"Region":"KR","Team":"T1","Player":"Bliss","Role":"Support","E":93,"A":116,"D":26,"DMG":33633,"H":65333,"MIT":19867,"Appearances":8,"Minutes":78.0333,"E/10":11.918,"A/10":14.8654,"D/10":3.3319,"E/D":3.5769,"DMG/10":4310.0812,"H/10":8372.4477,"MIT/10":2545.9633},{"Region":"KR","Team":"T1","Player":"Jasm1ne","Role":"Tank","E":149,"A":76,"D":27,"DMG":70576,"H":16871,"MIT":119706,"Appearances":8,"Minutes":78.0333,"E/10":19.0944,"A/10":9.7394,"D/10":3.4601,"E/D":5.5185,"DMG/10":9044.34,"H/10":2162.0248,"MIT/10":15340.3674},{"Region":"KR","Team":"T1","Player":"Proud","Role":"DPS","E":139,"A":0,"D":35,"DMG":79174,"H":1491,"MIT":643,"Appearances":8,"Minutes":78.0333,"E/10":17.8129,"A/10":0.0,"D/10":4.4853,"E/D":3.9714,"DMG/10":10146.1768,"H/10":191.0722,"MIT/10":82.4007},{"Region":"KR","Team":"T1","Player":"skewed","Role":"Support","E":68,"A":135,"D":25,"DMG":38834,"H":93221,"MIT":1007,"Appearances":8,"Minutes":78.0333,"E/10":8.7142,"A/10":17.3003,"D/10":3.2038,"E/D":2.72,"DMG/10":4976.5912,"H/10":11946.305,"MIT/10":129.0474},{"Region":"KR","Team":"T1","Player":"ZEST","Role":"DPS","E":133,"A":24,"D":39,"DMG":62927,"H":1607,"MIT":11907,"Appearances":8,"Minutes":78.0333,"E/10":17.044,"A/10":3.0756,"D/10":4.9979,"E/D":3.4103,"DMG/10":8064.1179,"H/10":205.9376,"MIT/10":1525.8864},{"Region":"KR","Team":"Team Falcons","Player":"Checkmate","Role":"DPS","E":176,"A":23,"D":57,"DMG":81276,"H":3033,"MIT":17678,"Appearances":8,"Minutes":89.9333,"E/10":19.5701,"A/10":2.5574,"D/10":6.338,"E/D":3.0877,"DMG/10":9037.361,"H/10":337.2498,"MIT/10":1965.6783},{"Region":"KR","Team":"Team Falcons","Player":"ChiYo","Role":"Support","E":136,"A":169,"D":49,"DMG":46437,"H":85160,"MIT":23010,"Appearances":8,"Minutes":89.9333,"E/10":15.1223,"A/10":18.7917,"D/10":5.4485,"E/D":2.7755,"DMG/10":5163.4915,"H/10":9469.2365,"MIT/10":2558.5619},{"Region":"KR","Team":"Team Falcons","Player":"Fielder","Role":"Support","E":119,"A":204,"D":51,"DMG":42569,"H":101985,"MIT":1347,"Appearances":8,"Minutes":89.9333,"E/10":13.232,"A/10":22.6835,"D/10":5.6709,"E/D":2.3333,"DMG/10":4733.3951,"H/10":11340.0667,"MIT/10":149.7776},{"Region":"KR","Team":"Team Falcons","Player":"Hanbin","Role":"Tank","E":235,"A":113,"D":35,"DMG":73316,"H":18956,"MIT":113954,"Appearances":8,"Minutes":89.9333,"E/10":26.1305,"A/10":12.5649,"D/10":3.8918,"E/D":6.7143,"DMG/10":8152.2609,"H/10":2107.7835,"MIT/10":12670.9414},{"Region":"KR","Team":"Team Falcons","Player":"MER1T","Role":"DPS","E":190,"A":23,"D":59,"DMG":86652,"H":2554,"MIT":21600,"Appearances":8,"Minutes":89.9333,"E/10":21.1268,"A/10":2.5574,"D/10":6.5604,"E/D":3.2203,"DMG/10":9635.1371,"H/10":283.9881,"MIT/10":2401.7791},{"Region":"KR","Team":"ZAN Esports","Player":"A1IEN","Role":"DPS","E":198,"A":1,"D":67,"DMG":114267,"H":137,"MIT":326,"Appearances":9,"Minutes":114.4,"E/10":17.3077,"A/10":0.0874,"D/10":5.8566,"E/D":2.9552,"DMG/10":9988.3741,"H/10":11.9755,"MIT/10":28.4965},{"Region":"KR","Team":"ZAN Esports","Player":"Becky","Role":"DPS","E":168,"A":12,"D":69,"DMG":84172,"H":4152,"MIT":14092,"Appearances":9,"Minutes":114.4,"E/10":14.6853,"A/10":1.049,"D/10":6.0315,"E/D":2.4348,"DMG/10":7357.6923,"H/10":362.9371,"MIT/10":1231.8182},{"Region":"KR","Team":"ZAN Esports","Player":"HEISER","Role":"Tank","E":198,"A":84,"D":66,"DMG":107895,"H":7938,"MIT":107043,"Appearances":9,"Minutes":114.4,"E/10":17.3077,"A/10":7.3427,"D/10":5.7692,"E/D":3.0,"DMG/10":9431.3811,"H/10":693.8811,"MIT/10":9356.9056},{"Region":"KR","Team":"ZAN Esports","Player":"KIVIS","Role":"Support","E":131,"A":185,"D":56,"DMG":59349,"H":113963,"MIT":0,"Appearances":9,"Minutes":114.4,"E/10":11.451,"A/10":16.1713,"D/10":4.8951,"E/D":2.3393,"DMG/10":5187.8497,"H/10":9961.8007,"MIT/10":0.0},{"Region":"KR","Team":"ZAN Esports","Player":"YangJun","Role":"Support","E":120,"A":132,"D":60,"DMG":41331,"H":95629,"MIT":20388,"Appearances":9,"Minutes":114.4,"E/10":10.4895,"A/10":11.5385,"D/10":5.2448,"E/D":2.0,"DMG/10":3612.8497,"H/10":8359.1783,"MIT/10":1782.1678},{"Region":"KR","Team":"ZETA DIVISION","Player":"Bernar","Role":"Tank","E":180,"A":86,"D":58,"DMG":92969,"H":13170,"MIT":116641,"Appearances":7,"Minutes":96.3333,"E/10":18.6851,"A/10":8.9273,"D/10":6.0208,"E/D":3.1034,"DMG/10":9650.7612,"H/10":1367.128,"MIT/10":12108.0623},{"Region":"KR","Team":"ZETA DIVISION","Player":"knife","Role":"DPS","E":237,"A":41,"D":68,"DMG":113682,"H":5396,"MIT":33135,"Appearances":9,"Minutes":120.8,"E/10":19.6192,"A/10":3.394,"D/10":5.6291,"E/D":3.4853,"DMG/10":9410.7616,"H/10":446.6887,"MIT/10":2742.9636},{"Region":"KR","Team":"ZETA DIVISION","Player":"Mealgaru","Role":"Tank","E":54,"A":20,"D":12,"DMG":30166,"H":4510,"MIT":19647,"Appearances":2,"Minutes":24.4667,"E/10":22.0708,"A/10":8.1744,"D/10":4.9046,"E/D":4.5,"DMG/10":12329.4278,"H/10":1843.3243,"MIT/10":8030.109},{"Region":"KR","Team":"ZETA DIVISION","Player":"Proper","Role":"DPS","E":226,"A":21,"D":65,"DMG":108989,"H":3434,"MIT":12161,"Appearances":9,"Minutes":120.8,"E/10":18.7086,"A/10":1.7384,"D/10":5.3808,"E/D":3.4769,"DMG/10":9022.2682,"H/10":284.2715,"MIT/10":1006.7053},{"Region":"KR","Team":"ZETA DIVISION","Player":"Shu","Role":"Support","E":145,"A":195,"D":70,"DMG":62747,"H":115851,"MIT":6302,"Appearances":9,"Minutes":120.8,"E/10":12.0033,"A/10":16.1424,"D/10":5.7947,"E/D":2.0714,"DMG/10":5194.2881,"H/10":9590.3146,"MIT/10":521.6887},{"Region":"KR","Team":"ZETA DIVISION","Player":"Viol2t","Role":"Support","E":169,"A":198,"D":79,"DMG":76733,"H":107167,"MIT":32222,"Appearances":9,"Minutes":120.8,"E/10":13.9901,"A/10":16.3907,"D/10":6.5397,"E/D":2.1392,"DMG/10":6352.0695,"H/10":8871.4404,"MIT/10":2667.3841}],"Week 2":[{"Region":"KR","Team":"Cheeseburger","Player":"Argon","Role":"DPS","E":44,"A":0,"D":27,"DMG":30253,"H":530,"MIT":0,"Appearances":5,"Minutes":46.0833,"E/10":9.5479,"A/10":0.0,"D/10":5.859,"E/D":1.6296,"DMG/10":6564.8463,"H/10":115.009,"MIT/10":0.0},{"Region":"KR","Team":"Cheeseburger","Player":"Faith","Role":"Support","E":49,"A":49,"D":36,"DMG":21759,"H":45094,"MIT":15232,"Appearances":6,"Minutes":61.2333,"E/10":8.0022,"A/10":8.0022,"D/10":5.8792,"E/D":1.3611,"DMG/10":3553.4567,"H/10":7364.2896,"MIT/10":2487.534},{"Region":"KR","Team":"Cheeseburger","Player":"FARMER","Role":"Tank","E":46,"A":15,"D":39,"DMG":35843,"H":3981,"MIT":35906,"Appearances":5,"Minutes":46.0833,"E/10":9.9819,"A/10":3.255,"D/10":8.4629,"E/D":1.1795,"DMG/10":7777.8662,"H/10":863.8698,"MIT/10":7791.5371},{"Region":"KR","Team":"Cheeseburger","Player":"Jamelgong","Role":"DPS","E":39,"A":4,"D":24,"DMG":25170,"H":1696,"MIT":4667,"Appearances":3,"Minutes":35.2167,"E/10":11.0743,"A/10":1.1358,"D/10":6.815,"E/D":1.625,"DMG/10":7147.1841,"H/10":481.5902,"MIT/10":1325.2248},{"Region":"KR","Team":"Cheeseburger","Player":"SeungAn","Role":"Tank","E":11,"A":0,"D":10,"DMG":12229,"H":0,"MIT":26929,"Appearances":1,"Minutes":15.15,"E/10":7.2607,"A/10":0.0,"D/10":6.6007,"E/D":1.1,"DMG/10":8071.9472,"H/10":0.0,"MIT/10":17774.9175},{"Region":"KR","Team":"Cheeseburger","Player":"WoochaN","Role":"Support","E":43,"A":54,"D":34,"DMG":27102,"H":55946,"MIT":1144,"Appearances":6,"Minutes":61.2333,"E/10":7.0223,"A/10":8.8187,"D/10":5.5525,"E/D":1.2647,"DMG/10":4426.0207,"H/10":9136.5269,"MIT/10":186.8263},{"Region":"KR","Team":"Cheeseburger","Player":"Zesin","Role":"DPS","E":28,"A":3,"D":38,"DMG":28461,"H":1266,"MIT":429,"Appearances":4,"Minutes":41.1667,"E/10":6.8016,"A/10":0.7287,"D/10":9.2308,"E/D":0.7368,"DMG/10":6913.6032,"H/10":307.5304,"MIT/10":104.2105},{"Region":"KR","Team":"Crazy Raccoon","Player":"CH0R0NG","Role":"Support","E":141,"A":142,"D":43,"DMG":44101,"H":65937,"MIT":18492,"Appearances":8,"Minutes":93.0167,"E/10":15.1586,"A/10":15.2661,"D/10":4.6228,"E/D":3.2791,"DMG/10":4741.1933,"H/10":7088.7296,"MIT/10":1988.0308},{"Region":"KR","Team":"Crazy Raccoon","Player":"HeeSang","Role":"DPS","E":143,"A":16,"D":34,"DMG":66533,"H":1941,"MIT":5526,"Appearances":7,"Minutes":80.65,"E/10":17.7309,"A/10":1.9839,"D/10":4.2157,"E/D":4.2059,"DMG/10":8249.597,"H/10":240.6696,"MIT/10":685.1829},{"Region":"KR","Team":"Crazy Raccoon","Player":"LIP","Role":"DPS","E":49,"A":0,"D":12,"DMG":25937,"H":604,"MIT":2053,"Appearances":2,"Minutes":27.5167,"E/10":17.8074,"A/10":0.0,"D/10":4.361,"E/D":4.0833,"DMG/10":9425.9237,"H/10":219.5033,"MIT/10":746.0933},{"Region":"KR","Team":"Crazy Raccoon","Player":"MAX","Role":"Tank","E":183,"A":89,"D":40,"DMG":82252,"H":12346,"MIT":120548,"Appearances":8,"Minutes":93.0167,"E/10":19.6739,"A/10":9.5682,"D/10":4.3003,"E/D":4.575,"DMG/10":8842.7164,"H/10":1327.289,"MIT/10":12959.828},{"Region":"KR","Team":"Crazy Raccoon","Player":"Stalk3r","Role":"DPS","E":140,"A":8,"D":36,"DMG":63477,"H":1668,"MIT":4433,"Appearances":7,"Minutes":77.8667,"E/10":17.9795,"A/10":1.0274,"D/10":4.6233,"E/D":3.8889,"DMG/10":8152.012,"H/10":214.2123,"MIT/10":569.3065},{"Region":"KR","Team":"Crazy Raccoon","Player":"vigilante","Role":"Support","E":111,"A":151,"D":36,"DMG":38565,"H":96232,"MIT":2130,"Appearances":8,"Minutes":93.0167,"E/10":11.9333,"A/10":16.2336,"D/10":3.8703,"E/D":3.0833,"DMG/10":4146.0312,"H/10":10345.6728,"MIT/10":228.9912},{"Region":"KR","Team":"New Era","Player":"D0D0","Role":"DPS","E":31,"A":3,"D":41,"DMG":35811,"H":842,"MIT":7994,"Appearances":6,"Minutes":51.05,"E/10":6.0725,"A/10":0.5877,"D/10":8.0313,"E/D":0.7561,"DMG/10":7014.8874,"H/10":164.9363,"MIT/10":1565.9158},{"Region":"KR","Team":"New Era","Player":"MCD","Role":"Support","E":14,"A":23,"D":33,"DMG":21858,"H":44879,"MIT":1085,"Appearances":6,"Minutes":51.05,"E/10":2.7424,"A/10":4.5054,"D/10":6.4643,"E/D":0.4242,"DMG/10":4281.6846,"H/10":8791.1851,"MIT/10":212.5367},{"Region":"KR","Team":"New Era","Player":"perr","Role":"DPS","E":29,"A":0,"D":33,"DMG":54092,"H":3409,"MIT":0,"Appearances":6,"Minutes":51.05,"E/10":5.6807,"A/10":0.0,"D/10":6.4643,"E/D":0.8788,"DMG/10":10595.8864,"H/10":667.7767,"MIT/10":0.0},{"Region":"KR","Team":"New Era","Player":"Secret","Role":"Support","E":11,"A":30,"D":39,"DMG":14645,"H":40325,"MIT":12454,"Appearances":6,"Minutes":51.05,"E/10":2.1548,"A/10":5.8766,"D/10":7.6396,"E/D":0.2821,"DMG/10":2868.7561,"H/10":7899.1185,"MIT/10":2439.569},{"Region":"KR","Team":"New Era","Player":"SoLA","Role":"Tank","E":23,"A":7,"D":37,"DMG":31577,"H":8568,"MIT":72055,"Appearances":6,"Minutes":51.05,"E/10":4.5054,"A/10":1.3712,"D/10":7.2478,"E/D":0.6216,"DMG/10":6185.5044,"H/10":1678.3546,"MIT/10":14114.5935},{"Region":"KR","Team":"ONSIDE GAMING","Player":"Attack","Role":"Tank","E":138,"A":39,"D":33,"DMG":83151,"H":14376,"MIT":84760,"Appearances":8,"Minutes":83.7333,"E/10":16.4809,"A/10":4.6576,"D/10":3.9411,"E/D":4.1818,"DMG/10":9930.4538,"H/10":1716.879,"MIT/10":10122.6115},{"Region":"KR","Team":"ONSIDE GAMING","Player":"IRONY","Role":"Support","E":69,"A":126,"D":35,"DMG":35688,"H":90050,"MIT":1768,"Appearances":8,"Minutes":83.7333,"E/10":8.2404,"A/10":15.0478,"D/10":4.1799,"E/D":1.9714,"DMG/10":4262.1019,"H/10":10754.379,"MIT/10":211.1465},{"Region":"KR","Team":"ONSIDE GAMING","Player":"Kilo","Role":"DPS","E":143,"A":3,"D":44,"DMG":92593,"H":4376,"MIT":986,"Appearances":8,"Minutes":83.7333,"E/10":17.078,"A/10":0.3583,"D/10":5.2548,"E/D":3.25,"DMG/10":11058.0812,"H/10":522.6115,"MIT/10":117.7548},{"Region":"KR","Team":"ONSIDE GAMING","Player":"OPENER","Role":"Support","E":77,"A":121,"D":35,"DMG":29270,"H":66852,"MIT":19761,"Appearances":8,"Minutes":83.7333,"E/10":9.1959,"A/10":14.4506,"D/10":4.1799,"E/D":2.2,"DMG/10":3495.621,"H/10":7983.9172,"MIT/10":2359.992},{"Region":"KR","Team":"ONSIDE GAMING","Player":"SP1NT","Role":"DPS","E":117,"A":7,"D":37,"DMG":61147,"H":1193,"MIT":6238,"Appearances":8,"Minutes":83.7333,"E/10":13.9729,"A/10":0.836,"D/10":4.4188,"E/D":3.1622,"DMG/10":7302.5876,"H/10":142.4761,"MIT/10":744.9841},{"Region":"KR","Team":"Poker Face","Player":"CARU","Role":"Support","E":20,"A":49,"D":43,"DMG":15547,"H":46603,"MIT":0,"Appearances":6,"Minutes":58.9333,"E/10":3.3937,"A/10":8.3145,"D/10":7.2964,"E/D":0.4651,"DMG/10":2638.0656,"H/10":7907.7489,"MIT/10":0.0},{"Region":"KR","Team":"Poker Face","Player":"D4RT","Role":"DPS","E":59,"A":4,"D":43,"DMG":30880,"H":1002,"MIT":4511,"Appearances":6,"Minutes":58.9333,"E/10":10.0113,"A/10":0.6787,"D/10":7.2964,"E/D":1.3721,"DMG/10":5239.819,"H/10":170.0226,"MIT/10":765.4412},{"Region":"KR","Team":"Poker Face","Player":"Gur3um","Role":"Tank","E":51,"A":16,"D":45,"DMG":39886,"H":4872,"MIT":56007,"Appearances":6,"Minutes":58.9333,"E/10":8.6538,"A/10":2.7149,"D/10":7.6357,"E/D":1.1333,"DMG/10":6767.9864,"H/10":826.6968,"MIT/10":9503.4502},{"Region":"KR","Team":"Poker Face","Player":"M1NUT2","Role":"DPS","E":54,"A":2,"D":55,"DMG":50305,"H":1497,"MIT":4375,"Appearances":6,"Minutes":58.9333,"E/10":9.1629,"A/10":0.3394,"D/10":9.3326,"E/D":0.9818,"DMG/10":8535.9163,"H/10":254.0158,"MIT/10":742.3643},{"Region":"KR","Team":"Poker Face","Player":"TenTen","Role":"Support","E":31,"A":40,"D":39,"DMG":20978,"H":39346,"MIT":5820,"Appearances":6,"Minutes":58.9333,"E/10":5.2602,"A/10":6.7873,"D/10":6.6176,"E/D":0.7949,"DMG/10":3559.6154,"H/10":6676.3575,"MIT/10":987.5566},{"Region":"KR","Team":"T1","Player":"Bliss","Role":"Support","E":136,"A":134,"D":28,"DMG":27756,"H":56075,"MIT":12840,"Appearances":7,"Minutes":78.9333,"E/10":17.2297,"A/10":16.9764,"D/10":3.5473,"E/D":4.8571,"DMG/10":3516.3851,"H/10":7104.0963,"MIT/10":1626.6892},{"Region":"KR","Team":"T1","Player":"Jasm1ne","Role":"Tank","E":173,"A":68,"D":34,"DMG":76118,"H":1568,"MIT":65017,"Appearances":7,"Minutes":78.9333,"E/10":21.9172,"A/10":8.6149,"D/10":4.3074,"E/D":5.0882,"DMG/10":9643.3277,"H/10":198.6486,"MIT/10":8236.951},{"Region":"KR","Team":"T1","Player":"Proud","Role":"DPS","E":205,"A":0,"D":40,"DMG":89467,"H":1372,"MIT":0,"Appearances":7,"Minutes":78.9333,"E/10":25.9713,"A/10":0.0,"D/10":5.0676,"E/D":5.125,"DMG/10":11334.5017,"H/10":173.8176,"MIT/10":0.0},{"Region":"KR","Team":"T1","Player":"skewed","Role":"Support","E":118,"A":199,"D":27,"DMG":36300,"H":88580,"MIT":0,"Appearances":7,"Minutes":78.9333,"E/10":14.9493,"A/10":25.2111,"D/10":3.4206,"E/D":4.3704,"DMG/10":4598.8176,"H/10":11222.1284,"MIT/10":0.0},{"Region":"KR","Team":"T1","Player":"ZEST","Role":"DPS","E":148,"A":17,"D":43,"DMG":57540,"H":2270,"MIT":9719,"Appearances":7,"Minutes":78.9333,"E/10":18.75,"A/10":2.1537,"D/10":5.4476,"E/D":3.4419,"DMG/10":7289.6959,"H/10":287.5845,"MIT/10":1231.2922},{"Region":"KR","Team":"Team Falcons","Player":"Checkmate","Role":"DPS","E":120,"A":24,"D":50,"DMG":52469,"H":1768,"MIT":15924,"Appearances":7,"Minutes":74.45,"E/10":16.1182,"A/10":3.2236,"D/10":6.7159,"E/D":2.4,"DMG/10":7047.5487,"H/10":237.4748,"MIT/10":2138.8852},{"Region":"KR","Team":"Team Falcons","Player":"ChiYo","Role":"Support","E":110,"A":115,"D":38,"DMG":31879,"H":58674,"MIT":19474,"Appearances":7,"Minutes":74.45,"E/10":14.775,"A/10":15.4466,"D/10":5.1041,"E/D":2.8947,"DMG/10":4281.9342,"H/10":7880.994,"MIT/10":2615.7152},{"Region":"KR","Team":"Team Falcons","Player":"Fielder","Role":"Support","E":80,"A":143,"D":40,"DMG":25138,"H":89935,"MIT":541,"Appearances":7,"Minutes":74.45,"E/10":10.7455,"A/10":19.2075,"D/10":5.3727,"E/D":2.0,"DMG/10":3376.4943,"H/10":12079.9194,"MIT/10":72.6662},{"Region":"KR","Team":"Team Falcons","Player":"Hanbin","Role":"Tank","E":145,"A":46,"D":33,"DMG":57722,"H":8133,"MIT":99814,"Appearances":7,"Minutes":74.45,"E/10":19.4762,"A/10":6.1786,"D/10":4.4325,"E/D":4.3939,"DMG/10":7753.1229,"H/10":1092.411,"MIT/10":13406.8502},{"Region":"KR","Team":"Team Falcons","Player":"MER1T","Role":"DPS","E":152,"A":1,"D":38,"DMG":85232,"H":3704,"MIT":805,"Appearances":7,"Minutes":74.45,"E/10":20.4164,"A/10":0.1343,"D/10":5.1041,"E/D":4.0,"DMG/10":11448.2203,"H/10":497.5151,"MIT/10":108.1263},{"Region":"KR","Team":"ZAN Esports","Player":"Becky","Role":"DPS","E":107,"A":7,"D":40,"DMG":41449,"H":1181,"MIT":6825,"Appearances":6,"Minutes":63.1,"E/10":16.9572,"A/10":1.1094,"D/10":6.3391,"E/D":2.675,"DMG/10":6568.7797,"H/10":187.1632,"MIT/10":1081.6165},{"Region":"KR","Team":"ZAN Esports","Player":"HEISER","Role":"Tank","E":109,"A":50,"D":34,"DMG":49197,"H":7916,"MIT":67684,"Appearances":6,"Minutes":63.1,"E/10":17.2742,"A/10":7.9239,"D/10":5.3883,"E/D":3.2059,"DMG/10":7796.6719,"H/10":1254.5166,"MIT/10":10726.4659},{"Region":"KR","Team":"ZAN Esports","Player":"KIVIS","Role":"Support","E":78,"A":91,"D":34,"DMG":27397,"H":60668,"MIT":1491,"Appearances":6,"Minutes":63.1,"E/10":12.3613,"A/10":14.4216,"D/10":5.3883,"E/D":2.2941,"DMG/10":4341.8384,"H/10":9614.58,"MIT/10":236.2916},{"Region":"KR","Team":"ZAN Esports","Player":"probe","Role":"DPS","E":105,"A":0,"D":37,"DMG":66479,"H":4215,"MIT":0,"Appearances":6,"Minutes":63.1,"E/10":16.6403,"A/10":0.0,"D/10":5.8637,"E/D":2.8378,"DMG/10":10535.4992,"H/10":667.9873,"MIT/10":0.0},{"Region":"KR","Team":"ZAN Esports","Player":"YangJun","Role":"Support","E":80,"A":83,"D":32,"DMG":21754,"H":50571,"MIT":9543,"Appearances":6,"Minutes":63.1,"E/10":12.6783,"A/10":13.1537,"D/10":5.0713,"E/D":2.5,"DMG/10":3447.5436,"H/10":8014.4216,"MIT/10":1512.3613},{"Region":"KR","Team":"ZETA DIVISION","Player":"Bernar","Role":"Tank","E":146,"A":67,"D":25,"DMG":53411,"H":7959,"MIT":62249,"Appearances":5,"Minutes":58.9,"E/10":24.7878,"A/10":11.3752,"D/10":4.2445,"E/D":5.84,"DMG/10":9068.0815,"H/10":1351.2733,"MIT/10":10568.5908},{"Region":"KR","Team":"ZETA DIVISION","Player":"knife","Role":"DPS","E":136,"A":9,"D":39,"DMG":60396,"H":3445,"MIT":1303,"Appearances":6,"Minutes":66.4167,"E/10":20.4768,"A/10":1.3551,"D/10":5.872,"E/D":3.4872,"DMG/10":9093.5006,"H/10":518.6951,"MIT/10":196.1857},{"Region":"KR","Team":"ZETA DIVISION","Player":"Mealgaru","Role":"Tank","E":25,"A":2,"D":3,"DMG":4643,"H":1093,"MIT":3167,"Appearances":1,"Minutes":7.5167,"E/10":33.2594,"A/10":2.6608,"D/10":3.9911,"E/D":8.3333,"DMG/10":6176.9401,"H/10":1454.102,"MIT/10":4213.3038},{"Region":"KR","Team":"ZETA DIVISION","Player":"Proper","Role":"DPS","E":143,"A":6,"D":21,"DMG":51178,"H":593,"MIT":1103,"Appearances":6,"Minutes":66.4167,"E/10":21.5307,"A/10":0.9034,"D/10":3.1619,"E/D":6.8095,"DMG/10":7705.596,"H/10":89.2848,"MIT/10":166.0728},{"Region":"KR","Team":"ZETA DIVISION","Player":"Shu","Role":"Support","E":85,"A":100,"D":35,"DMG":33246,"H":41859,"MIT":4295,"Appearances":6,"Minutes":66.4167,"E/10":12.798,"A/10":15.0565,"D/10":5.2698,"E/D":2.4286,"DMG/10":5005.6713,"H/10":6302.4843,"MIT/10":646.675},{"Region":"KR","Team":"ZETA DIVISION","Player":"Viol2t","Role":"Support","E":132,"A":97,"D":29,"DMG":31750,"H":50715,"MIT":3175,"Appearances":6,"Minutes":66.4167,"E/10":19.8745,"A/10":14.6048,"D/10":4.3664,"E/D":4.5517,"DMG/10":4780.4266,"H/10":7635.8846,"MIT/10":478.0427}],"Week 3":[{"Region":"KR","Team":"Cheeseburger","Player":"Argon","Role":"DPS","E":59,"A":5,"D":36,"DMG":37579,"H":547,"MIT":470,"Appearances":6,"Minutes":56.5167,"E/10":10.4394,"A/10":0.8847,"D/10":6.3698,"E/D":1.6389,"DMG/10":6649.189,"H/10":96.7856,"MIT/10":83.1613},{"Region":"KR","Team":"Cheeseburger","Player":"Faith","Role":"Support","E":50,"A":48,"D":25,"DMG":19002,"H":39292,"MIT":14064,"Appearances":6,"Minutes":56.5167,"E/10":8.8469,"A/10":8.4931,"D/10":4.4235,"E/D":2.0,"DMG/10":3362.194,"H/10":6952.2855,"MIT/10":2488.4695},{"Region":"KR","Team":"Cheeseburger","Player":"FARMER","Role":"Tank","E":60,"A":21,"D":34,"DMG":44146,"H":9111,"MIT":39793,"Appearances":5,"Minutes":51.3167,"E/10":11.6921,"A/10":4.0922,"D/10":6.6255,"E/D":1.7647,"DMG/10":8602.6632,"H/10":1775.4466,"MIT/10":7754.4008},{"Region":"KR","Team":"Cheeseburger","Player":"SeungAn","Role":"Tank","E":5,"A":1,"D":3,"DMG":4031,"H":0,"MIT":6582,"Appearances":1,"Minutes":5.2,"E/10":9.6154,"A/10":1.9231,"D/10":5.7692,"E/D":1.6667,"DMG/10":7751.9231,"H/10":0.0,"MIT/10":12657.6923},{"Region":"KR","Team":"Cheeseburger","Player":"WoochaN","Role":"Support","E":51,"A":47,"D":30,"DMG":23536,"H":51685,"MIT":3814,"Appearances":6,"Minutes":56.5167,"E/10":9.0239,"A/10":8.3161,"D/10":5.3082,"E/D":1.7,"DMG/10":4164.4353,"H/10":9145.0899,"MIT/10":674.8452},{"Region":"KR","Team":"Cheeseburger","Player":"Zesin","Role":"DPS","E":52,"A":0,"D":41,"DMG":45989,"H":3466,"MIT":23,"Appearances":6,"Minutes":56.5167,"E/10":9.2008,"A/10":0.0,"D/10":7.2545,"E/D":1.2683,"DMG/10":8137.2457,"H/10":613.2704,"MIT/10":4.0696},{"Region":"KR","Team":"Crazy Raccoon","Player":"CH0R0NG","Role":"Support","E":148,"A":157,"D":57,"DMG":40556,"H":66859,"MIT":17775,"Appearances":8,"Minutes":98.5167,"E/10":15.0228,"A/10":15.9364,"D/10":5.7858,"E/D":2.5965,"DMG/10":4116.6638,"H/10":6786.5674,"MIT/10":1804.2632},{"Region":"KR","Team":"Crazy Raccoon","Player":"HeeSang","Role":"DPS","E":177,"A":18,"D":58,"DMG":78972,"H":2561,"MIT":2289,"Appearances":8,"Minutes":98.5167,"E/10":17.9665,"A/10":1.8271,"D/10":5.8873,"E/D":3.0517,"DMG/10":8016.1056,"H/10":259.956,"MIT/10":232.3465},{"Region":"KR","Team":"Crazy Raccoon","Player":"JunBin","Role":"Tank","E":58,"A":16,"D":27,"DMG":38439,"H":7743,"MIT":39386,"Appearances":4,"Minutes":47.2,"E/10":12.2881,"A/10":3.3898,"D/10":5.7203,"E/D":2.1481,"DMG/10":8143.8559,"H/10":1640.4661,"MIT/10":8344.4915},{"Region":"KR","Team":"Crazy Raccoon","Player":"MAX","Role":"Tank","E":123,"A":59,"D":32,"DMG":51970,"H":2360,"MIT":40714,"Appearances":4,"Minutes":51.3167,"E/10":23.9688,"A/10":11.4972,"D/10":6.2358,"E/D":3.8438,"DMG/10":10127.3141,"H/10":459.8896,"MIT/10":7933.8746},{"Region":"KR","Team":"Crazy Raccoon","Player":"Stalk3r","Role":"DPS","E":187,"A":3,"D":54,"DMG":95952,"H":6669,"MIT":158,"Appearances":8,"Minutes":98.5167,"E/10":18.9816,"A/10":0.3045,"D/10":5.4813,"E/D":3.463,"DMG/10":9739.6718,"H/10":676.9413,"MIT/10":16.0379},{"Region":"KR","Team":"Crazy Raccoon","Player":"vigilante","Role":"Support","E":136,"A":157,"D":51,"DMG":34163,"H":111149,"MIT":101,"Appearances":8,"Minutes":98.5167,"E/10":13.8048,"A/10":15.9364,"D/10":5.1768,"E/D":2.6667,"DMG/10":3467.7381,"H/10":11282.2534,"MIT/10":10.2521},{"Region":"KR","Team":"New Era","Player":"D0D0","Role":"DPS","E":48,"A":0,"D":45,"DMG":30584,"H":1377,"MIT":6692,"Appearances":6,"Minutes":48.1667,"E/10":9.9654,"A/10":0.0,"D/10":9.3426,"E/D":1.0667,"DMG/10":6349.6194,"H/10":285.8824,"MIT/10":1389.3426},{"Region":"KR","Team":"New Era","Player":"MCD","Role":"Tank","E":47,"A":25,"D":35,"DMG":42035,"H":524,"MIT":37814,"Appearances":6,"Minutes":48.1667,"E/10":9.7578,"A/10":5.1903,"D/10":7.2664,"E/D":1.3429,"DMG/10":8726.9896,"H/10":108.7889,"MIT/10":7850.6574},{"Region":"KR","Team":"New Era","Player":"perr","Role":"DPS","E":51,"A":0,"D":37,"DMG":42695,"H":1389,"MIT":0,"Appearances":6,"Minutes":48.1667,"E/10":10.5882,"A/10":0.0,"D/10":7.6817,"E/D":1.3784,"DMG/10":8864.0138,"H/10":288.3737,"MIT/10":0.0},{"Region":"KR","Team":"New Era","Player":"Secret","Role":"Support","E":28,"A":45,"D":37,"DMG":15626,"H":53664,"MIT":1844,"Appearances":6,"Minutes":48.1667,"E/10":5.8131,"A/10":9.3426,"D/10":7.6817,"E/D":0.7568,"DMG/10":3244.1522,"H/10":11141.3149,"MIT/10":382.8374},{"Region":"KR","Team":"New Era","Player":"Yate","Role":"Support","E":27,"A":40,"D":30,"DMG":10193,"H":44901,"MIT":6335,"Appearances":6,"Minutes":48.1667,"E/10":5.6055,"A/10":8.3045,"D/10":6.2284,"E/D":0.9,"DMG/10":2116.1938,"H/10":9322.0069,"MIT/10":1315.2249},{"Region":"KR","Team":"ONSIDE GAMING","Player":"Attack","Role":"Tank","E":156,"A":37,"D":45,"DMG":92501,"H":16306,"MIT":93134,"Appearances":8,"Minutes":88.9667,"E/10":17.5347,"A/10":4.1589,"D/10":5.0581,"E/D":3.4667,"DMG/10":10397.2649,"H/10":1832.8213,"MIT/10":10468.4151},{"Region":"KR","Team":"ONSIDE GAMING","Player":"IRONY","Role":"Support","E":68,"A":134,"D":51,"DMG":32645,"H":95682,"MIT":1644,"Appearances":8,"Minutes":88.9667,"E/10":7.6433,"A/10":15.0618,"D/10":5.7325,"E/D":1.3333,"DMG/10":3669.3518,"H/10":10754.8145,"MIT/10":184.7883},{"Region":"KR","Team":"ONSIDE GAMING","Player":"Kilo","Role":"DPS","E":132,"A":2,"D":69,"DMG":88441,"H":4695,"MIT":594,"Appearances":8,"Minutes":88.9667,"E/10":14.837,"A/10":0.2248,"D/10":7.7557,"E/D":1.913,"DMG/10":9940.9142,"H/10":527.7257,"MIT/10":66.7666},{"Region":"KR","Team":"ONSIDE GAMING","Player":"OPENER","Role":"Support","E":76,"A":109,"D":57,"DMG":33158,"H":67622,"MIT":17582,"Appearances":8,"Minutes":88.9667,"E/10":8.5425,"A/10":12.2518,"D/10":6.4069,"E/D":1.3333,"DMG/10":3727.0139,"H/10":7600.8243,"MIT/10":1976.2458},{"Region":"KR","Team":"ONSIDE GAMING","Player":"SP1NT","Role":"DPS","E":124,"A":9,"D":47,"DMG":69841,"H":1203,"MIT":3708,"Appearances":8,"Minutes":88.9667,"E/10":13.9378,"A/10":1.0116,"D/10":5.2829,"E/D":2.6383,"DMG/10":7850.2435,"H/10":135.2192,"MIT/10":416.7853},{"Region":"KR","Team":"Poker Face","Player":"CARU","Role":"Support","E":51,"A":91,"D":55,"DMG":17241,"H":62774,"MIT":0,"Appearances":6,"Minutes":72.3,"E/10":7.0539,"A/10":12.5864,"D/10":7.6072,"E/D":0.9273,"DMG/10":2384.6473,"H/10":8682.4343,"MIT/10":0.0},{"Region":"KR","Team":"Poker Face","Player":"D4RT","Role":"DPS","E":114,"A":13,"D":50,"DMG":54159,"H":2250,"MIT":4206,"Appearances":6,"Minutes":72.3,"E/10":15.7676,"A/10":1.7981,"D/10":6.9156,"E/D":2.28,"DMG/10":7490.8714,"H/10":311.2033,"MIT/10":581.7427},{"Region":"KR","Team":"Poker Face","Player":"Gur3um","Role":"Tank","E":109,"A":39,"D":49,"DMG":64974,"H":7774,"MIT":51276,"Appearances":6,"Minutes":72.3,"E/10":15.0761,"A/10":5.3942,"D/10":6.7773,"E/D":2.2245,"DMG/10":8986.722,"H/10":1075.242,"MIT/10":7092.1162},{"Region":"KR","Team":"Poker Face","Player":"M1NUT2","Role":"DPS","E":99,"A":0,"D":65,"DMG":63661,"H":2929,"MIT":0,"Appearances":6,"Minutes":72.3,"E/10":13.6929,"A/10":0.0,"D/10":8.9903,"E/D":1.5231,"DMG/10":8805.1176,"H/10":405.1176,"MIT/10":0.0},{"Region":"KR","Team":"Poker Face","Player":"Sp1nel","Role":"Support","E":15,"A":24,"D":12,"DMG":4398,"H":7704,"MIT":5152,"Appearances":1,"Minutes":12.5,"E/10":12.0,"A/10":19.2,"D/10":9.6,"E/D":1.25,"DMG/10":3518.4,"H/10":6163.2,"MIT/10":4121.6},{"Region":"KR","Team":"Poker Face","Player":"TenTen","Role":"Support","E":58,"A":60,"D":41,"DMG":20586,"H":37306,"MIT":8303,"Appearances":5,"Minutes":59.8,"E/10":9.699,"A/10":10.0334,"D/10":6.8562,"E/D":1.4146,"DMG/10":3442.4749,"H/10":6238.4615,"MIT/10":1388.4615},{"Region":"KR","Team":"T1","Player":"Bliss","Role":"Support","E":136,"A":132,"D":36,"DMG":37585,"H":55651,"MIT":17702,"Appearances":8,"Minutes":88.7333,"E/10":15.3268,"A/10":14.876,"D/10":4.0571,"E/D":3.7778,"DMG/10":4235.725,"H/10":6271.713,"MIT/10":1994.9662},{"Region":"KR","Team":"T1","Player":"DONGHAK","Role":"Tank","E":133,"A":48,"D":20,"DMG":52812,"H":9623,"MIT":41253,"Appearances":6,"Minutes":64.1,"E/10":20.7488,"A/10":7.4883,"D/10":3.1201,"E/D":6.65,"DMG/10":8239.0016,"H/10":1501.248,"MIT/10":6435.7254},{"Region":"KR","Team":"T1","Player":"Jasm1ne","Role":"Tank","E":33,"A":15,"D":20,"DMG":22280,"H":158,"MIT":18822,"Appearances":2,"Minutes":24.6333,"E/10":13.3965,"A/10":6.0893,"D/10":8.1191,"E/D":1.65,"DMG/10":9044.6549,"H/10":64.1407,"MIT/10":7640.866},{"Region":"KR","Team":"T1","Player":"Proud","Role":"DPS","E":194,"A":0,"D":43,"DMG":105153,"H":6169,"MIT":0,"Appearances":8,"Minutes":88.7333,"E/10":21.8633,"A/10":0.0,"D/10":4.846,"E/D":4.5116,"DMG/10":11850.4508,"H/10":695.2292,"MIT/10":0.0},{"Region":"KR","Team":"T1","Player":"skewed","Role":"Support","E":111,"A":149,"D":34,"DMG":34313,"H":98352,"MIT":2326,"Appearances":8,"Minutes":88.7333,"E/10":12.5094,"A/10":16.7919,"D/10":3.8317,"E/D":3.2647,"DMG/10":3866.9797,"H/10":11083.997,"MIT/10":262.1337},{"Region":"KR","Team":"T1","Player":"ZEST","Role":"DPS","E":169,"A":17,"D":42,"DMG":65320,"H":1504,"MIT":2699,"Appearances":8,"Minutes":88.7333,"E/10":19.0458,"A/10":1.9159,"D/10":4.7333,"E/D":4.0238,"DMG/10":7361.3824,"H/10":169.4966,"MIT/10":304.1698},{"Region":"KR","Team":"Team Falcons","Player":"Checkmate","Role":"DPS","E":154,"A":7,"D":42,"DMG":52989,"H":1745,"MIT":3893,"Appearances":6,"Minutes":78.3167,"E/10":19.6638,"A/10":0.8938,"D/10":5.3628,"E/D":3.6667,"DMG/10":6765.9928,"H/10":222.8134,"MIT/10":497.0845},{"Region":"KR","Team":"Team Falcons","Player":"ChiYo","Role":"Support","E":142,"A":139,"D":38,"DMG":31782,"H":60967,"MIT":15854,"Appearances":6,"Minutes":78.3167,"E/10":18.1315,"A/10":17.7485,"D/10":4.8521,"E/D":3.7368,"DMG/10":4058.14,"H/10":7784.6776,"MIT/10":2024.3456},{"Region":"KR","Team":"Team Falcons","Player":"Fielder","Role":"Support","E":90,"A":182,"D":40,"DMG":27981,"H":78348,"MIT":0,"Appearances":6,"Minutes":78.3167,"E/10":11.4918,"A/10":23.239,"D/10":5.1075,"E/D":2.25,"DMG/10":3572.8027,"H/10":10004.0009,"MIT/10":0.0},{"Region":"KR","Team":"Team Falcons","Player":"MER1T","Role":"DPS","E":183,"A":4,"D":44,"DMG":85310,"H":4441,"MIT":215,"Appearances":6,"Minutes":78.3167,"E/10":23.3667,"A/10":0.5107,"D/10":5.6182,"E/D":4.1591,"DMG/10":10892.9559,"H/10":567.0568,"MIT/10":27.4526},{"Region":"KR","Team":"Team Falcons","Player":"SOMEONE","Role":"Tank","E":187,"A":97,"D":29,"DMG":60602,"H":6825,"MIT":67503,"Appearances":6,"Minutes":78.3167,"E/10":23.8774,"A/10":12.3856,"D/10":3.7029,"E/D":6.4483,"DMG/10":7738.0719,"H/10":871.462,"MIT/10":8619.2381},{"Region":"KR","Team":"ZAN Esports","Player":"A1IEN","Role":"DPS","E":117,"A":0,"D":36,"DMG":65319,"H":2047,"MIT":112,"Appearances":6,"Minutes":65.35,"E/10":17.9036,"A/10":0.0,"D/10":5.5088,"E/D":3.25,"DMG/10":9995.2563,"H/10":313.2364,"MIT/10":17.1385},{"Region":"KR","Team":"ZAN Esports","Player":"Becky","Role":"DPS","E":106,"A":14,"D":39,"DMG":51398,"H":2341,"MIT":4580,"Appearances":6,"Minutes":65.35,"E/10":16.2204,"A/10":2.1423,"D/10":5.9679,"E/D":2.7179,"DMG/10":7865.0344,"H/10":358.2249,"MIT/10":700.8416},{"Region":"KR","Team":"ZAN Esports","Player":"Havira","Role":"Support","E":8,"A":18,"D":7,"DMG":2972,"H":14538,"MIT":662,"Appearances":1,"Minutes":15.35,"E/10":5.2117,"A/10":11.7264,"D/10":4.5603,"E/D":1.1429,"DMG/10":1936.1564,"H/10":9471.0098,"MIT/10":431.2704},{"Region":"KR","Team":"ZAN Esports","Player":"HEISER","Role":"Tank","E":111,"A":45,"D":39,"DMG":64755,"H":5010,"MIT":75153,"Appearances":6,"Minutes":65.35,"E/10":16.9855,"A/10":6.886,"D/10":5.9679,"E/D":2.8462,"DMG/10":9908.9518,"H/10":766.6412,"MIT/10":11500.0765},{"Region":"KR","Team":"ZAN Esports","Player":"KIVIS","Role":"Support","E":76,"A":94,"D":38,"DMG":37965,"H":52996,"MIT":0,"Appearances":6,"Minutes":65.35,"E/10":11.6297,"A/10":14.3841,"D/10":5.8148,"E/D":2.0,"DMG/10":5809.4874,"H/10":8109.5639,"MIT/10":0.0},{"Region":"KR","Team":"ZAN Esports","Player":"YangJun","Role":"Support","E":58,"A":71,"D":27,"DMG":17778,"H":36463,"MIT":11597,"Appearances":5,"Minutes":50.0,"E/10":11.6,"A/10":14.2,"D/10":5.4,"E/D":2.1481,"DMG/10":3555.6,"H/10":7292.6,"MIT/10":2319.4},{"Region":"KR","Team":"ZETA DIVISION","Player":"Bernar","Role":"Tank","E":84,"A":38,"D":23,"DMG":36914,"H":1091,"MIT":26539,"Appearances":4,"Minutes":35.75,"E/10":23.4965,"A/10":10.6294,"D/10":6.4336,"E/D":3.6522,"DMG/10":10325.5944,"H/10":305.1748,"MIT/10":7423.4965},{"Region":"KR","Team":"ZETA DIVISION","Player":"knife","Role":"DPS","E":153,"A":5,"D":41,"DMG":70485,"H":3427,"MIT":2596,"Appearances":8,"Minutes":76.1,"E/10":20.1051,"A/10":0.657,"D/10":5.3876,"E/D":3.7317,"DMG/10":9262.1551,"H/10":450.3285,"MIT/10":341.1301},{"Region":"KR","Team":"ZETA DIVISION","Player":"Mealgaru","Role":"Tank","E":87,"A":34,"D":13,"DMG":39393,"H":8782,"MIT":33921,"Appearances":4,"Minutes":40.35,"E/10":21.5613,"A/10":8.4263,"D/10":3.2218,"E/D":6.6923,"DMG/10":9762.8253,"H/10":2176.456,"MIT/10":8406.6914},{"Region":"KR","Team":"ZETA DIVISION","Player":"Proper","Role":"DPS","E":162,"A":7,"D":30,"DMG":66124,"H":651,"MIT":2529,"Appearances":8,"Minutes":76.1,"E/10":21.2878,"A/10":0.9198,"D/10":3.9422,"E/D":5.4,"DMG/10":8689.0933,"H/10":85.5453,"MIT/10":332.3259},{"Region":"KR","Team":"ZETA DIVISION","Player":"Shu","Role":"Support","E":100,"A":136,"D":40,"DMG":34903,"H":71096,"MIT":2871,"Appearances":8,"Minutes":76.1,"E/10":13.1406,"A/10":17.8712,"D/10":5.2562,"E/D":2.5,"DMG/10":4586.4652,"H/10":9342.4442,"MIT/10":377.2668},{"Region":"KR","Team":"ZETA DIVISION","Player":"Viol2t","Role":"Support","E":124,"A":115,"D":36,"DMG":41945,"H":58685,"MIT":6968,"Appearances":8,"Minutes":76.1,"E/10":16.2943,"A/10":15.1117,"D/10":4.7306,"E/D":3.4444,"DMG/10":5511.8265,"H/10":7711.5637,"MIT/10":915.6373}],"Week 4":[{"Region":"KR","Team":"Cheeseburger","Player":"Argon","Role":"DPS","E":95,"A":0,"D":32,"DMG":45277,"H":461,"MIT":51,"Appearances":6,"Minutes":63.75,"E/10":14.902,"A/10":0.0,"D/10":5.0196,"E/D":2.9688,"DMG/10":7102.2745,"H/10":72.3137,"MIT/10":8.0},{"Region":"KR","Team":"Cheeseburger","Player":"Faith","Role":"Support","E":55,"A":89,"D":27,"DMG":21637,"H":47736,"MIT":27782,"Appearances":6,"Minutes":63.75,"E/10":8.6275,"A/10":13.9608,"D/10":4.2353,"E/D":2.037,"DMG/10":3394.0392,"H/10":7488.0,"MIT/10":4357.9608},{"Region":"KR","Team":"Cheeseburger","Player":"FARMER","Role":"Tank","E":86,"A":16,"D":20,"DMG":41694,"H":11122,"MIT":52751,"Appearances":4,"Minutes":43.7833,"E/10":19.6422,"A/10":3.6544,"D/10":4.5679,"E/D":4.3,"DMG/10":9522.8017,"H/10":2540.236,"MIT/10":12048.1919},{"Region":"KR","Team":"Cheeseburger","Player":"SeungAn","Role":"Tank","E":30,"A":10,"D":8,"DMG":17018,"H":3250,"MIT":32069,"Appearances":2,"Minutes":19.9667,"E/10":15.025,"A/10":5.0083,"D/10":4.0067,"E/D":3.75,"DMG/10":8523.2053,"H/10":1627.7129,"MIT/10":16061.2688},{"Region":"KR","Team":"Cheeseburger","Player":"WoochaN","Role":"Support","E":64,"A":74,"D":30,"DMG":35123,"H":44589,"MIT":3187,"Appearances":6,"Minutes":63.75,"E/10":10.0392,"A/10":11.6078,"D/10":4.7059,"E/D":2.1333,"DMG/10":5509.4902,"H/10":6994.3529,"MIT/10":499.9216},{"Region":"KR","Team":"Cheeseburger","Player":"Zesin","Role":"DPS","E":86,"A":13,"D":44,"DMG":60658,"H":961,"MIT":534,"Appearances":6,"Minutes":63.75,"E/10":13.4902,"A/10":2.0392,"D/10":6.902,"E/D":1.9545,"DMG/10":9514.9804,"H/10":150.7451,"MIT/10":83.7647},{"Region":"KR","Team":"Crazy Raccoon","Player":"CH0R0NG","Role":"Support","E":81,"A":116,"D":17,"DMG":21463,"H":39754,"MIT":7555,"Appearances":6,"Minutes":59.0333,"E/10":13.7211,"A/10":19.6499,"D/10":2.8797,"E/D":4.7647,"DMG/10":3635.7425,"H/10":6734.1615,"MIT/10":1279.7854},{"Region":"KR","Team":"Crazy Raccoon","Player":"HeeSang","Role":"DPS","E":103,"A":23,"D":16,"DMG":38537,"H":578,"MIT":1034,"Appearances":5,"Minutes":47.8833,"E/10":21.5106,"A/10":4.8033,"D/10":3.3415,"E/D":6.4375,"DMG/10":8048.103,"H/10":120.7101,"MIT/10":215.9415},{"Region":"KR","Team":"Crazy Raccoon","Player":"JunBin","Role":"Tank","E":114,"A":39,"D":13,"DMG":45027,"H":5051,"MIT":39310,"Appearances":5,"Minutes":50.3333,"E/10":22.649,"A/10":7.7483,"D/10":2.5828,"E/D":8.7692,"DMG/10":8945.7616,"H/10":1003.5099,"MIT/10":7809.9338},{"Region":"KR","Team":"Crazy Raccoon","Player":"LIP","Role":"DPS","E":17,"A":1,"D":5,"DMG":10557,"H":0,"MIT":132,"Appearances":1,"Minutes":11.15,"E/10":15.2466,"A/10":0.8969,"D/10":4.4843,"E/D":3.4,"DMG/10":9468.1614,"H/10":0.0,"MIT/10":118.3857},{"Region":"KR","Team":"Crazy Raccoon","Player":"MAX","Role":"Tank","E":8,"A":3,"D":3,"DMG":5336,"H":1923,"MIT":18842,"Appearances":1,"Minutes":8.7,"E/10":9.1954,"A/10":3.4483,"D/10":3.4483,"E/D":2.6667,"DMG/10":6133.3333,"H/10":2210.3448,"MIT/10":21657.4713},{"Region":"KR","Team":"Crazy Raccoon","Player":"Stalk3r","Role":"DPS","E":127,"A":7,"D":22,"DMG":62026,"H":1016,"MIT":1809,"Appearances":6,"Minutes":59.0333,"E/10":21.5133,"A/10":1.1858,"D/10":3.7267,"E/D":5.7727,"DMG/10":10506.9452,"H/10":172.1062,"MIT/10":306.437},{"Region":"KR","Team":"Crazy Raccoon","Player":"vigilante","Role":"Support","E":82,"A":80,"D":21,"DMG":25594,"H":46132,"MIT":1305,"Appearances":6,"Minutes":59.0333,"E/10":13.8905,"A/10":13.5517,"D/10":3.5573,"E/D":3.9048,"DMG/10":4335.5167,"H/10":7814.568,"MIT/10":221.0615},{"Region":"KR","Team":"New Era","Player":"D0D0","Role":"DPS","E":46,"A":0,"D":41,"DMG":31305,"H":655,"MIT":0,"Appearances":6,"Minutes":59.15,"E/10":7.7768,"A/10":0.0,"D/10":6.9315,"E/D":1.122,"DMG/10":5292.4768,"H/10":110.7354,"MIT/10":0.0},{"Region":"KR","Team":"New Era","Player":"MCD","Role":"Support","E":24,"A":39,"D":38,"DMG":28024,"H":46841,"MIT":1624,"Appearances":6,"Minutes":59.15,"E/10":4.0575,"A/10":6.5934,"D/10":6.4243,"E/D":0.6316,"DMG/10":4737.7853,"H/10":7919.0194,"MIT/10":274.5562},{"Region":"KR","Team":"New Era","Player":"perr","Role":"DPS","E":36,"A":4,"D":46,"DMG":46521,"H":1475,"MIT":1002,"Appearances":6,"Minutes":59.15,"E/10":6.0862,"A/10":0.6762,"D/10":7.7768,"E/D":0.7826,"DMG/10":7864.9197,"H/10":249.366,"MIT/10":169.3998},{"Region":"KR","Team":"New Era","Player":"Secret","Role":"Support","E":17,"A":43,"D":39,"DMG":18163,"H":43082,"MIT":23896,"Appearances":6,"Minutes":59.15,"E/10":2.874,"A/10":7.2697,"D/10":6.5934,"E/D":0.4359,"DMG/10":3070.6678,"H/10":7283.5165,"MIT/10":4039.8986},{"Region":"KR","Team":"New Era","Player":"Yate","Role":"Tank","E":34,"A":8,"D":38,"DMG":30391,"H":10408,"MIT":26487,"Appearances":6,"Minutes":59.15,"E/10":5.7481,"A/10":1.3525,"D/10":6.4243,"E/D":0.8947,"DMG/10":5137.9544,"H/10":1759.5943,"MIT/10":4477.9374},{"Region":"KR","Team":"ONSIDE GAMING","Player":"Attack","Role":"Tank","E":183,"A":56,"D":38,"DMG":86899,"H":13890,"MIT":96746,"Appearances":8,"Minutes":78.4167,"E/10":23.3369,"A/10":7.1413,"D/10":4.8459,"E/D":4.8158,"DMG/10":11081.7003,"H/10":1771.3071,"MIT/10":12337.4283},{"Region":"KR","Team":"ONSIDE GAMING","Player":"IRONY","Role":"Support","E":96,"A":150,"D":32,"DMG":33015,"H":95556,"MIT":327,"Appearances":8,"Minutes":78.4167,"E/10":12.2423,"A/10":19.1286,"D/10":4.0808,"E/D":3.0,"DMG/10":4210.2019,"H/10":12185.6748,"MIT/10":41.7003},{"Region":"KR","Team":"ONSIDE GAMING","Player":"Kilo","Role":"DPS","E":143,"A":1,"D":48,"DMG":89766,"H":3569,"MIT":61,"Appearances":8,"Minutes":78.4167,"E/10":18.2359,"A/10":0.1275,"D/10":6.1211,"E/D":2.9792,"DMG/10":11447.3114,"H/10":455.1328,"MIT/10":7.779},{"Region":"KR","Team":"ONSIDE GAMING","Player":"OPENER","Role":"Support","E":95,"A":130,"D":33,"DMG":27381,"H":66743,"MIT":21531,"Appearances":8,"Minutes":78.4167,"E/10":12.1148,"A/10":16.5781,"D/10":4.2083,"E/D":2.8788,"DMG/10":3491.7322,"H/10":8511.3284,"MIT/10":2745.7173},{"Region":"KR","Team":"ONSIDE GAMING","Player":"SP1NT","Role":"DPS","E":160,"A":5,"D":40,"DMG":67265,"H":1510,"MIT":4292,"Appearances":8,"Minutes":78.4167,"E/10":20.4038,"A/10":0.6376,"D/10":5.101,"E/D":4.0,"DMG/10":8577.8959,"H/10":192.5611,"MIT/10":547.3326},{"Region":"KR","Team":"Poker Face","Player":"CARU","Role":"Support","E":33,"A":50,"D":46,"DMG":16082,"H":59247,"MIT":990,"Appearances":6,"Minutes":56.4,"E/10":5.8511,"A/10":8.8652,"D/10":8.156,"E/D":0.7174,"DMG/10":2851.4184,"H/10":10504.7872,"MIT/10":175.5319},{"Region":"KR","Team":"Poker Face","Player":"D4RT","Role":"DPS","E":66,"A":6,"D":45,"DMG":37428,"H":464,"MIT":0,"Appearances":6,"Minutes":56.4,"E/10":11.7021,"A/10":1.0638,"D/10":7.9787,"E/D":1.4667,"DMG/10":6636.1702,"H/10":82.2695,"MIT/10":0.0},{"Region":"KR","Team":"Poker Face","Player":"FEARFUL","Role":"Tank","E":37,"A":8,"D":14,"DMG":24593,"H":7079,"MIT":40202,"Appearances":2,"Minutes":26.8833,"E/10":13.7632,"A/10":2.9758,"D/10":5.2077,"E/D":2.6429,"DMG/10":9148.0471,"H/10":2633.23,"MIT/10":14954.2467},{"Region":"KR","Team":"Poker Face","Player":"Gur3um","Role":"Tank","E":32,"A":6,"D":28,"DMG":25940,"H":4832,"MIT":21787,"Appearances":4,"Minutes":29.5167,"E/10":10.8413,"A/10":2.0327,"D/10":9.4862,"E/D":1.1429,"DMG/10":8788.2552,"H/10":1637.0412,"MIT/10":7381.2535},{"Region":"KR","Team":"Poker Face","Player":"M1NUT2","Role":"DPS","E":56,"A":0,"D":47,"DMG":55022,"H":4230,"MIT":0,"Appearances":6,"Minutes":56.4,"E/10":9.9291,"A/10":0.0,"D/10":8.3333,"E/D":1.1915,"DMG/10":9755.6738,"H/10":750.0,"MIT/10":0.0},{"Region":"KR","Team":"Poker Face","Player":"Sp1nel","Role":"Support","E":4,"A":7,"D":8,"DMG":2904,"H":6244,"MIT":3760,"Appearances":1,"Minutes":7.55,"E/10":5.298,"A/10":9.2715,"D/10":10.596,"E/D":0.5,"DMG/10":3846.3576,"H/10":8270.1987,"MIT/10":4980.1325},{"Region":"KR","Team":"Poker Face","Player":"TenTen","Role":"Support","E":33,"A":35,"D":38,"DMG":27126,"H":35089,"MIT":3893,"Appearances":5,"Minutes":48.85,"E/10":6.7554,"A/10":7.1648,"D/10":7.7789,"E/D":0.8684,"DMG/10":5552.9171,"H/10":7183.0092,"MIT/10":796.9294},{"Region":"KR","Team":"T1","Player":"Bliss","Role":"Support","E":90,"A":98,"D":48,"DMG":27596,"H":54686,"MIT":10210,"Appearances":7,"Minutes":86.7167,"E/10":10.3786,"A/10":11.3012,"D/10":5.5353,"E/D":1.875,"DMG/10":3182.3179,"H/10":6306.2848,"MIT/10":1177.3977},{"Region":"KR","Team":"T1","Player":"DONGHAK","Role":"Tank","E":152,"A":43,"D":40,"DMG":68146,"H":16319,"MIT":66290,"Appearances":7,"Minutes":86.7167,"E/10":17.5283,"A/10":4.9587,"D/10":4.6127,"E/D":3.8,"DMG/10":7858.4663,"H/10":1881.8758,"MIT/10":7644.4359},{"Region":"KR","Team":"T1","Player":"Proud","Role":"DPS","E":133,"A":0,"D":57,"DMG":90863,"H":5467,"MIT":0,"Appearances":7,"Minutes":86.7167,"E/10":15.3373,"A/10":0.0,"D/10":6.5731,"E/D":2.3333,"DMG/10":10478.1472,"H/10":630.444,"MIT/10":0.0},{"Region":"KR","Team":"T1","Player":"skewed","Role":"Support","E":94,"A":141,"D":41,"DMG":35292,"H":90356,"MIT":848,"Appearances":7,"Minutes":86.7167,"E/10":10.8399,"A/10":16.2599,"D/10":4.728,"E/D":2.2927,"DMG/10":4069.8059,"H/10":10419.681,"MIT/10":97.7897},{"Region":"KR","Team":"T1","Player":"ZEST","Role":"DPS","E":148,"A":3,"D":32,"DMG":59424,"H":818,"MIT":4488,"Appearances":7,"Minutes":86.7167,"E/10":17.0671,"A/10":0.346,"D/10":3.6902,"E/D":4.625,"DMG/10":6852.6619,"H/10":94.3302,"MIT/10":517.5476},{"Region":"KR","Team":"Team Falcons","Player":"Checkmate","Role":"DPS","E":129,"A":32,"D":46,"DMG":64213,"H":2127,"MIT":23847,"Appearances":8,"Minutes":80.2833,"E/10":16.0681,"A/10":3.9859,"D/10":5.7297,"E/D":2.8043,"DMG/10":7998.2977,"H/10":264.9367,"MIT/10":2970.355},{"Region":"KR","Team":"Team Falcons","Player":"ChiYo","Role":"Support","E":88,"A":88,"D":43,"DMG":36041,"H":61278,"MIT":18371,"Appearances":8,"Minutes":80.2833,"E/10":10.9612,"A/10":10.9612,"D/10":5.356,"E/D":2.0465,"DMG/10":4489.2257,"H/10":7632.7175,"MIT/10":2288.2707},{"Region":"KR","Team":"Team Falcons","Player":"Fielder","Role":"Support","E":65,"A":125,"D":41,"DMG":29371,"H":100676,"MIT":2569,"Appearances":8,"Minutes":80.2833,"E/10":8.0963,"A/10":15.5699,"D/10":5.1069,"E/D":1.5854,"DMG/10":3658.4181,"H/10":12540.0872,"MIT/10":319.9917},{"Region":"KR","Team":"Team Falcons","Player":"Hanbin","Role":"Tank","E":133,"A":26,"D":43,"DMG":65226,"H":6319,"MIT":117444,"Appearances":8,"Minutes":80.2833,"E/10":16.5663,"A/10":3.2385,"D/10":5.356,"E/D":3.093,"DMG/10":8124.4758,"H/10":787.0874,"MIT/10":14628.6901},{"Region":"KR","Team":"Team Falcons","Player":"MER1T","Role":"DPS","E":129,"A":8,"D":48,"DMG":84024,"H":3083,"MIT":1628,"Appearances":8,"Minutes":80.2833,"E/10":16.0681,"A/10":0.9965,"D/10":5.9788,"E/D":2.6875,"DMG/10":10465.9332,"H/10":384.0149,"MIT/10":202.7818},{"Region":"KR","Team":"ZAN Esports","Player":"A1IEN","Role":"DPS","E":128,"A":0,"D":36,"DMG":69081,"H":3902,"MIT":0,"Appearances":6,"Minutes":66.5833,"E/10":19.224,"A/10":0.0,"D/10":5.4068,"E/D":3.5556,"DMG/10":10375.1189,"H/10":586.0325,"MIT/10":0.0},{"Region":"KR","Team":"ZAN Esports","Player":"Becky","Role":"DPS","E":128,"A":8,"D":35,"DMG":52284,"H":347,"MIT":0,"Appearances":6,"Minutes":66.5833,"E/10":19.224,"A/10":1.2015,"D/10":5.2566,"E/D":3.6571,"DMG/10":7852.4155,"H/10":52.1151,"MIT/10":0.0},{"Region":"KR","Team":"ZAN Esports","Player":"HEISER","Role":"Tank","E":125,"A":23,"D":39,"DMG":58916,"H":13568,"MIT":42191,"Appearances":6,"Minutes":66.5833,"E/10":18.7735,"A/10":3.4543,"D/10":5.8573,"E/D":3.2051,"DMG/10":8848.4606,"H/10":2037.7472,"MIT/10":6336.5707},{"Region":"KR","Team":"ZAN Esports","Player":"KIVIS","Role":"Support","E":74,"A":103,"D":31,"DMG":28881,"H":60597,"MIT":252,"Appearances":6,"Minutes":66.5833,"E/10":11.1139,"A/10":15.4693,"D/10":4.6558,"E/D":2.3871,"DMG/10":4337.572,"H/10":9100.9262,"MIT/10":37.8473},{"Region":"KR","Team":"ZAN Esports","Player":"YangJun","Role":"Support","E":73,"A":72,"D":33,"DMG":20680,"H":42587,"MIT":6771,"Appearances":6,"Minutes":66.5833,"E/10":10.9637,"A/10":10.8135,"D/10":4.9562,"E/D":2.2121,"DMG/10":3105.8824,"H/10":6396.0451,"MIT/10":1016.9212},{"Region":"KR","Team":"ZETA DIVISION","Player":"Bernar","Role":"Tank","E":71,"A":17,"D":14,"DMG":36675,"H":5162,"MIT":41611,"Appearances":3,"Minutes":36.3833,"E/10":19.5144,"A/10":4.6725,"D/10":3.8479,"E/D":5.0714,"DMG/10":10080.1649,"H/10":1418.7815,"MIT/10":11436.8301},{"Region":"KR","Team":"ZETA DIVISION","Player":"knife","Role":"DPS","E":136,"A":13,"D":50,"DMG":73135,"H":3775,"MIT":700,"Appearances":7,"Minutes":80.2333,"E/10":16.9506,"A/10":1.6203,"D/10":6.2318,"E/D":2.72,"DMG/10":9115.2887,"H/10":470.5027,"MIT/10":87.2455},{"Region":"KR","Team":"ZETA DIVISION","Player":"Mealgaru","Role":"Tank","E":76,"A":23,"D":20,"DMG":33298,"H":8485,"MIT":39180,"Appearances":4,"Minutes":43.85,"E/10":17.3318,"A/10":5.2452,"D/10":4.561,"E/D":3.8,"DMG/10":7593.6146,"H/10":1935.0057,"MIT/10":8935.0057},{"Region":"KR","Team":"ZETA DIVISION","Player":"Proper","Role":"DPS","E":141,"A":9,"D":30,"DMG":62012,"H":1442,"MIT":5475,"Appearances":7,"Minutes":80.2333,"E/10":17.5737,"A/10":1.1217,"D/10":3.7391,"E/D":4.7,"DMG/10":7728.9572,"H/10":179.7258,"MIT/10":682.3847},{"Region":"KR","Team":"ZETA DIVISION","Player":"Shu","Role":"Support","E":82,"A":106,"D":38,"DMG":40061,"H":62054,"MIT":4167,"Appearances":7,"Minutes":80.2333,"E/10":10.2202,"A/10":13.2115,"D/10":4.7362,"E/D":2.1579,"DMG/10":4993.0619,"H/10":7734.1919,"MIT/10":519.3602},{"Region":"KR","Team":"ZETA DIVISION","Player":"Viol2t","Role":"Support","E":116,"A":69,"D":42,"DMG":54881,"H":54101,"MIT":7023,"Appearances":7,"Minutes":80.2333,"E/10":14.4578,"A/10":8.5999,"D/10":5.2347,"E/D":2.7619,"DMG/10":6840.1745,"H/10":6742.958,"MIT/10":875.322}],"Seeding Decider & LCQ":[{"Region":"KR","Team":"Cheeseburger","Player":"Argon","Role":"DPS","E":116,"A":9,"D":35,"DMG":67454,"H":2096,"MIT":3351,"Appearances":8,"Minutes":86.3,"E/10":13.4415,"A/10":1.0429,"D/10":4.0556,"E/D":3.3143,"DMG/10":7816.2225,"H/10":242.8737,"MIT/10":388.2966},{"Region":"KR","Team":"Cheeseburger","Player":"Faith","Role":"Support","E":70,"A":67,"D":21,"DMG":14768,"H":52985,"MIT":864,"Appearances":8,"Minutes":86.3,"E/10":8.1112,"A/10":7.7636,"D/10":2.4334,"E/D":3.3333,"DMG/10":1711.2399,"H/10":6139.6292,"MIT/10":100.1159},{"Region":"KR","Team":"Cheeseburger","Player":"SeungAn","Role":"Tank","E":90,"A":59,"D":35,"DMG":67222,"H":8852,"MIT":67282,"Appearances":8,"Minutes":86.3,"E/10":10.4287,"A/10":6.8366,"D/10":4.0556,"E/D":2.5714,"DMG/10":7789.3395,"H/10":1025.7242,"MIT/10":7796.292},{"Region":"KR","Team":"Cheeseburger","Player":"WoochaN","Role":"Support","E":70,"A":87,"D":32,"DMG":38705,"H":73037,"MIT":6750,"Appearances":8,"Minutes":86.3,"E/10":8.1112,"A/10":10.0811,"D/10":3.708,"E/D":2.1875,"DMG/10":4484.9363,"H/10":8463.1518,"MIT/10":782.1553},{"Region":"KR","Team":"Cheeseburger","Player":"Zesin","Role":"DPS","E":106,"A":12,"D":42,"DMG":92097,"H":3423,"MIT":10263,"Appearances":8,"Minutes":86.3,"E/10":12.2827,"A/10":1.3905,"D/10":4.8667,"E/D":2.5238,"DMG/10":10671.7265,"H/10":396.6396,"MIT/10":1189.2236},{"Region":"KR","Team":"Crazy Raccoon","Player":"CH0R0NG","Role":"Support","E":123,"A":142,"D":39,"DMG":29480,"H":66666,"MIT":5972,"Appearances":9,"Minutes":95.1167,"E/10":12.9315,"A/10":14.929,"D/10":4.1002,"E/D":3.1538,"DMG/10":3099.3517,"H/10":7008.8663,"MIT/10":627.8605},{"Region":"KR","Team":"Crazy Raccoon","Player":"HeeSang","Role":"DPS","E":171,"A":13,"D":42,"DMG":87323,"H":2860,"MIT":6126,"Appearances":9,"Minutes":95.1167,"E/10":17.9779,"A/10":1.3667,"D/10":4.4156,"E/D":4.0714,"DMG/10":9180.6203,"H/10":300.6834,"MIT/10":644.0512},{"Region":"KR","Team":"Crazy Raccoon","Player":"JunBin","Role":"Tank","E":51,"A":18,"D":17,"DMG":30119,"H":3304,"MIT":24066,"Appearances":4,"Minutes":33.6667,"E/10":15.1485,"A/10":5.3465,"D/10":5.0495,"E/D":3.0,"DMG/10":8946.2376,"H/10":981.3861,"MIT/10":7148.3168},{"Region":"KR","Team":"Crazy Raccoon","Player":"MAX","Role":"Tank","E":120,"A":63,"D":21,"DMG":56298,"H":4944,"MIT":63994,"Appearances":5,"Minutes":61.45,"E/10":19.5281,"A/10":10.2522,"D/10":3.4174,"E/D":5.7143,"DMG/10":9161.5948,"H/10":804.5566,"MIT/10":10413.9951},{"Region":"KR","Team":"Crazy Raccoon","Player":"Stalk3r","Role":"DPS","E":187,"A":11,"D":54,"DMG":122582,"H":3456,"MIT":8950,"Appearances":9,"Minutes":95.1167,"E/10":19.6601,"A/10":1.1565,"D/10":5.6772,"E/D":3.463,"DMG/10":12887.5416,"H/10":363.3433,"MIT/10":940.9497},{"Region":"KR","Team":"Crazy Raccoon","Player":"vigilante","Role":"Support","E":101,"A":177,"D":47,"DMG":43269,"H":99747,"MIT":889,"Appearances":9,"Minutes":95.1167,"E/10":10.6185,"A/10":18.6087,"D/10":4.9413,"E/D":2.1489,"DMG/10":4549.045,"H/10":10486.8057,"MIT/10":93.4642},{"Region":"KR","Team":"ONSIDE GAMING","Player":"Attack","Role":"Tank","E":150,"A":63,"D":77,"DMG":109940,"H":17720,"MIT":127361,"Appearances":10,"Minutes":118.05,"E/10":12.7065,"A/10":5.3367,"D/10":6.5227,"E/D":1.9481,"DMG/10":9313.003,"H/10":1501.0589,"MIT/10":10788.7336},{"Region":"KR","Team":"ONSIDE GAMING","Player":"IRONY","Role":"Support","E":70,"A":128,"D":80,"DMG":44597,"H":137932,"MIT":2094,"Appearances":10,"Minutes":118.05,"E/10":5.9297,"A/10":10.8429,"D/10":6.7768,"E/D":0.875,"DMG/10":3777.806,"H/10":11684.2016,"MIT/10":177.3825},{"Region":"KR","Team":"ONSIDE GAMING","Player":"Kilo","Role":"DPS","E":151,"A":1,"D":96,"DMG":125673,"H":6011,"MIT":6811,"Appearances":10,"Minutes":118.05,"E/10":12.7912,"A/10":0.0847,"D/10":8.1321,"E/D":1.5729,"DMG/10":10645.7433,"H/10":509.191,"MIT/10":576.9589},{"Region":"KR","Team":"ONSIDE GAMING","Player":"OPENER","Role":"Support","E":79,"A":118,"D":82,"DMG":33648,"H":89662,"MIT":17513,"Appearances":10,"Minutes":118.05,"E/10":6.6921,"A/10":9.9958,"D/10":6.9462,"E/D":0.9634,"DMG/10":2850.3177,"H/10":7595.2562,"MIT/10":1483.5239},{"Region":"KR","Team":"ONSIDE GAMING","Player":"SP1NT","Role":"DPS","E":143,"A":22,"D":81,"DMG":92517,"H":3778,"MIT":3308,"Appearances":10,"Minutes":118.05,"E/10":12.1135,"A/10":1.8636,"D/10":6.8615,"E/D":1.7654,"DMG/10":7837.1029,"H/10":320.0339,"MIT/10":280.2202},{"Region":"KR","Team":"Poker Face","Player":"CARU","Role":"Support","E":30,"A":50,"D":29,"DMG":17870,"H":58206,"MIT":5923,"Appearances":5,"Minutes":61.5,"E/10":4.878,"A/10":8.1301,"D/10":4.7154,"E/D":1.0345,"DMG/10":2905.6911,"H/10":9464.3902,"MIT/10":963.0894},{"Region":"KR","Team":"Poker Face","Player":"D4RT","Role":"DPS","E":54,"A":3,"D":28,"DMG":39786,"H":2227,"MIT":3770,"Appearances":5,"Minutes":61.5,"E/10":8.7805,"A/10":0.4878,"D/10":4.5528,"E/D":1.9286,"DMG/10":6469.2683,"H/10":362.1138,"MIT/10":613.0081},{"Region":"KR","Team":"Poker Face","Player":"FEARFUL","Role":"Tank","E":9,"A":2,"D":7,"DMG":6803,"H":1652,"MIT":4190,"Appearances":1,"Minutes":11.8167,"E/10":7.6164,"A/10":1.6925,"D/10":5.9238,"E/D":1.2857,"DMG/10":5757.1227,"H/10":1398.0254,"MIT/10":3545.8392},{"Region":"KR","Team":"Poker Face","Player":"Gur3um","Role":"Tank","E":47,"A":24,"D":15,"DMG":34950,"H":8508,"MIT":54404,"Appearances":4,"Minutes":49.6833,"E/10":9.4599,"A/10":4.8306,"D/10":3.0191,"E/D":3.1333,"DMG/10":7034.5522,"H/10":1712.4455,"MIT/10":10950.151},{"Region":"KR","Team":"Poker Face","Player":"M1NUT2","Role":"DPS","E":58,"A":2,"D":38,"DMG":73062,"H":945,"MIT":7266,"Appearances":5,"Minutes":61.5,"E/10":9.4309,"A/10":0.3252,"D/10":6.1789,"E/D":1.5263,"DMG/10":11880.0,"H/10":153.6585,"MIT/10":1181.4634},{"Region":"KR","Team":"Poker Face","Player":"TenTen","Role":"Support","E":34,"A":45,"D":23,"DMG":10398,"H":47780,"MIT":502,"Appearances":5,"Minutes":61.5,"E/10":5.5285,"A/10":7.3171,"D/10":3.7398,"E/D":1.4783,"DMG/10":1690.7317,"H/10":7769.1057,"MIT/10":81.626},{"Region":"KR","Team":"T1","Player":"Bliss","Role":"Support","E":35,"A":47,"D":5,"DMG":6111,"H":14522,"MIT":1361,"Appearances":3,"Minutes":25.85,"E/10":13.5397,"A/10":18.1818,"D/10":1.9342,"E/D":7.0,"DMG/10":2364.0232,"H/10":5617.795,"MIT/10":526.499},{"Region":"KR","Team":"T1","Player":"DONGHAK","Role":"Tank","E":54,"A":22,"D":8,"DMG":22542,"H":3913,"MIT":17765,"Appearances":3,"Minutes":25.85,"E/10":20.8897,"A/10":8.5106,"D/10":3.0948,"E/D":6.75,"DMG/10":8720.3095,"H/10":1513.7331,"MIT/10":6872.3404},{"Region":"KR","Team":"T1","Player":"Proud","Role":"DPS","E":58,"A":0,"D":10,"DMG":31409,"H":1107,"MIT":1432,"Appearances":3,"Minutes":25.85,"E/10":22.4371,"A/10":0.0,"D/10":3.8685,"E/D":5.8,"DMG/10":12150.4836,"H/10":428.2398,"MIT/10":553.9652},{"Region":"KR","Team":"T1","Player":"skewed","Role":"Support","E":37,"A":48,"D":8,"DMG":13102,"H":23987,"MIT":814,"Appearances":3,"Minutes":25.85,"E/10":14.3133,"A/10":18.5687,"D/10":3.0948,"E/D":4.625,"DMG/10":5068.472,"H/10":9279.3037,"MIT/10":314.8936},{"Region":"KR","Team":"T1","Player":"ZEST","Role":"DPS","E":59,"A":3,"D":8,"DMG":23136,"H":181,"MIT":1439,"Appearances":3,"Minutes":25.85,"E/10":22.824,"A/10":1.1605,"D/10":3.0948,"E/D":7.375,"DMG/10":8950.0967,"H/10":70.0193,"MIT/10":556.6731},{"Region":"KR","Team":"Team Falcons","Player":"Checkmate","Role":"DPS","E":202,"A":32,"D":73,"DMG":100301,"H":4443,"MIT":16643,"Appearances":10,"Minutes":121.8,"E/10":16.5846,"A/10":2.6273,"D/10":5.9934,"E/D":2.7671,"DMG/10":8234.8933,"H/10":364.7783,"MIT/10":1366.4204},{"Region":"KR","Team":"Team Falcons","Player":"ChiYo","Role":"Support","E":147,"A":172,"D":62,"DMG":36809,"H":108446,"MIT":9404,"Appearances":10,"Minutes":121.8,"E/10":12.069,"A/10":14.1215,"D/10":5.0903,"E/D":2.371,"DMG/10":3022.0854,"H/10":8903.6125,"MIT/10":772.0854},{"Region":"KR","Team":"Team Falcons","Player":"Fielder","Role":"Support","E":104,"A":199,"D":76,"DMG":41515,"H":150556,"MIT":3225,"Appearances":10,"Minutes":121.8,"E/10":8.5386,"A/10":16.3383,"D/10":6.2397,"E/D":1.3684,"DMG/10":3408.4565,"H/10":12360.9195,"MIT/10":264.7783},{"Region":"KR","Team":"Team Falcons","Player":"Hanbin","Role":"Tank","E":160,"A":67,"D":46,"DMG":77172,"H":19723,"MIT":149234,"Appearances":7,"Minutes":93.4,"E/10":17.1306,"A/10":7.1734,"D/10":4.9251,"E/D":3.4783,"DMG/10":8262.5268,"H/10":2111.6702,"MIT/10":15977.9443},{"Region":"KR","Team":"Team Falcons","Player":"MER1T","Role":"DPS","E":209,"A":15,"D":83,"DMG":146625,"H":4767,"MIT":11990,"Appearances":10,"Minutes":121.8,"E/10":17.1593,"A/10":1.2315,"D/10":6.8144,"E/D":2.5181,"DMG/10":12038.1773,"H/10":391.3793,"MIT/10":984.4007},{"Region":"KR","Team":"Team Falcons","Player":"SOMEONE","Role":"Tank","E":56,"A":21,"D":16,"DMG":23459,"H":1647,"MIT":31679,"Appearances":3,"Minutes":28.4,"E/10":19.7183,"A/10":7.3944,"D/10":5.6338,"E/D":3.5,"DMG/10":8260.2113,"H/10":579.9296,"MIT/10":11154.5775},{"Region":"KR","Team":"ZAN Esports","Player":"A1IEN","Role":"DPS","E":55,"A":9,"D":33,"DMG":49643,"H":1781,"MIT":4313,"Appearances":6,"Minutes":50.65,"E/10":10.8588,"A/10":1.7769,"D/10":6.5153,"E/D":1.6667,"DMG/10":9801.1846,"H/10":351.6288,"MIT/10":851.5301},{"Region":"KR","Team":"ZAN Esports","Player":"Becky","Role":"DPS","E":57,"A":5,"D":27,"DMG":38098,"H":82,"MIT":183,"Appearances":6,"Minutes":50.65,"E/10":11.2537,"A/10":0.9872,"D/10":5.3307,"E/D":2.1111,"DMG/10":7521.8164,"H/10":16.1895,"MIT/10":36.1303},{"Region":"KR","Team":"ZAN Esports","Player":"HEISER","Role":"Tank","E":65,"A":18,"D":30,"DMG":34051,"H":7376,"MIT":52598,"Appearances":6,"Minutes":50.65,"E/10":12.8332,"A/10":3.5538,"D/10":5.923,"E/D":2.1667,"DMG/10":6722.8036,"H/10":1456.2685,"MIT/10":10384.6002},{"Region":"KR","Team":"ZAN Esports","Player":"KIVIS","Role":"Support","E":37,"A":36,"D":26,"DMG":25346,"H":43862,"MIT":2976,"Appearances":6,"Minutes":50.65,"E/10":7.305,"A/10":7.1076,"D/10":5.1333,"E/D":1.4231,"DMG/10":5004.1461,"H/10":8659.8223,"MIT/10":587.5617},{"Region":"KR","Team":"ZAN Esports","Player":"YangJun","Role":"Support","E":30,"A":49,"D":16,"DMG":10161,"H":33606,"MIT":4045,"Appearances":6,"Minutes":50.65,"E/10":5.923,"A/10":9.6742,"D/10":3.1589,"E/D":1.875,"DMG/10":2006.1204,"H/10":6634.9457,"MIT/10":798.618},{"Region":"KR","Team":"ZETA DIVISION","Player":"Bernar","Role":"Tank","E":113,"A":51,"D":25,"DMG":58619,"H":11249,"MIT":91894,"Appearances":5,"Minutes":59.9667,"E/10":18.8438,"A/10":8.5047,"D/10":4.169,"E/D":4.52,"DMG/10":9775.264,"H/10":1875.8755,"MIT/10":15324.1801},{"Region":"KR","Team":"ZETA DIVISION","Player":"knife","Role":"DPS","E":236,"A":20,"D":93,"DMG":150735,"H":4422,"MIT":13766,"Appearances":11,"Minutes":134.0333,"E/10":17.6076,"A/10":1.4922,"D/10":6.9386,"E/D":2.5376,"DMG/10":11246.0831,"H/10":329.9179,"MIT/10":1027.0579},{"Region":"KR","Team":"ZETA DIVISION","Player":"Mealgaru","Role":"Tank","E":158,"A":43,"D":27,"DMG":62975,"H":11170,"MIT":43744,"Appearances":6,"Minutes":74.0667,"E/10":21.3321,"A/10":5.8056,"D/10":3.6454,"E/D":5.8519,"DMG/10":8502.4752,"H/10":1508.1008,"MIT/10":5906.0306},{"Region":"KR","Team":"ZETA DIVISION","Player":"Proper","Role":"DPS","E":274,"A":28,"D":53,"DMG":121456,"H":2982,"MIT":2364,"Appearances":11,"Minutes":134.0333,"E/10":20.4427,"A/10":2.089,"D/10":3.9542,"E/D":5.1698,"DMG/10":9061.6265,"H/10":222.482,"MIT/10":176.374},{"Region":"KR","Team":"ZETA DIVISION","Player":"Shu","Role":"Support","E":152,"A":187,"D":77,"DMG":68764,"H":102640,"MIT":7460,"Appearances":11,"Minutes":134.0333,"E/10":11.3405,"A/10":13.9518,"D/10":5.7448,"E/D":1.974,"DMG/10":5130.3656,"H/10":7657.7966,"MIT/10":556.578},{"Region":"KR","Team":"ZETA DIVISION","Player":"Viol2t","Role":"Support","E":211,"A":172,"D":58,"DMG":66530,"H":104986,"MIT":6633,"Appearances":11,"Minutes":134.0333,"E/10":15.7424,"A/10":12.8326,"D/10":4.3273,"E/D":3.6379,"DMG/10":4963.6906,"H/10":7832.8277,"MIT/10":494.8769}],"Playoff":[]},"NA":{"Week 1":[{"Region":"NA","Team":"Dallas Fuel","Player":"Cjay","Role":"Support","E":59,"A":56,"D":4959,"DMG":26250,"H":39469,"MIT":5607,"Appearances":4,"Minutes":50.3167,"E/10":11.7257,"A/10":11.1295,"D/10":985.5581,"E/D":0.0119,"DMG/10":5216.9593,"H/10":7844.1206,"MIT/10":1114.3425},{"Region":"NA","Team":"Dallas Fuel","Player":"Kellan","Role":"Tank","E":85,"A":44,"D":17,"DMG":40097,"H":12888,"MIT":57541,"Appearances":4,"Minutes":50.3167,"E/10":16.893,"A/10":8.7446,"D/10":3.3786,"E/D":5.0,"DMG/10":7968.9301,"H/10":2561.3779,"MIT/10":11435.7734},{"Region":"NA","Team":"Dallas Fuel","Player":"Kronik","Role":"DPS","E":92,"A":2,"D":23,"DMG":43177,"H":520,"MIT":1835,"Appearances":4,"Minutes":50.3167,"E/10":18.2842,"A/10":0.3975,"D/10":4.5711,"E/D":4.0,"DMG/10":8581.0533,"H/10":103.3455,"MIT/10":364.6903},{"Region":"NA","Team":"Dallas Fuel","Player":"Lukemino","Role":"Support","E":67,"A":70,"D":6899,"DMG":35433,"H":37029,"MIT":1941,"Appearances":4,"Minutes":50.3167,"E/10":13.3157,"A/10":13.9119,"D/10":1371.1163,"E/D":0.0097,"DMG/10":7042.0007,"H/10":7359.1918,"MIT/10":385.7569},{"Region":"NA","Team":"Dallas Fuel","Player":"SeonJun","Role":"DPS","E":83,"A":3,"D":27,"DMG":43165,"H":840,"MIT":1781,"Appearances":4,"Minutes":50.3167,"E/10":16.4955,"A/10":0.5962,"D/10":5.366,"E/D":3.0741,"DMG/10":8578.6684,"H/10":166.9427,"MIT/10":353.9583},{"Region":"NA","Team":"Disguised","Player":"Lep","Role":"Support","E":77,"A":105,"D":2793,"DMG":33588,"H":69537,"MIT":11782,"Appearances":8,"Minutes":85.1333,"E/10":9.0446,"A/10":12.3336,"D/10":328.0736,"E/D":0.0276,"DMG/10":3945.3406,"H/10":8168.011,"MIT/10":1383.9468},{"Region":"NA","Team":"Disguised","Player":"PGE","Role":"DPS","E":116,"A":1,"D":64,"DMG":93091,"H":5117,"MIT":278,"Appearances":8,"Minutes":85.1333,"E/10":13.6257,"A/10":0.1175,"D/10":7.5176,"E/D":1.8125,"DMG/10":10934.7298,"H/10":601.0572,"MIT/10":32.6547},{"Region":"NA","Team":"Disguised","Player":"Rokit","Role":"DPS","E":100,"A":12,"D":56,"DMG":48050,"H":1992,"MIT":12969,"Appearances":8,"Minutes":85.1333,"E/10":11.7463,"A/10":1.4096,"D/10":6.5779,"E/D":1.7857,"DMG/10":5644.0877,"H/10":233.9859,"MIT/10":1523.3751},{"Region":"NA","Team":"Disguised","Player":"Scyle","Role":"Support","E":51,"A":75,"D":49,"DMG":38676,"H":83177,"MIT":3359,"Appearances":8,"Minutes":85.1333,"E/10":5.9906,"A/10":8.8097,"D/10":5.7557,"E/D":1.0408,"DMG/10":4542.9914,"H/10":9770.2036,"MIT/10":394.5576},{"Region":"NA","Team":"Disguised","Player":"Tred","Role":"Tank","E":132,"A":44,"D":56,"DMG":75520,"H":15256,"MIT":143248,"Appearances":8,"Minutes":85.1333,"E/10":15.5051,"A/10":5.1684,"D/10":6.5779,"E/D":2.3571,"DMG/10":8870.7909,"H/10":1792.0125,"MIT/10":16826.3117},{"Region":"NA","Team":"Extinction","Player":"Grapes","Role":"Support","E":32,"A":38,"D":19,"DMG":15392,"H":29119,"MIT":7103,"Appearances":5,"Minutes":98.4667,"E/10":3.2498,"A/10":3.8592,"D/10":1.9296,"E/D":1.6842,"DMG/10":1563.1686,"H/10":2957.2444,"MIT/10":721.3609},{"Region":"NA","Team":"Extinction","Player":"pdk","Role":"DPS","E":39,"A":1,"D":24,"DMG":47688,"H":1716,"MIT":0,"Appearances":5,"Minutes":98.4667,"E/10":3.9607,"A/10":0.1016,"D/10":2.4374,"E/D":1.625,"DMG/10":4843.0603,"H/10":174.2722,"MIT/10":0.0},{"Region":"NA","Team":"Extinction","Player":"Ryan","Role":"DPS","E":45,"A":0,"D":20,"DMG":27047,"H":413,"MIT":1157,"Appearances":5,"Minutes":98.4667,"E/10":4.5701,"A/10":0.0,"D/10":2.0311,"E/D":2.25,"DMG/10":2746.8179,"H/10":41.9431,"MIT/10":117.5017},{"Region":"NA","Team":"Extinction","Player":"scuffed","Role":"Support","E":0,"A":0,"D":0,"DMG":0,"H":0,"MIT":0,"Appearances":5,"Minutes":98.4667,"E/10":0.0,"A/10":0.0,"D/10":0.0,"E/D":0.0,"DMG/10":0.0,"H/10":0.0,"MIT/10":0.0},{"Region":"NA","Team":"Extinction","Player":"sniper","Role":"Tank","E":54,"A":29,"D":18,"DMG":24978,"H":12354,"MIT":58233,"Appearances":5,"Minutes":98.4667,"E/10":5.4841,"A/10":2.9452,"D/10":1.828,"E/D":3.0,"DMG/10":2536.696,"H/10":1254.6378,"MIT/10":5913.981},{"Region":"NA","Team":"LuneX Gaming","Player":"NenWhy","Role":"Support","E":45,"A":52,"D":21,"DMG":16723,"H":39972,"MIT":9237,"Appearances":5,"Minutes":106.7333,"E/10":4.2161,"A/10":4.872,"D/10":1.9675,"E/D":2.1429,"DMG/10":1566.802,"H/10":3745.0344,"MIT/10":865.4279},{"Region":"NA","Team":"LuneX Gaming","Player":"xomba","Role":"DPS","E":43,"A":8,"D":24,"DMG":31707,"H":1352,"MIT":2514,"Appearances":5,"Minutes":106.7333,"E/10":4.0287,"A/10":0.7495,"D/10":2.2486,"E/D":1.7917,"DMG/10":2970.6746,"H/10":126.6708,"MIT/10":235.5403},{"Region":"NA","Team":"LuneX Gaming","Player":"xten","Role":"DPS","E":60,"A":0,"D":19,"DMG":53234,"H":2406,"MIT":0,"Appearances":5,"Minutes":106.7333,"E/10":5.6215,"A/10":0.0,"D/10":1.7801,"E/D":3.1579,"DMG/10":4987.5703,"H/10":225.4216,"MIT/10":0.0},{"Region":"NA","Team":"LuneX Gaming","Player":"Zeb","Role":"Tank","E":32,"A":1,"D":10,"DMG":25906,"H":3990,"MIT":38851,"Appearances":5,"Minutes":106.7333,"E/10":2.9981,"A/10":0.0937,"D/10":0.9369,"E/D":3.2,"DMG/10":2427.1705,"H/10":373.8289,"MIT/10":3640.0062},{"Region":"NA","Team":"LuneX Gaming","Player":"zzz","Role":"Support","E":27,"A":71,"D":20,"DMG":16527,"H":63165,"MIT":0,"Appearances":5,"Minutes":106.7333,"E/10":2.5297,"A/10":6.6521,"D/10":1.8738,"E/D":1.35,"DMG/10":1548.4385,"H/10":5918.02,"MIT/10":0.0},{"Region":"NA","Team":"Spacestation Gaming","Player":"Admiral","Role":"Support","E":82,"A":95,"D":18,"DMG":18961,"H":33322,"MIT":10002,"Appearances":6,"Minutes":48.5167,"E/10":16.9014,"A/10":19.5809,"D/10":3.7101,"E/D":4.5556,"DMG/10":3908.1415,"H/10":6868.1553,"MIT/10":2061.5596},{"Region":"NA","Team":"Spacestation Gaming","Player":"Hawk","Role":"Tank","E":131,"A":46,"D":20,"DMG":47867,"H":7758,"MIT":65211,"Appearances":6,"Minutes":48.5167,"E/10":27.001,"A/10":9.4813,"D/10":4.1223,"E/D":6.55,"DMG/10":9866.0941,"H/10":1599.0381,"MIT/10":13440.9481},{"Region":"NA","Team":"Spacestation Gaming","Player":"Lethal","Role":"DPS","E":125,"A":12,"D":22,"DMG":69602,"H":3201,"MIT":545,"Appearances":6,"Minutes":48.5167,"E/10":25.7643,"A/10":2.4734,"D/10":4.5345,"E/D":5.6818,"DMG/10":14345.9979,"H/10":659.7733,"MIT/10":112.3325},{"Region":"NA","Team":"Spacestation Gaming","Player":"Sugarfree","Role":"DPS","E":104,"A":20,"D":23,"DMG":46953,"H":1635,"MIT":11224,"Appearances":6,"Minutes":48.5167,"E/10":21.4359,"A/10":4.1223,"D/10":4.7406,"E/D":4.5217,"DMG/10":9677.7053,"H/10":336.9976,"MIT/10":2313.4318},{"Region":"NA","Team":"Spacestation Gaming","Player":"UltraViolet","Role":"Support","E":67,"A":122,"D":17,"DMG":23544,"H":62250,"MIT":334,"Appearances":6,"Minutes":48.5167,"E/10":13.8097,"A/10":25.146,"D/10":3.504,"E/D":3.9412,"DMG/10":4852.7654,"H/10":12830.6424,"MIT/10":68.8423},{"Region":"NA","Team":"Team Liquid","Player":"Escanor","Role":"Support","E":0,"A":0,"D":0,"DMG":0,"H":0,"MIT":0,"Appearances":2,"Minutes":5.4333,"E/10":0.0,"A/10":0.0,"D/10":0.0,"E/D":0.0,"DMG/10":0.0,"H/10":0.0,"MIT/10":0.0},{"Region":"NA","Team":"Team Liquid","Player":"Infekted","Role":"Tank","E":0,"A":0,"D":0,"DMG":0,"H":0,"MIT":0,"Appearances":2,"Minutes":5.4333,"E/10":0.0,"A/10":0.0,"D/10":0.0,"E/D":0.0,"DMG/10":0.0,"H/10":0.0,"MIT/10":0.0},{"Region":"NA","Team":"Team Liquid","Player":"TR33","Role":"DPS","E":0,"A":0,"D":0,"DMG":0,"H":0,"MIT":0,"Appearances":2,"Minutes":5.4333,"E/10":0.0,"A/10":0.0,"D/10":0.0,"E/D":0.0,"DMG/10":0.0,"H/10":0.0,"MIT/10":0.0},{"Region":"NA","Team":"Team Liquid","Player":"Vega","Role":"Support","E":0,"A":0,"D":0,"DMG":0,"H":0,"MIT":0,"Appearances":2,"Minutes":5.4333,"E/10":0.0,"A/10":0.0,"D/10":0.0,"E/D":0.0,"DMG/10":0.0,"H/10":0.0,"MIT/10":0.0},{"Region":"NA","Team":"Team Liquid","Player":"zeruhh","Role":"DPS","E":0,"A":0,"D":0,"DMG":0,"H":0,"MIT":0,"Appearances":2,"Minutes":5.4333,"E/10":0.0,"A/10":0.0,"D/10":0.0,"E/D":0.0,"DMG/10":0.0,"H/10":0.0,"MIT/10":0.0}],"Week 2":[{"Region":"NA","Team":"Dallas Fuel","Player":"Cjay","Role":"Support","E":57,"A":65,"D":32,"DMG":26596,"H":45432,"MIT":26338,"Appearances":7,"Minutes":64.1167,"E/10":8.89,"A/10":10.1378,"D/10":4.9909,"E/D":1.7812,"DMG/10":4148.0634,"H/10":7085.8331,"MIT/10":4107.8243},{"Region":"NA","Team":"Dallas Fuel","Player":"Kellan","Role":"Tank","E":64,"A":32,"D":26,"DMG":33368,"H":21469,"MIT":15702,"Appearances":7,"Minutes":64.1167,"E/10":9.9818,"A/10":4.9909,"D/10":4.0551,"E/D":2.4615,"DMG/10":5204.2631,"H/10":3348.4273,"MIT/10":2448.9732},{"Region":"NA","Team":"Dallas Fuel","Player":"Kronik","Role":"DPS","E":67,"A":5,"D":28,"DMG":37394,"H":646,"MIT":803,"Appearances":7,"Minutes":64.1167,"E/10":10.4497,"A/10":0.7798,"D/10":4.367,"E/D":2.3929,"DMG/10":5832.1809,"H/10":100.7538,"MIT/10":125.2404},{"Region":"NA","Team":"Dallas Fuel","Player":"Lukemino","Role":"Support","E":57,"A":77,"D":9905,"DMG":43636,"H":58289,"MIT":10034,"Appearances":7,"Minutes":64.1167,"E/10":8.89,"A/10":12.0094,"D/10":1544.8401,"E/D":0.0058,"DMG/10":6805.7187,"H/10":9091.084,"MIT/10":1564.9597},{"Region":"NA","Team":"Dallas Fuel","Player":"SeonJun","Role":"DPS","E":63,"A":11,"D":27,"DMG":49076,"H":1103,"MIT":15276,"Appearances":7,"Minutes":64.1167,"E/10":9.8258,"A/10":1.7156,"D/10":4.2111,"E/D":2.3333,"DMG/10":7654.1721,"H/10":172.0302,"MIT/10":2382.5318},{"Region":"NA","Team":"Disguised","Player":"Lep","Role":"Support","E":68,"A":115,"D":46,"DMG":24200,"H":51930,"MIT":22698,"Appearances":6,"Minutes":63.0333,"E/10":10.7879,"A/10":18.2443,"D/10":7.2977,"E/D":1.4783,"DMG/10":3839.2385,"H/10":8238.4981,"MIT/10":3600.9519},{"Region":"NA","Team":"Disguised","Player":"PGE","Role":"DPS","E":135,"A":1,"D":50,"DMG":75116,"H":3910,"MIT":474,"Appearances":6,"Minutes":63.0333,"E/10":21.4172,"A/10":0.1586,"D/10":7.9323,"E/D":2.7,"DMG/10":11916.8694,"H/10":620.3067,"MIT/10":75.1983},{"Region":"NA","Team":"Disguised","Player":"Rokit","Role":"DPS","E":130,"A":11,"D":45,"DMG":56067,"H":2253,"MIT":9616,"Appearances":6,"Minutes":63.0333,"E/10":20.624,"A/10":1.7451,"D/10":7.1391,"E/D":2.8889,"DMG/10":8894.8176,"H/10":357.4299,"MIT/10":1525.542},{"Region":"NA","Team":"Disguised","Player":"Scyle","Role":"Support","E":55,"A":97,"D":34,"DMG":19681,"H":73515,"MIT":1102,"Appearances":6,"Minutes":63.0333,"E/10":8.7255,"A/10":15.3887,"D/10":5.394,"E/D":1.6176,"DMG/10":3122.3162,"H/10":11662.8768,"MIT/10":174.8281},{"Region":"NA","Team":"Disguised","Player":"Tred","Role":"Tank","E":122,"A":65,"D":31,"DMG":62037,"H":7372,"MIT":74414,"Appearances":6,"Minutes":63.0333,"E/10":19.3548,"A/10":10.312,"D/10":4.918,"E/D":3.9355,"DMG/10":9841.9355,"H/10":1169.5399,"MIT/10":11805.4997},{"Region":"NA","Team":"Extinction","Player":"Grapes","Role":"Support","E":41,"A":42,"D":12,"DMG":11825,"H":21432,"MIT":4962,"Appearances":4,"Minutes":26.95,"E/10":15.2134,"A/10":15.5844,"D/10":4.4527,"E/D":3.4167,"DMG/10":4387.7551,"H/10":7952.5046,"MIT/10":1841.1874},{"Region":"NA","Team":"Extinction","Player":"pdk","Role":"DPS","E":43,"A":12,"D":14,"DMG":31065,"H":1950,"MIT":12544,"Appearances":4,"Minutes":26.95,"E/10":15.9555,"A/10":4.4527,"D/10":5.1948,"E/D":3.0714,"DMG/10":11526.9017,"H/10":723.5622,"MIT/10":4654.5455},{"Region":"NA","Team":"Extinction","Player":"Ryan","Role":"DPS","E":58,"A":11,"D":2263,"DMG":25329,"H":353,"MIT":533,"Appearances":4,"Minutes":26.95,"E/10":21.5213,"A/10":4.0816,"D/10":839.7032,"E/D":0.0256,"DMG/10":9398.5158,"H/10":130.9833,"MIT/10":197.7737},{"Region":"NA","Team":"Extinction","Player":"scuffed","Role":"Support","E":32,"A":16,"D":7,"DMG":13070,"H":9261,"MIT":4697,"Appearances":4,"Minutes":26.95,"E/10":11.8738,"A/10":5.9369,"D/10":2.5974,"E/D":4.5714,"DMG/10":4849.7217,"H/10":3436.3636,"MIT/10":1742.8571},{"Region":"NA","Team":"Extinction","Player":"sniper","Role":"Tank","E":36,"A":33,"D":7,"DMG":11222,"H":11634,"MIT":14131,"Appearances":4,"Minutes":26.95,"E/10":13.3581,"A/10":12.2449,"D/10":2.5974,"E/D":5.1429,"DMG/10":4164.0074,"H/10":4316.8831,"MIT/10":5243.4137},{"Region":"NA","Team":"LuneX Gaming","Player":"NenWhy","Role":"Support","E":25,"A":29,"D":4,"DMG":9610,"H":16824,"MIT":0,"Appearances":4,"Minutes":30.7833,"E/10":8.1213,"A/10":9.4207,"D/10":1.2994,"E/D":6.25,"DMG/10":3121.8192,"H/10":5465.2951,"MIT/10":0.0},{"Region":"NA","Team":"LuneX Gaming","Player":"xomba","Role":"DPS","E":32,"A":17,"D":3,"DMG":14051,"H":4805,"MIT":22586,"Appearances":4,"Minutes":30.7833,"E/10":10.3952,"A/10":5.5225,"D/10":0.9746,"E/D":10.6667,"DMG/10":4564.4829,"H/10":1560.9096,"MIT/10":7337.0872},{"Region":"NA","Team":"LuneX Gaming","Player":"xten","Role":"DPS","E":30,"A":0,"D":12,"DMG":17069,"H":0,"MIT":0,"Appearances":4,"Minutes":30.7833,"E/10":9.7455,"A/10":0.0,"D/10":3.8982,"E/D":2.5,"DMG/10":5544.8836,"H/10":0.0,"MIT/10":0.0},{"Region":"NA","Team":"LuneX Gaming","Player":"Zeb","Role":"Tank","E":35,"A":10,"D":6794,"DMG":14861,"H":4832,"MIT":4,"Appearances":4,"Minutes":30.7833,"E/10":11.3698,"A/10":3.2485,"D/10":2207.0384,"E/D":0.0052,"DMG/10":4827.6123,"H/10":1569.6806,"MIT/10":1.2994},{"Region":"NA","Team":"LuneX Gaming","Player":"zzz","Role":"Support","E":32,"A":23,"D":12,"DMG":11633,"H":11730,"MIT":1237,"Appearances":4,"Minutes":30.7833,"E/10":10.3952,"A/10":7.4716,"D/10":3.8982,"E/D":2.6667,"DMG/10":3778.993,"H/10":3810.5035,"MIT/10":401.8408},{"Region":"NA","Team":"Spacestation Gaming","Player":"Admiral","Role":"Support","E":5,"A":3,"D":5,"DMG":2632,"H":5202,"MIT":1302,"Appearances":2,"Minutes":12.6,"E/10":3.9683,"A/10":2.381,"D/10":3.9683,"E/D":1.0,"DMG/10":2088.8889,"H/10":4128.5714,"MIT/10":1033.3333},{"Region":"NA","Team":"Spacestation Gaming","Player":"Hawk","Role":"Tank","E":5,"A":0,"D":6,"DMG":6594,"H":0,"MIT":0,"Appearances":2,"Minutes":12.6,"E/10":3.9683,"A/10":0.0,"D/10":4.7619,"E/D":0.8333,"DMG/10":5233.3333,"H/10":0.0,"MIT/10":0.0},{"Region":"NA","Team":"Spacestation Gaming","Player":"Lethal","Role":"DPS","E":10,"A":0,"D":5,"DMG":6157,"H":113,"MIT":0,"Appearances":2,"Minutes":12.6,"E/10":7.9365,"A/10":0.0,"D/10":3.9683,"E/D":2.0,"DMG/10":4886.5079,"H/10":89.6825,"MIT/10":0.0},{"Region":"NA","Team":"Spacestation Gaming","Player":"Sugarfree","Role":"DPS","E":4,"A":6,"D":5,"DMG":4509,"H":5232,"MIT":0,"Appearances":2,"Minutes":12.6,"E/10":3.1746,"A/10":4.7619,"D/10":3.9683,"E/D":0.8,"DMG/10":3578.5714,"H/10":4152.381,"MIT/10":0.0},{"Region":"NA","Team":"Spacestation Gaming","Player":"UltraViolet","Role":"Support","E":11,"A":11,"D":591,"DMG":10886,"H":1721,"MIT":11368,"Appearances":2,"Minutes":12.6,"E/10":8.7302,"A/10":8.7302,"D/10":469.0476,"E/D":0.0186,"DMG/10":8639.6825,"H/10":1365.873,"MIT/10":9022.2222},{"Region":"NA","Team":"Team Liquid","Player":"Escanor","Role":"Support","E":107,"A":76,"D":55,"DMG":62433,"H":26882,"MIT":57284,"Appearances":7,"Minutes":82.0167,"E/10":13.0461,"A/10":9.2664,"D/10":6.706,"E/D":1.9455,"DMG/10":7612.2333,"H/10":3277.6265,"MIT/10":6984.4341},{"Region":"NA","Team":"Team Liquid","Player":"Infekted","Role":"Tank","E":80,"A":82,"D":41,"DMG":44161,"H":49698,"MIT":31892,"Appearances":7,"Minutes":82.0167,"E/10":9.7541,"A/10":9.998,"D/10":4.999,"E/D":1.9512,"DMG/10":5384.3934,"H/10":6059.5001,"MIT/10":3888.478},{"Region":"NA","Team":"Team Liquid","Player":"TR33","Role":"DPS","E":127,"A":4,"D":41,"DMG":82857,"H":4625,"MIT":0,"Appearances":7,"Minutes":82.0167,"E/10":15.4847,"A/10":0.4877,"D/10":4.999,"E/D":3.0976,"DMG/10":10102.4588,"H/10":563.9098,"MIT/10":0.0},{"Region":"NA","Team":"Team Liquid","Player":"Vega","Role":"Support","E":88,"A":111,"D":55,"DMG":46970,"H":66591,"MIT":21127,"Appearances":7,"Minutes":82.0167,"E/10":10.7295,"A/10":13.5338,"D/10":6.706,"E/D":1.6,"DMG/10":5726.8848,"H/10":8119.2034,"MIT/10":2575.9398},{"Region":"NA","Team":"Team Liquid","Player":"zeruhh","Role":"DPS","E":73,"A":2,"D":28,"DMG":34752,"H":501,"MIT":1002,"Appearances":7,"Minutes":82.0167,"E/10":8.9006,"A/10":0.2439,"D/10":3.4139,"E/D":2.6071,"DMG/10":4237.1876,"H/10":61.0851,"MIT/10":122.1703}],"Week 3":[{"Region":"NA","Team":"Dallas Fuel","Player":"Cjay","Role":"Support","E":75,"A":59,"D":26,"DMG":31332,"H":32298,"MIT":2195,"Appearances":6,"Minutes":24.95,"E/10":30.0601,"A/10":23.6473,"D/10":10.4208,"E/D":2.8846,"DMG/10":12557.9158,"H/10":12945.0902,"MIT/10":879.7595},{"Region":"NA","Team":"Dallas Fuel","Player":"Kellan","Role":"Tank","E":87,"A":28,"D":14,"DMG":44411,"H":7148,"MIT":36125,"Appearances":6,"Minutes":24.95,"E/10":34.8697,"A/10":11.2224,"D/10":5.6112,"E/D":6.2143,"DMG/10":17800.0,"H/10":2864.9299,"MIT/10":14478.9579},{"Region":"NA","Team":"Dallas Fuel","Player":"Kronik","Role":"DPS","E":119,"A":9,"D":36,"DMG":56125,"H":452,"MIT":100,"Appearances":6,"Minutes":24.95,"E/10":47.6954,"A/10":3.6072,"D/10":14.4289,"E/D":3.3056,"DMG/10":22494.99,"H/10":181.1623,"MIT/10":40.0802},{"Region":"NA","Team":"Dallas Fuel","Player":"Lukemino","Role":"Support","E":46,"A":93,"D":28,"DMG":24839,"H":34216,"MIT":4703,"Appearances":6,"Minutes":24.95,"E/10":18.4369,"A/10":37.2745,"D/10":11.2224,"E/D":1.6429,"DMG/10":9955.511,"H/10":13713.8277,"MIT/10":1884.9699},{"Region":"NA","Team":"Dallas Fuel","Player":"SeonJun","Role":"DPS","E":103,"A":10,"D":3002,"DMG":59675,"H":964,"MIT":2854,"Appearances":6,"Minutes":24.95,"E/10":41.2826,"A/10":4.008,"D/10":1203.2064,"E/D":0.0343,"DMG/10":23917.8357,"H/10":386.3727,"MIT/10":1143.8878},{"Region":"NA","Team":"Disguised","Player":"Lep","Role":"Support","E":38,"A":32,"D":16,"DMG":22425,"H":17273,"MIT":12443,"Appearances":4,"Minutes":117.0667,"E/10":3.246,"A/10":2.7335,"D/10":1.3667,"E/D":2.375,"DMG/10":1915.5752,"H/10":1475.4841,"MIT/10":1062.8986},{"Region":"NA","Team":"Disguised","Player":"PGE","Role":"DPS","E":37,"A":14,"D":23,"DMG":23601,"H":8327,"MIT":6572,"Appearances":4,"Minutes":117.0667,"E/10":3.1606,"A/10":1.1959,"D/10":1.9647,"E/D":1.6087,"DMG/10":2016.0308,"H/10":711.3041,"MIT/10":561.3895},{"Region":"NA","Team":"Disguised","Player":"Rokit","Role":"DPS","E":69,"A":1,"D":31,"DMG":33379,"H":346,"MIT":1181,"Appearances":4,"Minutes":117.0667,"E/10":5.8941,"A/10":0.0854,"D/10":2.6481,"E/D":2.2258,"DMG/10":2851.2813,"H/10":29.5558,"MIT/10":100.8827},{"Region":"NA","Team":"Disguised","Player":"Scyle","Role":"Support","E":46,"A":54,"D":20,"DMG":25919,"H":40434,"MIT":0,"Appearances":4,"Minutes":117.0667,"E/10":3.9294,"A/10":4.6128,"D/10":1.7084,"E/D":2.3,"DMG/10":2214.0376,"H/10":3453.9294,"MIT/10":0.0},{"Region":"NA","Team":"Disguised","Player":"Tred","Role":"Tank","E":65,"A":33,"D":27,"DMG":51674,"H":12444,"MIT":30814,"Appearances":4,"Minutes":117.0667,"E/10":5.5524,"A/10":2.8189,"D/10":2.3064,"E/D":2.4074,"DMG/10":4414.0661,"H/10":1062.9841,"MIT/10":2632.1754},{"Region":"NA","Team":"Extinction","Player":"Grapes","Role":"Support","E":19,"A":21,"D":17,"DMG":10774,"H":16727,"MIT":0,"Appearances":2,"Minutes":16.4,"E/10":11.5854,"A/10":12.8049,"D/10":10.3659,"E/D":1.1176,"DMG/10":6569.5122,"H/10":10199.3902,"MIT/10":0.0},{"Region":"NA","Team":"Extinction","Player":"pdk","Role":"DPS","E":24,"A":11,"D":18,"DMG":8027,"H":9716,"MIT":265,"Appearances":2,"Minutes":16.4,"E/10":14.6341,"A/10":6.7073,"D/10":10.9756,"E/D":1.3333,"DMG/10":4894.5122,"H/10":5924.3902,"MIT/10":161.5854},{"Region":"NA","Team":"Extinction","Player":"Ryan","Role":"DPS","E":34,"A":3,"D":20,"DMG":18375,"H":177,"MIT":439,"Appearances":2,"Minutes":16.4,"E/10":20.7317,"A/10":1.8293,"D/10":12.1951,"E/D":1.7,"DMG/10":11204.2683,"H/10":107.9268,"MIT/10":267.6829},{"Region":"NA","Team":"Extinction","Player":"scuffed","Role":"Support","E":25,"A":15,"D":20,"DMG":10787,"H":2949,"MIT":0,"Appearances":2,"Minutes":16.4,"E/10":15.2439,"A/10":9.1463,"D/10":12.1951,"E/D":1.25,"DMG/10":6577.439,"H/10":1798.1707,"MIT/10":0.0},{"Region":"NA","Team":"Extinction","Player":"sniper","Role":"Tank","E":28,"A":3,"D":18,"DMG":13702,"H":6034,"MIT":11533,"Appearances":2,"Minutes":16.4,"E/10":17.0732,"A/10":1.8293,"D/10":10.9756,"E/D":1.5556,"DMG/10":8354.878,"H/10":3679.2683,"MIT/10":7032.3171},{"Region":"NA","Team":"LuneX Gaming","Player":"NenWhy","Role":"Support","E":97,"A":108,"D":40,"DMG":39614,"H":55423,"MIT":33270,"Appearances":7,"Minutes":193.5167,"E/10":5.0125,"A/10":5.5809,"D/10":2.067,"E/D":2.425,"DMG/10":2047.0588,"H/10":2863.991,"MIT/10":1719.2318},{"Region":"NA","Team":"LuneX Gaming","Player":"xomba","Role":"DPS","E":76,"A":24,"D":41,"DMG":55948,"H":14764,"MIT":8431,"Appearances":7,"Minutes":193.5167,"E/10":3.9273,"A/10":1.2402,"D/10":2.1187,"E/D":1.8537,"DMG/10":2891.1205,"H/10":762.9317,"MIT/10":435.6731},{"Region":"NA","Team":"LuneX Gaming","Player":"xten","Role":"DPS","E":80,"A":2,"D":37,"DMG":58584,"H":2326,"MIT":3199,"Appearances":7,"Minutes":193.5167,"E/10":4.134,"A/10":0.1034,"D/10":1.912,"E/D":2.1622,"DMG/10":3027.3361,"H/10":120.1964,"MIT/10":165.3088},{"Region":"NA","Team":"LuneX Gaming","Player":"Zeb","Role":"Tank","E":130,"A":77,"D":47,"DMG":69728,"H":22909,"MIT":80335,"Appearances":7,"Minutes":193.5167,"E/10":6.7178,"A/10":3.979,"D/10":2.4287,"E/D":2.766,"DMG/10":3603.2039,"H/10":1183.8257,"MIT/10":4151.322},{"Region":"NA","Team":"LuneX Gaming","Player":"zzz","Role":"Support","E":81,"A":162,"D":49,"DMG":77942,"H":90859,"MIT":297,"Appearances":7,"Minutes":193.5167,"E/10":4.1857,"A/10":8.3714,"D/10":2.5321,"E/D":1.6531,"DMG/10":4027.6634,"H/10":4695.1511,"MIT/10":15.3475},{"Region":"NA","Team":"Spacestation Gaming","Player":"Admiral","Role":"Support","E":70,"A":102,"D":5572,"DMG":30872,"H":69652,"MIT":11674,"Appearances":8,"Minutes":22.2667,"E/10":31.4371,"A/10":45.8084,"D/10":2502.3952,"E/D":0.0126,"DMG/10":13864.6707,"H/10":31280.8383,"MIT/10":5242.8144},{"Region":"NA","Team":"Spacestation Gaming","Player":"Hawk","Role":"Tank","E":130,"A":59,"D":45,"DMG":77159,"H":15349,"MIT":86665,"Appearances":8,"Minutes":22.2667,"E/10":58.3832,"A/10":26.497,"D/10":20.2096,"E/D":2.8889,"DMG/10":34652.2455,"H/10":6893.2635,"MIT/10":38921.4072},{"Region":"NA","Team":"Spacestation Gaming","Player":"Lethal","Role":"DPS","E":124,"A":8,"D":60,"DMG":99101,"H":4498,"MIT":596,"Appearances":8,"Minutes":22.2667,"E/10":55.6886,"A/10":3.5928,"D/10":26.9461,"E/D":2.0667,"DMG/10":44506.4371,"H/10":2020.0599,"MIT/10":267.6647},{"Region":"NA","Team":"Spacestation Gaming","Player":"Sugarfree","Role":"DPS","E":97,"A":73,"D":48,"DMG":43923,"H":29679,"MIT":20572,"Appearances":8,"Minutes":22.2667,"E/10":43.5629,"A/10":32.7844,"D/10":21.5569,"E/D":2.0208,"DMG/10":19725.8982,"H/10":13328.8922,"MIT/10":9238.9222},{"Region":"NA","Team":"Spacestation Gaming","Player":"UltraViolet","Role":"Support","E":84,"A":35,"D":29,"DMG":35087,"H":33566,"MIT":2640,"Appearances":8,"Minutes":22.2667,"E/10":37.7246,"A/10":15.7186,"D/10":13.024,"E/D":2.8966,"DMG/10":15757.6347,"H/10":15074.5509,"MIT/10":1185.6287},{"Region":"NA","Team":"Team Liquid","Player":"Escanor","Role":"Support","E":90,"A":151,"D":45,"DMG":31553,"H":95477,"MIT":7651,"Appearances":7,"Minutes":90.1667,"E/10":9.9815,"A/10":16.7468,"D/10":4.9908,"E/D":2.0,"DMG/10":3499.4085,"H/10":10588.9464,"MIT/10":848.5397},{"Region":"NA","Team":"Team Liquid","Player":"Infekted","Role":"Tank","E":163,"A":93,"D":40,"DMG":88070,"H":18142,"MIT":67103,"Appearances":7,"Minutes":90.1667,"E/10":18.0776,"A/10":10.3142,"D/10":4.4362,"E/D":4.075,"DMG/10":9767.4677,"H/10":2012.0518,"MIT/10":7442.1072},{"Region":"NA","Team":"Team Liquid","Player":"TR33","Role":"DPS","E":138,"A":3,"D":38,"DMG":89754,"H":3361,"MIT":1203,"Appearances":7,"Minutes":90.1667,"E/10":15.305,"A/10":0.3327,"D/10":4.2144,"E/D":3.6316,"DMG/10":9954.2329,"H/10":372.7542,"MIT/10":133.4196},{"Region":"NA","Team":"Team Liquid","Player":"Vega","Role":"Support","E":105,"A":88,"D":38,"DMG":34771,"H":39530,"MIT":17345,"Appearances":7,"Minutes":90.1667,"E/10":11.6451,"A/10":9.7597,"D/10":4.2144,"E/D":2.7632,"DMG/10":3856.3031,"H/10":4384.1035,"MIT/10":1923.6599},{"Region":"NA","Team":"Team Liquid","Player":"zeruhh","Role":"DPS","E":137,"A":67,"D":40,"DMG":57551,"H":37971,"MIT":1373,"Appearances":7,"Minutes":90.1667,"E/10":15.1941,"A/10":7.4307,"D/10":4.4362,"E/D":3.425,"DMG/10":6382.7357,"H/10":4211.2015,"MIT/10":152.2736}],"Week 4":[],"Seeding Decider & LCQ":[],"Playoff":[{"Region":"NA","Team":"Dallas Fuel","Player":"Cjay","Role":"Support","E":103,"A":151,"D":48,"DMG":53510,"H":109404,"MIT":3979,"Appearances":11,"Minutes":125.15,"E/10":8.2301,"A/10":12.0655,"D/10":3.8354,"E/D":2.1458,"DMG/10":4275.6692,"H/10":8741.8298,"MIT/10":317.9385},{"Region":"NA","Team":"Dallas Fuel","Player":"Kellan","Role":"Tank","E":192,"A":37,"D":38,"DMG":126176,"H":19874,"MIT":148512,"Appearances":11,"Minutes":125.15,"E/10":15.3416,"A/10":2.9565,"D/10":3.0364,"E/D":5.0526,"DMG/10":10081.9816,"H/10":1588.0144,"MIT/10":11866.7199},{"Region":"NA","Team":"Dallas Fuel","Player":"Kronik","Role":"DPS","E":190,"A":7,"D":66,"DMG":112571,"H":2120,"MIT":638,"Appearances":11,"Minutes":125.15,"E/10":15.1818,"A/10":0.5593,"D/10":5.2737,"E/D":2.8788,"DMG/10":8994.8861,"H/10":169.3967,"MIT/10":50.9788},{"Region":"NA","Team":"Dallas Fuel","Player":"Lukemino","Role":"Support","E":119,"A":133,"D":2790,"DMG":53325,"H":80395,"MIT":23029,"Appearances":11,"Minutes":125.15,"E/10":9.5086,"A/10":10.6272,"D/10":222.9325,"E/D":0.0427,"DMG/10":4260.8869,"H/10":6423.8913,"MIT/10":1840.1119},{"Region":"NA","Team":"Dallas Fuel","Player":"SeonJun","Role":"DPS","E":176,"A":6,"D":60,"DMG":90019,"H":2763,"MIT":2837,"Appearances":11,"Minutes":125.15,"E/10":14.0631,"A/10":0.4794,"D/10":4.7942,"E/D":2.9333,"DMG/10":7192.8885,"H/10":220.7751,"MIT/10":226.688},{"Region":"NA","Team":"LuneX Gaming","Player":"NenWhy","Role":"Support","E":34,"A":47,"D":42,"DMG":16939,"H":32382,"MIT":14652,"Appearances":5,"Minutes":33.5167,"E/10":10.1442,"A/10":14.0229,"D/10":12.5311,"E/D":0.8095,"DMG/10":5053.9035,"H/10":9661.462,"MIT/10":4371.5564},{"Region":"NA","Team":"LuneX Gaming","Player":"xomba","Role":"DPS","E":55,"A":1,"D":34,"DMG":34615,"H":725,"MIT":1299,"Appearances":5,"Minutes":33.5167,"E/10":16.4097,"A/10":0.2984,"D/10":10.1442,"E/D":1.6176,"DMG/10":10327.6977,"H/10":216.3103,"MIT/10":387.5684},{"Region":"NA","Team":"LuneX Gaming","Player":"xten","Role":"DPS","E":49,"A":0,"D":31,"DMG":36678,"H":2085,"MIT":0,"Appearances":5,"Minutes":33.5167,"E/10":14.6196,"A/10":0.0,"D/10":9.2491,"E/D":1.5806,"DMG/10":10943.2123,"H/10":622.0786,"MIT/10":0.0},{"Region":"NA","Team":"LuneX Gaming","Player":"Zeb","Role":"Tank","E":51,"A":23,"D":33,"DMG":47099,"H":0,"MIT":36854,"Appearances":5,"Minutes":33.5167,"E/10":15.2163,"A/10":6.8623,"D/10":9.8458,"E/D":1.5455,"DMG/10":14052.4117,"H/10":0.0,"MIT/10":10995.7235},{"Region":"NA","Team":"LuneX Gaming","Player":"zzz","Role":"Support","E":27,"A":47,"D":36,"DMG":16881,"H":67892,"MIT":0,"Appearances":5,"Minutes":33.5167,"E/10":8.0557,"A/10":14.0229,"D/10":10.7409,"E/D":0.75,"DMG/10":5036.5987,"H/10":20256.1909,"MIT/10":0.0},{"Region":"NA","Team":"Spacestation Gaming","Player":"Admiral","Role":"Support","E":151,"A":237,"D":77,"DMG":57797,"H":146216,"MIT":46213,"Appearances":14,"Minutes":188.2167,"E/10":8.0227,"A/10":12.5919,"D/10":4.091,"E/D":1.961,"DMG/10":3070.7695,"H/10":7768.4938,"MIT/10":2455.3086},{"Region":"NA","Team":"Spacestation Gaming","Player":"Hawk","Role":"Tank","E":260,"A":136,"D":58,"DMG":133320,"H":28738,"MIT":154140,"Appearances":14,"Minutes":188.2167,"E/10":13.8139,"A/10":7.2257,"D/10":3.0816,"E/D":4.4828,"DMG/10":7083.326,"H/10":1526.8573,"MIT/10":8189.4979},{"Region":"NA","Team":"Spacestation Gaming","Player":"Lethal","Role":"DPS","E":137,"A":0,"D":71,"DMG":111774,"H":15387,"MIT":199,"Appearances":14,"Minutes":188.2167,"E/10":7.2788,"A/10":0.0,"D/10":3.7722,"E/D":1.9296,"DMG/10":5938.5814,"H/10":817.5153,"MIT/10":10.5729},{"Region":"NA","Team":"Spacestation Gaming","Player":"Sugarfree","Role":"DPS","E":327,"A":31,"D":75,"DMG":113152,"H":14448,"MIT":21595,"Appearances":14,"Minutes":188.2167,"E/10":17.3736,"A/10":1.647,"D/10":3.9848,"E/D":4.36,"DMG/10":6011.7949,"H/10":767.626,"MIT/10":1147.3479},{"Region":"NA","Team":"Spacestation Gaming","Player":"UltraViolet","Role":"Support","E":178,"A":193,"D":3128,"DMG":77184,"H":139646,"MIT":1480,"Appearances":14,"Minutes":188.2167,"E/10":9.4572,"A/10":10.2541,"D/10":166.1914,"E/D":0.0569,"DMG/10":4100.8058,"H/10":7419.428,"MIT/10":78.6328},{"Region":"NA","Team":"Team Liquid","Player":"Escanor","Role":"Support","E":110,"A":127,"D":47,"DMG":26305,"H":93424,"MIT":2611,"Appearances":8,"Minutes":96.5833,"E/10":11.3891,"A/10":13.1493,"D/10":4.8663,"E/D":2.3404,"DMG/10":2723.5548,"H/10":9672.8904,"MIT/10":270.3365},{"Region":"NA","Team":"Team Liquid","Player":"Infekted","Role":"Tank","E":134,"A":69,"D":47,"DMG":92151,"H":7476,"MIT":77108,"Appearances":8,"Minutes":96.5833,"E/10":13.874,"A/10":7.1441,"D/10":4.8663,"E/D":2.8511,"DMG/10":9541.0871,"H/10":774.0466,"MIT/10":7983.572},{"Region":"NA","Team":"Team Liquid","Player":"TR33","Role":"DPS","E":144,"A":1,"D":46,"DMG":96157,"H":4550,"MIT":191,"Appearances":8,"Minutes":96.5833,"E/10":14.9094,"A/10":0.1035,"D/10":4.7627,"E/D":3.1304,"DMG/10":9955.8585,"H/10":471.0958,"MIT/10":19.7757},{"Region":"NA","Team":"Team Liquid","Player":"Vega","Role":"Support","E":115,"A":128,"D":47,"DMG":36953,"H":60869,"MIT":32541,"Appearances":8,"Minutes":96.5833,"E/10":11.9068,"A/10":13.2528,"D/10":4.8663,"E/D":2.4468,"DMG/10":3826.0224,"H/10":6302.2261,"MIT/10":3369.2148},{"Region":"NA","Team":"Team Liquid","Player":"zeruhh","Role":"DPS","E":142,"A":48,"D":34,"DMG":62654,"H":21653,"MIT":3789,"Appearances":8,"Minutes":96.5833,"E/10":14.7023,"A/10":4.9698,"D/10":3.5203,"E/D":4.1765,"DMG/10":6487.0406,"H/10":2241.8982,"MIT/10":392.3037}]},"EMEA":{"Week 1":[{"Region":"EMEA","Team":"Al Qadsiah","Player":"Ade","Role":"DPS","E":89,"A":0,"D":47,"DMG":86994,"H":4560,"MIT":94,"Appearances":7,"Minutes":58.8833,"E/10":15.1146,"A/10":0.0,"D/10":7.9819,"E/D":1.8936,"DMG/10":14773.9598,"H/10":774.4127,"MIT/10":15.9638},{"Region":"EMEA","Team":"Al Qadsiah","Player":"Galaa","Role":"Support","E":74,"A":73,"D":5275,"DMG":38024,"H":62936,"MIT":5390,"Appearances":7,"Minutes":58.8833,"E/10":12.5672,"A/10":12.3974,"D/10":895.8392,"E/D":0.014,"DMG/10":6457.5149,"H/10":10688.2536,"MIT/10":915.3694},{"Region":"EMEA","Team":"Al Qadsiah","Player":"SirMajed","Role":"Support","E":40,"A":141,"D":27,"DMG":302177,"H":57224,"MIT":466888,"Appearances":7,"Minutes":58.8833,"E/10":6.7931,"A/10":23.9457,"D/10":4.5853,"E/D":1.4815,"DMG/10":51317.9168,"H/10":9718.1998,"MIT/10":79290.3481},{"Region":"EMEA","Team":"Al Qadsiah","Player":"Taejong","Role":"DPS","E":228,"A":8,"D":49,"DMG":221607,"H":2160,"MIT":23470,"Appearances":7,"Minutes":58.8833,"E/10":38.7206,"A/10":1.3586,"D/10":8.3215,"E/D":4.6531,"DMG/10":37634.9278,"H/10":366.8271,"MIT/10":3985.8477},{"Region":"EMEA","Team":"Al Qadsiah","Player":"Vestola","Role":"Tank","E":101,"A":23,"D":46,"DMG":73730,"H":10152,"MIT":76530,"Appearances":7,"Minutes":58.8833,"E/10":17.1526,"A/10":3.906,"D/10":7.8121,"E/D":2.1957,"DMG/10":12521.3699,"H/10":1724.0872,"MIT/10":12996.8865},{"Region":"EMEA","Team":"Anyone's Legend","Player":"amdp","Role":"Tank","E":13,"A":12,"D":6,"DMG":4699,"H":7124,"MIT":2513,"Appearances":2,"Minutes":8.1,"E/10":16.0494,"A/10":14.8148,"D/10":7.4074,"E/D":2.1667,"DMG/10":5801.2346,"H/10":8795.0617,"MIT/10":3102.4691},{"Region":"EMEA","Team":"Anyone's Legend","Player":"crispy","Role":"Support","E":19,"A":0,"D":6,"DMG":14373,"H":1033,"MIT":0,"Appearances":2,"Minutes":8.1,"E/10":23.4568,"A/10":0.0,"D/10":7.4074,"E/D":3.1667,"DMG/10":17744.4444,"H/10":1275.3086,"MIT/10":0.0},{"Region":"EMEA","Team":"Anyone's Legend","Player":"Kai","Role":"DPS","E":9,"A":14,"D":4,"DMG":4858,"H":16240,"MIT":0,"Appearances":2,"Minutes":8.1,"E/10":11.1111,"A/10":17.284,"D/10":4.9383,"E/D":2.25,"DMG/10":5997.5309,"H/10":20049.3827,"MIT/10":0.0},{"Region":"EMEA","Team":"Anyone's Legend","Player":"Khenail","Role":"Support","E":0,"A":0,"D":0,"DMG":0,"H":0,"MIT":0,"Appearances":2,"Minutes":8.1,"E/10":0.0,"A/10":0.0,"D/10":0.0,"E/D":0.0,"DMG/10":0.0,"H/10":0.0,"MIT/10":0.0},{"Region":"EMEA","Team":"Anyone's Legend","Player":"WMaimone","Role":"DPS","E":17,"A":0,"D":6,"DMG":7159,"H":253,"MIT":824,"Appearances":2,"Minutes":8.1,"E/10":20.9877,"A/10":0.0,"D/10":7.4074,"E/D":2.8333,"DMG/10":8838.2716,"H/10":312.3457,"MIT/10":1017.284},{"Region":"EMEA","Team":"Geekay Esports","Player":"AlphaYi","Role":"DPS","E":40,"A":3,"D":24,"DMG":26793,"H":1075,"MIT":1690,"Appearances":3,"Minutes":36.1667,"E/10":11.0599,"A/10":0.8295,"D/10":6.6359,"E/D":1.6667,"DMG/10":7408.2028,"H/10":297.235,"MIT/10":467.2811},{"Region":"EMEA","Team":"Geekay Esports","Player":"FiNN","Role":"Support","E":25,"A":36,"D":24,"DMG":13334,"H":34101,"MIT":1489,"Appearances":3,"Minutes":36.1667,"E/10":6.9124,"A/10":9.9539,"D/10":6.6359,"E/D":1.0417,"DMG/10":3686.8203,"H/10":9428.8479,"MIT/10":411.7051},{"Region":"EMEA","Team":"Geekay Esports","Player":"Haku","Role":"Support","E":21,"A":23,"D":24,"DMG":8621,"H":23642,"MIT":4696,"Appearances":3,"Minutes":36.1667,"E/10":5.8065,"A/10":6.3594,"D/10":6.6359,"E/D":0.875,"DMG/10":2383.6866,"H/10":6536.9585,"MIT/10":1298.4332},{"Region":"EMEA","Team":"Geekay Esports","Player":"LBBD7","Role":"DPS","E":26,"A":0,"D":15,"DMG":22980,"H":671,"MIT":0,"Appearances":3,"Minutes":36.1667,"E/10":7.1889,"A/10":0.0,"D/10":4.1475,"E/D":1.7333,"DMG/10":6353.9171,"H/10":185.53,"MIT/10":0.0},{"Region":"EMEA","Team":"Geekay Esports","Player":"ZIYAD","Role":"Tank","E":44,"A":25,"D":18,"DMG":23322,"H":5784,"MIT":35333,"Appearances":3,"Minutes":36.1667,"E/10":12.1659,"A/10":6.9124,"D/10":4.977,"E/D":2.4444,"DMG/10":6448.4793,"H/10":1599.2627,"MIT/10":9769.4931},{"Region":"EMEA","Team":"Team Peps","Player":"Dip","Role":"DPS","E":52,"A":11,"D":25,"DMG":26397,"H":918,"MIT":6271,"Appearances":6,"Minutes":39.9,"E/10":13.0326,"A/10":2.7569,"D/10":6.2657,"E/D":2.08,"DMG/10":6615.7895,"H/10":230.0752,"MIT/10":1571.6792},{"Region":"EMEA","Team":"Team Peps","Player":"FDGoD","Role":"Support","E":41,"A":47,"D":19,"DMG":18976,"H":38199,"MIT":10532,"Appearances":6,"Minutes":39.9,"E/10":10.2757,"A/10":11.7794,"D/10":4.7619,"E/D":2.1579,"DMG/10":4755.8897,"H/10":9573.6842,"MIT/10":2639.599},{"Region":"EMEA","Team":"Team Peps","Player":"WillyS","Role":"Tank","E":60,"A":26,"D":18,"DMG":30923,"H":10790,"MIT":54955,"Appearances":6,"Minutes":39.9,"E/10":15.0376,"A/10":6.5163,"D/10":4.5113,"E/D":3.3333,"DMG/10":7750.1253,"H/10":2704.2607,"MIT/10":13773.183},{"Region":"EMEA","Team":"Team Peps","Player":"Xerion","Role":"Support","E":47,"A":57,"D":19,"DMG":21147,"H":47575,"MIT":0,"Appearances":6,"Minutes":39.9,"E/10":11.7794,"A/10":14.2857,"D/10":4.7619,"E/D":2.4737,"DMG/10":5300.0,"H/10":11923.5589,"MIT/10":0.0},{"Region":"EMEA","Team":"Team Peps","Player":"Zorrow","Role":"DPS","E":73,"A":0,"D":22,"DMG":54385,"H":2964,"MIT":0,"Appearances":6,"Minutes":39.9,"E/10":18.2957,"A/10":0.0,"D/10":5.5138,"E/D":3.3182,"DMG/10":13630.3258,"H/10":742.8571,"MIT/10":0.0},{"Region":"EMEA","Team":"Twisted Minds","Player":"FunnyAstro","Role":"Support","E":84,"A":80,"D":17,"DMG":20244,"H":37030,"MIT":7326,"Appearances":5,"Minutes":54.7,"E/10":15.3565,"A/10":14.6252,"D/10":3.1079,"E/D":4.9412,"DMG/10":3700.9141,"H/10":6769.6527,"MIT/10":1339.3053},{"Region":"EMEA","Team":"Twisted Minds","Player":"JaeWoo","Role":"DPS","E":91,"A":2,"D":8,"DMG":32197,"H":542,"MIT":1282,"Appearances":5,"Minutes":54.7,"E/10":16.6362,"A/10":0.3656,"D/10":1.4625,"E/D":11.375,"DMG/10":5886.106,"H/10":99.0859,"MIT/10":234.3693},{"Region":"EMEA","Team":"Twisted Minds","Player":"Quartz","Role":"DPS","E":96,"A":33,"D":16,"DMG":50211,"H":2970,"MIT":27990,"Appearances":5,"Minutes":54.7,"E/10":17.5503,"A/10":6.0329,"D/10":2.925,"E/D":6.0,"DMG/10":9179.3419,"H/10":542.9616,"MIT/10":5117.0018},{"Region":"EMEA","Team":"Twisted Minds","Player":"Simple","Role":"Support","E":92,"A":45,"D":20,"DMG":47132,"H":25464,"MIT":0,"Appearances":5,"Minutes":54.7,"E/10":16.819,"A/10":8.2267,"D/10":3.6563,"E/D":4.6,"DMG/10":8616.4534,"H/10":4655.2102,"MIT/10":0.0},{"Region":"EMEA","Team":"Twisted Minds","Player":"TVNT","Role":"Tank","E":71,"A":103,"D":16,"DMG":26209,"H":45782,"MIT":26213,"Appearances":5,"Minutes":54.7,"E/10":12.9799,"A/10":18.83,"D/10":2.925,"E/D":4.4375,"DMG/10":4791.4077,"H/10":8369.6527,"MIT/10":4792.1389},{"Region":"EMEA","Team":"Virtus.pro","Player":"eisgnom","Role":"Tank","E":87,"A":44,"D":17,"DMG":48358,"H":9520,"MIT":57130,"Appearances":5,"Minutes":45.6167,"E/10":19.072,"A/10":9.6456,"D/10":3.7267,"E/D":5.1176,"DMG/10":10600.9499,"H/10":2086.9565,"MIT/10":12523.9313},{"Region":"EMEA","Team":"Virtus.pro","Player":"FiXa","Role":"Support","E":68,"A":88,"D":28,"DMG":20962,"H":47312,"MIT":15068,"Appearances":5,"Minutes":45.6167,"E/10":14.9068,"A/10":19.2912,"D/10":6.1381,"E/D":2.4286,"DMG/10":4595.2503,"H/10":10371.6478,"MIT/10":3303.1787},{"Region":"EMEA","Team":"Virtus.pro","Player":"kevster","Role":"DPS","E":106,"A":0,"D":35,"DMG":71351,"H":3266,"MIT":0,"Appearances":5,"Minutes":45.6167,"E/10":23.2371,"A/10":0.0,"D/10":7.6726,"E/D":3.0286,"DMG/10":15641.4322,"H/10":715.9664,"MIT/10":0.0},{"Region":"EMEA","Team":"Virtus.pro","Player":"Landon","Role":"Support","E":48,"A":70,"D":19,"DMG":12688,"H":55118,"MIT":0,"Appearances":5,"Minutes":45.6167,"E/10":10.5225,"A/10":15.3453,"D/10":4.1651,"E/D":2.5263,"DMG/10":2781.4395,"H/10":12082.8645,"MIT/10":0.0},{"Region":"EMEA","Team":"Virtus.pro","Player":"Seicoe","Role":"DPS","E":88,"A":10,"D":26,"DMG":40241,"H":1494,"MIT":2481,"Appearances":5,"Minutes":45.6167,"E/10":19.2912,"A/10":2.1922,"D/10":5.6997,"E/D":3.3846,"DMG/10":8821.5564,"H/10":327.5119,"MIT/10":543.8802}],"Week 2":[{"Region":"EMEA","Team":"Al Qadsiah","Player":"Ade","Role":"DPS","E":120,"A":5,"D":24,"DMG":67254,"H":3154,"MIT":2045,"Appearances":6,"Minutes":75.9,"E/10":15.8103,"A/10":0.6588,"D/10":3.1621,"E/D":5.0,"DMG/10":8860.8696,"H/10":415.5468,"MIT/10":269.4335},{"Region":"EMEA","Team":"Al Qadsiah","Player":"Galaa","Role":"Support","E":81,"A":88,"D":30,"DMG":22055,"H":45858,"MIT":8853,"Appearances":6,"Minutes":75.9,"E/10":10.6719,"A/10":11.5942,"D/10":3.9526,"E/D":2.7,"DMG/10":2905.7971,"H/10":6041.8972,"MIT/10":1166.4032},{"Region":"EMEA","Team":"Al Qadsiah","Player":"SirMajed","Role":"Support","E":32,"A":51,"D":9,"DMG":5358,"H":25396,"MIT":0,"Appearances":6,"Minutes":75.9,"E/10":4.2161,"A/10":6.7194,"D/10":1.1858,"E/D":3.5556,"DMG/10":705.9289,"H/10":3345.9816,"MIT/10":0.0},{"Region":"EMEA","Team":"Al Qadsiah","Player":"Taejong","Role":"DPS","E":113,"A":12,"D":39,"DMG":55380,"H":1551,"MIT":7548,"Appearances":6,"Minutes":75.9,"E/10":14.888,"A/10":1.581,"D/10":5.1383,"E/D":2.8974,"DMG/10":7296.4427,"H/10":204.3478,"MIT/10":994.4664},{"Region":"EMEA","Team":"Al Qadsiah","Player":"Vestola","Role":"Tank","E":111,"A":55,"D":36,"DMG":60465,"H":4248,"MIT":57390,"Appearances":6,"Minutes":75.9,"E/10":14.6245,"A/10":7.2464,"D/10":4.7431,"E/D":3.0833,"DMG/10":7966.4032,"H/10":559.6838,"MIT/10":7561.2648},{"Region":"EMEA","Team":"Anyone's Legend","Player":"amdp","Role":"Tank","E":65,"A":61,"D":17,"DMG":23552,"H":27430,"MIT":5648,"Appearances":5,"Minutes":54.2333,"E/10":11.9852,"A/10":11.2477,"D/10":3.1346,"E/D":3.8235,"DMG/10":4342.7167,"H/10":5057.775,"MIT/10":1041.4259},{"Region":"EMEA","Team":"Anyone's Legend","Player":"crispy","Role":"Support","E":77,"A":15,"D":16,"DMG":38540,"H":5252,"MIT":2201,"Appearances":5,"Minutes":54.2333,"E/10":14.1979,"A/10":2.7658,"D/10":2.9502,"E/D":4.8125,"DMG/10":7106.3307,"H/10":968.4081,"MIT/10":405.839},{"Region":"EMEA","Team":"Anyone's Legend","Player":"Kai","Role":"DPS","E":82,"A":25,"D":14,"DMG":49868,"H":37572,"MIT":0,"Appearances":5,"Minutes":54.2333,"E/10":15.1199,"A/10":4.6097,"D/10":2.5814,"E/D":5.8571,"DMG/10":9195.083,"H/10":6927.8427,"MIT/10":0.0},{"Region":"EMEA","Team":"Anyone's Legend","Player":"Khenail","Role":"Support","E":35,"A":32,"D":12,"DMG":25722,"H":18013,"MIT":16146,"Appearances":5,"Minutes":54.2333,"E/10":6.4536,"A/10":5.9004,"D/10":2.2127,"E/D":2.9167,"DMG/10":4742.8396,"H/10":3321.3891,"MIT/10":2977.1358},{"Region":"EMEA","Team":"Anyone's Legend","Player":"WMaimone","Role":"DPS","E":76,"A":33,"D":10,"DMG":30640,"H":3805,"MIT":29418,"Appearances":5,"Minutes":54.2333,"E/10":14.0135,"A/10":6.0848,"D/10":1.8439,"E/D":7.6,"DMG/10":5649.662,"H/10":701.598,"MIT/10":5424.3393},{"Region":"EMEA","Team":"Geekay Esports","Player":"AlphaYi","Role":"DPS","E":132,"A":17,"D":47,"DMG":66884,"H":2588,"MIT":7090,"Appearances":7,"Minutes":94.9,"E/10":13.9094,"A/10":1.7914,"D/10":4.9526,"E/D":2.8085,"DMG/10":7047.8398,"H/10":272.7081,"MIT/10":747.1022},{"Region":"EMEA","Team":"Geekay Esports","Player":"FiNN","Role":"Support","E":99,"A":133,"D":41,"DMG":34000,"H":90597,"MIT":7499,"Appearances":7,"Minutes":94.9,"E/10":10.432,"A/10":14.0148,"D/10":4.3203,"E/D":2.4146,"DMG/10":3582.7187,"H/10":9546.5753,"MIT/10":790.2002},{"Region":"EMEA","Team":"Geekay Esports","Player":"Haku","Role":"Support","E":96,"A":117,"D":36,"DMG":31857,"H":55048,"MIT":22444,"Appearances":7,"Minutes":94.9,"E/10":10.1159,"A/10":12.3288,"D/10":3.7935,"E/D":2.6667,"DMG/10":3356.902,"H/10":5800.6322,"MIT/10":2365.0158},{"Region":"EMEA","Team":"Geekay Esports","Player":"LBBD7","Role":"DPS","E":130,"A":23,"D":45,"DMG":67151,"H":16845,"MIT":836,"Appearances":7,"Minutes":94.9,"E/10":13.6986,"A/10":2.4236,"D/10":4.7418,"E/D":2.8889,"DMG/10":7075.9747,"H/10":1775.0263,"MIT/10":88.0927},{"Region":"EMEA","Team":"Geekay Esports","Player":"ZIYAD","Role":"Tank","E":133,"A":60,"D":49,"DMG":74947,"H":2282,"MIT":60440,"Appearances":7,"Minutes":94.9,"E/10":14.0148,"A/10":6.3224,"D/10":5.1633,"E/D":2.7143,"DMG/10":7897.471,"H/10":240.4636,"MIT/10":6368.8093},{"Region":"EMEA","Team":"Team Peps","Player":"Dip","Role":"DPS","E":51,"A":8,"D":30,"DMG":27136,"H":755,"MIT":3897,"Appearances":4,"Minutes":50.5167,"E/10":10.0957,"A/10":1.5836,"D/10":5.9386,"E/D":1.7,"DMG/10":5371.6925,"H/10":149.4556,"MIT/10":771.4286},{"Region":"EMEA","Team":"Team Peps","Player":"FDGoD","Role":"Support","E":36,"A":63,"D":24,"DMG":12431,"H":40039,"MIT":10236,"Appearances":4,"Minutes":50.5167,"E/10":7.1264,"A/10":12.4711,"D/10":4.7509,"E/D":1.5,"DMG/10":2460.772,"H/10":7925.899,"MIT/10":2026.262},{"Region":"EMEA","Team":"Team Peps","Player":"WillyS","Role":"Tank","E":42,"A":37,"D":15,"DMG":23622,"H":14230,"MIT":21796,"Appearances":4,"Minutes":50.5167,"E/10":8.3141,"A/10":7.3243,"D/10":2.9693,"E/D":2.8,"DMG/10":4676.0805,"H/10":2816.8921,"MIT/10":4314.6156},{"Region":"EMEA","Team":"Team Peps","Player":"Xerion","Role":"Support","E":53,"A":26,"D":25,"DMG":28049,"H":28190,"MIT":417,"Appearances":4,"Minutes":50.5167,"E/10":10.4916,"A/10":5.1468,"D/10":4.9489,"E/D":2.12,"DMG/10":5552.4249,"H/10":5580.3365,"MIT/10":82.547},{"Region":"EMEA","Team":"Team Peps","Player":"Zorrow","Role":"DPS","E":72,"A":12,"D":25,"DMG":37922,"H":1111,"MIT":13607,"Appearances":4,"Minutes":50.5167,"E/10":14.2527,"A/10":2.3755,"D/10":4.9489,"E/D":2.88,"DMG/10":7506.8294,"H/10":219.9274,"MIT/10":2693.5665},{"Region":"EMEA","Team":"Twisted Minds","Player":"FunnyAstro","Role":"Support","E":7,"A":15,"D":16,"DMG":11357,"H":19521,"MIT":6050,"Appearances":3,"Minutes":30.1667,"E/10":2.3204,"A/10":4.9724,"D/10":5.3039,"E/D":0.4375,"DMG/10":3764.7514,"H/10":6471.0497,"MIT/10":2005.5249},{"Region":"EMEA","Team":"Twisted Minds","Player":"JaeWoo","Role":"DPS","E":20,"A":0,"D":22,"DMG":25579,"H":398,"MIT":0,"Appearances":3,"Minutes":30.1667,"E/10":6.6298,"A/10":0.0,"D/10":7.2928,"E/D":0.9091,"DMG/10":8479.2265,"H/10":131.9337,"MIT/10":0.0},{"Region":"EMEA","Team":"Twisted Minds","Player":"Quartz","Role":"DPS","E":8,"A":24,"D":20,"DMG":12366,"H":34298,"MIT":0,"Appearances":3,"Minutes":30.1667,"E/10":2.6519,"A/10":7.9558,"D/10":6.6298,"E/D":0.4,"DMG/10":4099.2265,"H/10":11369.5028,"MIT/10":0.0},{"Region":"EMEA","Team":"Twisted Minds","Player":"Simple","Role":"Support","E":4,"A":3,"D":7,"DMG":6479,"H":0,"MIT":6112,"Appearances":3,"Minutes":30.1667,"E/10":1.326,"A/10":0.9945,"D/10":2.3204,"E/D":0.5714,"DMG/10":2147.7348,"H/10":0.0,"MIT/10":2026.0773},{"Region":"EMEA","Team":"Twisted Minds","Player":"TVNT","Role":"Tank","E":14,"A":4,"D":21,"DMG":17533,"H":336,"MIT":1515,"Appearances":3,"Minutes":30.1667,"E/10":4.6409,"A/10":1.326,"D/10":6.9613,"E/D":0.6667,"DMG/10":5812.0442,"H/10":111.3812,"MIT/10":502.2099},{"Region":"EMEA","Team":"Virtus.pro","Player":"eisgnom","Role":"Tank","E":21,"A":14,"D":2,"DMG":8559,"H":1044,"MIT":3301,"Appearances":1,"Minutes":7.45,"E/10":28.1879,"A/10":18.7919,"D/10":2.6846,"E/D":10.5,"DMG/10":11488.5906,"H/10":1401.3423,"MIT/10":4430.8725},{"Region":"EMEA","Team":"Virtus.pro","Player":"FiXa","Role":"Support","E":14,"A":18,"D":2,"DMG":3368,"H":5273,"MIT":1862,"Appearances":1,"Minutes":7.45,"E/10":18.7919,"A/10":24.1611,"D/10":2.6846,"E/D":7.0,"DMG/10":4520.8054,"H/10":7077.8523,"MIT/10":2499.3289},{"Region":"EMEA","Team":"Virtus.pro","Player":"kevster","Role":"DPS","E":22,"A":0,"D":1,"DMG":10265,"H":465,"MIT":0,"Appearances":1,"Minutes":7.45,"E/10":29.5302,"A/10":0.0,"D/10":1.3423,"E/D":22.0,"DMG/10":13778.5235,"H/10":624.1611,"MIT/10":0.0},{"Region":"EMEA","Team":"Virtus.pro","Player":"Landon","Role":"Support","E":14,"A":12,"D":1,"DMG":1925,"H":8025,"MIT":0,"Appearances":1,"Minutes":7.45,"E/10":18.7919,"A/10":16.1074,"D/10":1.3423,"E/D":14.0,"DMG/10":2583.8926,"H/10":10771.8121,"MIT/10":0.0},{"Region":"EMEA","Team":"Virtus.pro","Player":"Seicoe","Role":"DPS","E":24,"A":0,"D":2,"DMG":5146,"H":31,"MIT":0,"Appearances":1,"Minutes":7.45,"E/10":32.2148,"A/10":0.0,"D/10":2.6846,"E/D":12.0,"DMG/10":6907.3826,"H/10":41.6107,"MIT/10":0.0}],"Week 3":[{"Region":"EMEA","Team":"Al Qadsiah","Player":"Ade","Role":"DPS","E":39,"A":0,"D":13,"DMG":26741,"H":1619,"MIT":0,"Appearances":2,"Minutes":14.9167,"E/10":26.1453,"A/10":0.0,"D/10":8.7151,"E/D":3.0,"DMG/10":17926.9274,"H/10":1085.3631,"MIT/10":0.0},{"Region":"EMEA","Team":"Al Qadsiah","Player":"Galaa","Role":"Support","E":16,"A":27,"D":14,"DMG":7046,"H":16035,"MIT":2043,"Appearances":2,"Minutes":14.9167,"E/10":10.7263,"A/10":18.1006,"D/10":9.3855,"E/D":1.1429,"DMG/10":4723.5754,"H/10":10749.7207,"MIT/10":1369.6089},{"Region":"EMEA","Team":"Al Qadsiah","Player":"SirMajed","Role":"Support","E":129,"A":32,"D":10,"DMG":4992,"H":124795,"MIT":400,"Appearances":2,"Minutes":14.9167,"E/10":86.4804,"A/10":21.4525,"D/10":6.7039,"E/D":12.9,"DMG/10":3346.5922,"H/10":83661.4525,"MIT/10":268.1564},{"Region":"EMEA","Team":"Al Qadsiah","Player":"Taejong","Role":"DPS","E":33,"A":3,"D":13,"DMG":16208,"H":34,"MIT":133,"Appearances":2,"Minutes":14.9167,"E/10":22.1229,"A/10":2.0112,"D/10":8.7151,"E/D":2.5385,"DMG/10":10865.6983,"H/10":22.7933,"MIT/10":89.162},{"Region":"EMEA","Team":"Al Qadsiah","Player":"Vestola","Role":"Tank","E":33,"A":17,"D":14,"DMG":25697,"H":2009,"MIT":16555,"Appearances":2,"Minutes":14.9167,"E/10":22.1229,"A/10":11.3966,"D/10":9.3855,"E/D":2.3571,"DMG/10":17227.0391,"H/10":1346.8156,"MIT/10":11098.324},{"Region":"EMEA","Team":"Anyone's Legend","Player":"amdp","Role":"Tank","E":111,"A":62,"D":52,"DMG":77080,"H":17121,"MIT":54762,"Appearances":7,"Minutes":62.3333,"E/10":17.8075,"A/10":9.9465,"D/10":8.3422,"E/D":2.1346,"DMG/10":12365.7754,"H/10":2746.6845,"MIT/10":8785.3476},{"Region":"EMEA","Team":"Anyone's Legend","Player":"crispy","Role":"Support","E":75,"A":94,"D":47,"DMG":23851,"H":77217,"MIT":8543,"Appearances":7,"Minutes":62.3333,"E/10":12.0321,"A/10":15.0802,"D/10":7.5401,"E/D":1.5957,"DMG/10":3826.3636,"H/10":12387.754,"MIT/10":1370.5348},{"Region":"EMEA","Team":"Anyone's Legend","Player":"Kai","Role":"DPS","E":130,"A":1,"D":51,"DMG":86262,"H":1732,"MIT":0,"Appearances":7,"Minutes":62.3333,"E/10":20.8556,"A/10":0.1604,"D/10":8.1818,"E/D":2.549,"DMG/10":13838.8235,"H/10":277.861,"MIT/10":0.0},{"Region":"EMEA","Team":"Anyone's Legend","Player":"Khenail","Role":"Support","E":73,"A":120,"D":55,"DMG":30545,"H":76705,"MIT":11453,"Appearances":7,"Minutes":62.3333,"E/10":11.7112,"A/10":19.2513,"D/10":8.8235,"E/D":1.3273,"DMG/10":4900.2674,"H/10":12305.615,"MIT/10":1837.3797},{"Region":"EMEA","Team":"Anyone's Legend","Player":"WMaimone","Role":"DPS","E":100,"A":3,"D":28,"DMG":45663,"H":316,"MIT":287,"Appearances":7,"Minutes":62.3333,"E/10":16.0428,"A/10":0.4813,"D/10":4.492,"E/D":3.5714,"DMG/10":7325.615,"H/10":50.6952,"MIT/10":46.0428},{"Region":"EMEA","Team":"Geekay Esports","Player":"AlphaYi","Role":"DPS","E":83,"A":2,"D":22,"DMG":39096,"H":216,"MIT":1165,"Appearances":4,"Minutes":37.2,"E/10":22.3118,"A/10":0.5376,"D/10":5.914,"E/D":3.7727,"DMG/10":10509.6774,"H/10":58.0645,"MIT/10":313.172},{"Region":"EMEA","Team":"Geekay Esports","Player":"FiNN","Role":"Support","E":46,"A":66,"D":18,"DMG":18237,"H":40593,"MIT":1836,"Appearances":4,"Minutes":37.2,"E/10":12.3656,"A/10":17.7419,"D/10":4.8387,"E/D":2.5556,"DMG/10":4902.4194,"H/10":10912.0968,"MIT/10":493.5484},{"Region":"EMEA","Team":"Geekay Esports","Player":"Haku","Role":"Support","E":36,"A":57,"D":22,"DMG":10437,"H":34924,"MIT":4753,"Appearances":4,"Minutes":37.2,"E/10":9.6774,"A/10":15.3226,"D/10":5.914,"E/D":1.6364,"DMG/10":2805.6452,"H/10":9388.172,"MIT/10":1277.6882},{"Region":"EMEA","Team":"Geekay Esports","Player":"LBBD7","Role":"DPS","E":82,"A":0,"D":18,"DMG":54135,"H":2112,"MIT":0,"Appearances":4,"Minutes":37.2,"E/10":22.043,"A/10":0.0,"D/10":4.8387,"E/D":4.5556,"DMG/10":14552.4194,"H/10":567.7419,"MIT/10":0.0},{"Region":"EMEA","Team":"Geekay Esports","Player":"ZIYAD","Role":"Tank","E":66,"A":32,"D":18,"DMG":38593,"H":4680,"MIT":42669,"Appearances":4,"Minutes":37.2,"E/10":17.7419,"A/10":8.6022,"D/10":4.8387,"E/D":3.6667,"DMG/10":10374.4624,"H/10":1258.0645,"MIT/10":11470.1613},{"Region":"EMEA","Team":"Team Peps","Player":"Dip","Role":"DPS","E":81,"A":1,"D":20,"DMG":33762,"H":274,"MIT":473,"Appearances":4,"Minutes":33.9167,"E/10":23.8821,"A/10":0.2948,"D/10":5.8968,"E/D":4.05,"DMG/10":9954.398,"H/10":80.7862,"MIT/10":139.4595},{"Region":"EMEA","Team":"Team Peps","Player":"FDGoD","Role":"Support","E":53,"A":89,"D":30,"DMG":15388,"H":31161,"MIT":16501,"Appearances":4,"Minutes":33.9167,"E/10":15.6265,"A/10":26.2408,"D/10":8.8452,"E/D":1.7667,"DMG/10":4537.0025,"H/10":9187.5184,"MIT/10":4865.1597},{"Region":"EMEA","Team":"Team Peps","Player":"WillyS","Role":"Tank","E":77,"A":51,"D":25,"DMG":49924,"H":10391,"MIT":24501,"Appearances":4,"Minutes":33.9167,"E/10":22.7027,"A/10":15.0369,"D/10":7.371,"E/D":3.08,"DMG/10":14719.6069,"H/10":3063.6855,"MIT/10":7223.8821},{"Region":"EMEA","Team":"Team Peps","Player":"Xerion","Role":"Support","E":61,"A":61,"D":22,"DMG":14555,"H":46446,"MIT":0,"Appearances":4,"Minutes":33.9167,"E/10":17.9853,"A/10":17.9853,"D/10":6.4865,"E/D":2.7727,"DMG/10":4291.4005,"H/10":13694.1523,"MIT/10":0.0},{"Region":"EMEA","Team":"Team Peps","Player":"Zorrow","Role":"DPS","E":92,"A":0,"D":24,"DMG":49858,"H":2104,"MIT":0,"Appearances":4,"Minutes":33.9167,"E/10":27.1253,"A/10":0.0,"D/10":7.0762,"E/D":3.8333,"DMG/10":14700.1474,"H/10":620.344,"MIT/10":0.0},{"Region":"EMEA","Team":"Twisted Minds","Player":"FunnyAstro","Role":"Support","E":46,"A":64,"D":16,"DMG":10726,"H":45459,"MIT":1319,"Appearances":4,"Minutes":26.15,"E/10":17.5908,"A/10":24.4742,"D/10":6.1185,"E/D":2.875,"DMG/10":4101.7208,"H/10":17383.9388,"MIT/10":504.3977},{"Region":"EMEA","Team":"Twisted Minds","Player":"JaeWoo","Role":"DPS","E":80,"A":4,"D":15,"DMG":32320,"H":197,"MIT":309,"Appearances":4,"Minutes":26.15,"E/10":30.5927,"A/10":1.5296,"D/10":5.7361,"E/D":5.3333,"DMG/10":12359.4646,"H/10":75.3346,"MIT/10":118.1644},{"Region":"EMEA","Team":"Twisted Minds","Player":"Quartz","Role":"DPS","E":74,"A":0,"D":19,"DMG":50491,"H":2953,"MIT":0,"Appearances":4,"Minutes":26.15,"E/10":28.2983,"A/10":0.0,"D/10":7.2658,"E/D":3.8947,"DMG/10":19308.2218,"H/10":1129.2543,"MIT/10":0.0},{"Region":"EMEA","Team":"Twisted Minds","Player":"Simple","Role":"Support","E":44,"A":68,"D":19,"DMG":18651,"H":42783,"MIT":380,"Appearances":4,"Minutes":26.15,"E/10":16.826,"A/10":26.0038,"D/10":7.2658,"E/D":2.3158,"DMG/10":7132.3136,"H/10":16360.6119,"MIT/10":145.3155},{"Region":"EMEA","Team":"Twisted Minds","Player":"TVNT","Role":"Tank","E":79,"A":32,"D":15,"DMG":38939,"H":7010,"MIT":40706,"Appearances":4,"Minutes":26.15,"E/10":30.2103,"A/10":12.2371,"D/10":5.7361,"E/D":5.2667,"DMG/10":14890.631,"H/10":2680.6883,"MIT/10":15566.348},{"Region":"EMEA","Team":"Virtus.pro","Player":"eisgnom","Role":"Tank","E":42,"A":19,"D":15,"DMG":25683,"H":5083,"MIT":25020,"Appearances":3,"Minutes":20.0167,"E/10":20.9825,"A/10":9.4921,"D/10":7.4938,"E/D":2.8,"DMG/10":12830.8077,"H/10":2539.3838,"MIT/10":12499.5837},{"Region":"EMEA","Team":"Virtus.pro","Player":"FiXa","Role":"Support","E":27,"A":44,"D":13,"DMG":11585,"H":20308,"MIT":12000,"Appearances":3,"Minutes":20.0167,"E/10":13.4888,"A/10":21.9817,"D/10":6.4946,"E/D":2.0769,"DMG/10":5787.6769,"H/10":10145.5454,"MIT/10":5995.0042},{"Region":"EMEA","Team":"Virtus.pro","Player":"kevster","Role":"DPS","E":36,"A":0,"D":18,"DMG":28174,"H":795,"MIT":200,"Appearances":3,"Minutes":20.0167,"E/10":17.985,"A/10":0.0,"D/10":8.9925,"E/D":2.0,"DMG/10":14075.2706,"H/10":397.169,"MIT/10":99.9167},{"Region":"EMEA","Team":"Virtus.pro","Player":"Landon","Role":"Support","E":21,"A":28,"D":18,"DMG":7135,"H":25461,"MIT":0,"Appearances":3,"Minutes":20.0167,"E/10":10.4913,"A/10":13.9883,"D/10":8.9925,"E/D":1.1667,"DMG/10":3564.5296,"H/10":12719.9001,"MIT/10":0.0},{"Region":"EMEA","Team":"Virtus.pro","Player":"Seicoe","Role":"DPS","E":32,"A":0,"D":12,"DMG":17790,"H":100,"MIT":0,"Appearances":3,"Minutes":20.0167,"E/10":15.9867,"A/10":0.0,"D/10":5.995,"E/D":2.6667,"DMG/10":8887.5937,"H/10":49.9584,"MIT/10":0.0}],"Week 4":[],"Seeding Decider & LCQ":[],"Playoff":[{"Region":"EMEA","Team":"Al Qadsiah","Player":"Ade","Role":"DPS","E":52,"A":0,"D":41,"DMG":49013,"H":2686,"MIT":336,"Appearances":5,"Minutes":88.5,"E/10":5.8757,"A/10":0.0,"D/10":4.6328,"E/D":1.2683,"DMG/10":5538.1921,"H/10":303.5028,"MIT/10":37.9661},{"Region":"EMEA","Team":"Al Qadsiah","Player":"Galaa","Role":"Support","E":37,"A":46,"D":34,"DMG":15353,"H":44010,"MIT":0,"Appearances":5,"Minutes":88.5,"E/10":4.1808,"A/10":5.1977,"D/10":3.8418,"E/D":1.0882,"DMG/10":1734.8023,"H/10":4972.8814,"MIT/10":0.0},{"Region":"EMEA","Team":"Al Qadsiah","Player":"SirMajed","Role":"Support","E":34,"A":44,"D":42,"DMG":20736,"H":36724,"MIT":4232,"Appearances":5,"Minutes":88.5,"E/10":3.8418,"A/10":4.9718,"D/10":4.7458,"E/D":0.8095,"DMG/10":2343.0508,"H/10":4149.6045,"MIT/10":478.1921},{"Region":"EMEA","Team":"Al Qadsiah","Player":"Taejong","Role":"DPS","E":38,"A":3,"D":29,"DMG":26187,"H":310,"MIT":744,"Appearances":5,"Minutes":88.5,"E/10":4.2938,"A/10":0.339,"D/10":3.2768,"E/D":1.3103,"DMG/10":2958.9831,"H/10":35.0282,"MIT/10":84.0678},{"Region":"EMEA","Team":"Al Qadsiah","Player":"Vestola","Role":"Tank","E":59,"A":17,"D":36,"DMG":48619,"H":3995,"MIT":33750,"Appearances":5,"Minutes":88.5,"E/10":6.6667,"A/10":1.9209,"D/10":4.0678,"E/D":1.6389,"DMG/10":5493.6723,"H/10":451.4124,"MIT/10":3813.5593},{"Region":"EMEA","Team":"Geekay Esports","Player":"AlphaYi","Role":"DPS","E":221,"A":53,"D":51,"DMG":78311,"H":31856,"MIT":22002,"Appearances":10,"Minutes":224.75,"E/10":9.8331,"A/10":2.3582,"D/10":2.2692,"E/D":4.3333,"DMG/10":3484.3604,"H/10":1417.3971,"MIT/10":978.9544},{"Region":"EMEA","Team":"Geekay Esports","Player":"FiNN","Role":"Support","E":152,"A":180,"D":60,"DMG":45937,"H":86526,"MIT":4917,"Appearances":10,"Minutes":224.75,"E/10":6.7631,"A/10":8.0089,"D/10":2.6696,"E/D":2.5333,"DMG/10":2043.9155,"H/10":3849.8776,"MIT/10":218.7764},{"Region":"EMEA","Team":"Geekay Esports","Player":"Haku","Role":"Support","E":159,"A":105,"D":66,"DMG":66211,"H":57306,"MIT":13036,"Appearances":10,"Minutes":224.75,"E/10":7.0745,"A/10":4.6719,"D/10":2.9366,"E/D":2.4091,"DMG/10":2945.9844,"H/10":2549.7664,"MIT/10":580.0222},{"Region":"EMEA","Team":"Geekay Esports","Player":"LBBD7","Role":"DPS","E":200,"A":102,"D":66,"DMG":95483,"H":55866,"MIT":0,"Appearances":10,"Minutes":224.75,"E/10":8.8988,"A/10":4.5384,"D/10":2.9366,"E/D":3.0303,"DMG/10":4248.4093,"H/10":2485.6952,"MIT/10":0.0},{"Region":"EMEA","Team":"Geekay Esports","Player":"ZIYAD","Role":"Tank","E":233,"A":59,"D":57,"DMG":112313,"H":1235,"MIT":76936,"Appearances":10,"Minutes":224.75,"E/10":10.3671,"A/10":2.6251,"D/10":2.5362,"E/D":4.0877,"DMG/10":4997.2414,"H/10":54.9499,"MIT/10":3423.1813},{"Region":"EMEA","Team":"Twisted Minds","Player":"FunnyAstro","Role":"Support","E":162,"A":140,"D":2394,"DMG":46235,"H":67444,"MIT":35439,"Appearances":10,"Minutes":234.1833,"E/10":6.9177,"A/10":5.9782,"D/10":102.2276,"E/D":0.0677,"DMG/10":1974.3079,"H/10":2879.9658,"MIT/10":1513.3015},{"Region":"EMEA","Team":"Twisted Minds","Player":"JaeWoo","Role":"DPS","E":202,"A":36,"D":38,"DMG":84904,"H":13967,"MIT":15984,"Appearances":10,"Minutes":234.1833,"E/10":8.6257,"A/10":1.5373,"D/10":1.6227,"E/D":5.3158,"DMG/10":3625.5355,"H/10":596.4131,"MIT/10":682.5422},{"Region":"EMEA","Team":"Twisted Minds","Player":"Quartz","Role":"DPS","E":254,"A":13,"D":59,"DMG":119511,"H":13153,"MIT":2936,"Appearances":10,"Minutes":234.1833,"E/10":10.8462,"A/10":0.5551,"D/10":2.5194,"E/D":4.3051,"DMG/10":5103.3094,"H/10":561.654,"MIT/10":125.3719},{"Region":"EMEA","Team":"Twisted Minds","Player":"Simple","Role":"Support","E":116,"A":197,"D":63,"DMG":49260,"H":97415,"MIT":3360,"Appearances":10,"Minutes":234.1833,"E/10":4.9534,"A/10":8.4122,"D/10":2.6902,"E/D":1.8413,"DMG/10":2103.4802,"H/10":4159.7751,"MIT/10":143.4773},{"Region":"EMEA","Team":"Twisted Minds","Player":"TVNT","Role":"Tank","E":240,"A":86,"D":57,"DMG":96327,"H":2455,"MIT":66332,"Appearances":10,"Minutes":234.1833,"E/10":10.2484,"A/10":3.6723,"D/10":2.434,"E/D":4.2105,"DMG/10":4113.3158,"H/10":104.8324,"MIT/10":2832.4817},{"Region":"EMEA","Team":"Virtus.pro","Player":"eisgnom","Role":"Tank","E":209,"A":89,"D":95,"DMG":121577,"H":19729,"MIT":99696,"Appearances":13,"Minutes":181.3667,"E/10":11.5236,"A/10":4.9072,"D/10":5.238,"E/D":2.2,"DMG/10":6703.3817,"H/10":1087.7964,"MIT/10":5496.9307},{"Region":"EMEA","Team":"Virtus.pro","Player":"FiXa","Role":"Support","E":166,"A":178,"D":1619,"DMG":61452,"H":98801,"MIT":27904,"Appearances":13,"Minutes":181.3667,"E/10":9.1527,"A/10":9.8144,"D/10":89.2667,"E/D":0.1025,"DMG/10":3388.2742,"H/10":5447.5832,"MIT/10":1538.5407},{"Region":"EMEA","Team":"Virtus.pro","Player":"kevster","Role":"DPS","E":231,"A":37,"D":4761,"DMG":142052,"H":23689,"MIT":4440,"Appearances":13,"Minutes":181.3667,"E/10":12.7366,"A/10":2.0401,"D/10":262.5069,"E/D":0.0485,"DMG/10":7832.3102,"H/10":1306.1386,"MIT/10":244.8079},{"Region":"EMEA","Team":"Virtus.pro","Player":"Landon","Role":"Support","E":137,"A":424,"D":97,"DMG":85721,"H":151779,"MIT":284,"Appearances":13,"Minutes":181.3667,"E/10":7.5538,"A/10":23.3781,"D/10":5.3483,"E/D":1.4124,"DMG/10":4726.3922,"H/10":8368.6271,"MIT/10":15.6589},{"Region":"EMEA","Team":"Virtus.pro","Player":"Seicoe","Role":"DPS","E":227,"A":50,"D":2817,"DMG":109958,"H":5663,"MIT":31265,"Appearances":13,"Minutes":181.3667,"E/10":12.5161,"A/10":2.7568,"D/10":155.3207,"E/D":0.0806,"DMG/10":6062.7458,"H/10":312.2404,"MIT/10":1723.8559}]}};
+    const TEAM_COLORS = {"Cheeseburger":"#f59e0b","Crazy Raccoon":"#d946ef","New Era":"#22c55e","ONSIDE GAMING":"#38bdf8","Poker Face":"#f97316","T1":"#ef4444","Team Falcons":"#10b981","ZAN Esports":"#a855f7","ZETA DIVISION":"#60a5fa","Dallas Fuel":"#2563eb","Disguised":"#f43f5e","Extinction":"#84cc16","LuneX Gaming":"#eab308","Spacestation Gaming":"#fb923c","Team Liquid":"#0ea5e9","Al Qadsiah":"#16a34a","Anyone's Legend":"#facc15","Geekay Esports":"#8b5cf6","Team Peps":"#ec4899","Twisted Minds":"#14b8a6","Virtus.pro":"#f97316"};
+    const BUILD_SUMMARY = {"files":{"KR":45,"NA":21,"EMEA":21},"raw_rows":{"KR":1570,"NA":660,"EMEA":580},"players":{"KR":59,"NA":30,"EMEA":30},"skipped_unread_game_tables":{"KR":0,"NA":10,"EMEA":16}};
+
+    const METRIC_LABELS = {
+      "E/10": "Elims / 10",
+      "A/10": "Assists / 10",
+      "D/10": "Deaths / 10",
+      "E/D": "E / D",
+      "DMG/10": "Damage / 10",
+      "H/10": "Healing / 10",
+      "MIT/10": "Mitigation / 10",
+      "Appearances": "Maps",
+      "Minutes": "Minutes"
+    };
+
+    const state = {
+      sortKey: "E/10",
+      sortDir: "desc",
+      selectedPlayerKey: null
+    };
+
+    const rankMetrics = ["E/10", "A/10", "D/10", "E/D", "DMG/10", "H/10", "MIT/10"];
+
+    function fmt(value, digits = 1) {
+      if (value === null || value === undefined || Number.isNaN(Number(value))) return "-";
+      return Number(value).toLocaleString(undefined, { maximumFractionDigits: digits, minimumFractionDigits: digits });
+    }
+
+    function playerKey(row) {
+      return `${row.Region}||${row.Team}||${row.Player}||${row.Role}`;
+    }
+
+    function selectedRegions() {
+      const checked = Array.from(document.querySelectorAll("[data-region]:checked")).map(input => input.value);
+      return checked.length ? checked : Object.keys(REGION_LABELS);
+    }
+
+    function rangePeriods() {
+      const start = document.getElementById("startPeriod").value;
+      const end = document.getElementById("endPeriod").value;
+      let a = PERIODS.indexOf(start);
+      let b = PERIODS.indexOf(end);
+      if (a < 0) a = 0;
+      if (b < 0) b = PERIODS.length - 1;
+      if (a > b) [a, b] = [b, a];
+      return PERIODS.slice(a, b + 1);
+    }
+
+    function normalizeAggregate(entry) {
+      const minutes = entry.Minutes || 0;
+      return {
+        ...entry,
+        "E/10": minutes ? entry.E / minutes * 10 : 0,
+        "A/10": minutes ? entry.A / minutes * 10 : 0,
+        "D/10": minutes ? entry.D / minutes * 10 : 0,
+        "E/D": entry.D ? entry.E / entry.D : 0,
+        "DMG/10": minutes ? entry.DMG / minutes * 10 : 0,
+        "H/10": minutes ? entry.H / minutes * 10 : 0,
+        "MIT/10": minutes ? entry.MIT / minutes * 10 : 0
+      };
+    }
+
+    function aggregate(periods = rangePeriods(), regions = selectedRegions()) {
+      const grouped = new Map();
+      for (const region of regions) {
+        for (const period of periods) {
+          const rows = (REGION_PERIOD_ROWS[region] && REGION_PERIOD_ROWS[region][period]) || [];
+          for (const row of rows) {
+            const key = playerKey(row);
+            if (!grouped.has(key)) {
+              grouped.set(key, {
+                Region: row.Region,
+                Team: row.Team,
+                Player: row.Player,
+                Role: row.Role,
+                E: 0, A: 0, D: 0, DMG: 0, H: 0, MIT: 0,
+                Appearances: 0,
+                Minutes: 0
+              });
+            }
+            const entry = grouped.get(key);
+            for (const stat of ["E", "A", "D", "DMG", "H", "MIT"]) entry[stat] += row[stat] || 0;
+            entry.Appearances += row.Appearances || 0;
+            entry.Minutes += row.Minutes || 0;
+          }
+        }
+      }
+      return Array.from(grouped.values()).map(normalizeAggregate);
+    }
+
+    function duplicateNameSet(rows) {
+      const grouped = new Map();
+      for (const row of rows) {
+        const name = String(row.Player).trim().toLowerCase();
+        if (!grouped.has(name)) grouped.set(name, new Set());
+        grouped.get(name).add(`${row.Region}||${row.Team}`);
+      }
+      return new Set(Array.from(grouped.entries()).filter(([, teams]) => teams.size > 1).map(([name]) => name));
+    }
+
+    function filteredRows() {
+      const role = document.getElementById("roleFilter").value;
+      const query = document.getElementById("searchBox").value.trim().toLowerCase();
+      const minMaps = Number(document.getElementById("minMaps").value || 1);
+      const duplicateOnly = document.getElementById("duplicateOnly").checked;
+      let rows = aggregate()
+        .filter(row => role === "All" || row.Role === role)
+        .filter(row => row.Appearances >= minMaps)
+        .filter(row => {
+          if (!query) return true;
+          return [row.Region, row.Team, row.Player, row.Role].some(value => String(value).toLowerCase().includes(query));
+        });
+      if (duplicateOnly) {
+        const duplicates = duplicateNameSet(rows);
+        rows = rows.filter(row => duplicates.has(String(row.Player).trim().toLowerCase()));
+      }
+      return rows;
+    }
+
+    function compareRows(a, b) {
+      const key = state.sortKey;
+      let diff;
+      if (typeof a[key] === "number") diff = a[key] - b[key];
+      else diff = String(a[key]).localeCompare(String(b[key]));
+      if (state.sortDir === "desc") diff *= -1;
+      if (diff !== 0) return diff;
+      return String(a.Player).localeCompare(String(b.Player));
+    }
+
+    function rankFor(row, rows) {
+      const metric = state.sortKey;
+      if (!rankMetrics.includes(metric)) return "";
+      const sorted = [...rows].sort((a, b) => metric === "D/10" ? a[metric] - b[metric] : b[metric] - a[metric]);
+      return sorted.findIndex(item => playerKey(item) === playerKey(row)) + 1;
+    }
+
+    function renderTable(rows) {
+      const sorted = [...rows].sort(compareRows);
+      const duplicates = duplicateNameSet(rows);
+      const headers = [
+        ["Rank", "rank"], ["Region", "Region"], ["Team", "Team"], ["Player", "Player"], ["Role", "Role"],
+        ["E/10", "E/10"], ["A/10", "A/10"], ["D/10", "D/10"], ["E/D", "E/D"],
+        ["DMG/10", "DMG/10"], ["H/10", "H/10"], ["MIT/10", "MIT/10"], ["Maps", "Appearances"], ["Minutes", "Minutes"]
+      ];
+      const table = document.getElementById("rankTable");
+      table.innerHTML = `
+        <thead><tr>${headers.map(([label, key]) => `<th data-sort="${key}">${label}${state.sortKey === key ? (state.sortDir === "desc" ? " ▼" : " ▲") : ""}</th>`).join("")}</tr></thead>
+        <tbody>
+          ${sorted.map(row => `
+            <tr>
+              <td>${rankFor(row, rows) || ""}</td>
+              <td><span class="pill">${row.Region}</span></td>
+              <td>${row.Team}</td>
+              <td><b>${row.Player}</b>${duplicates.has(String(row.Player).trim().toLowerCase()) ? `<span class="dup-tag">dup</span>` : ""}</td>
+              <td><span class="role">${row.Role}</span></td>
+              <td>${fmt(row["E/10"])}</td>
+              <td>${fmt(row["A/10"])}</td>
+              <td>${fmt(row["D/10"])}</td>
+              <td>${fmt(row["E/D"], 2)}</td>
+              <td>${fmt(row["DMG/10"], 0)}</td>
+              <td>${fmt(row["H/10"], 0)}</td>
+              <td>${fmt(row["MIT/10"], 0)}</td>
+              <td>${row.Appearances}</td>
+              <td>${fmt(row.Minutes, 1)}</td>
+            </tr>`).join("")}
+        </tbody>`;
+      table.querySelectorAll("th[data-sort]").forEach(th => {
+        th.addEventListener("click", () => {
+          const key = th.dataset.sort;
+          if (state.sortKey === key) state.sortDir = state.sortDir === "desc" ? "asc" : "desc";
+          else {
+            state.sortKey = key;
+            state.sortDir = key === "D/10" ? "asc" : "desc";
+          }
+          renderAll();
+        });
+      });
+    }
+
+    function renderPlayerPicker(rows) {
+      const picker = document.getElementById("playerPicker");
+      const sorted = [...rows].sort((a, b) => b[state.sortKey] - a[state.sortKey]).slice(0, 45);
+      if (!sorted.length) {
+        picker.innerHTML = `<div class="empty">선택된 조건에 맞는 선수가 없습니다.</div>`;
+        state.selectedPlayerKey = null;
+        return;
+      }
+      if (!state.selectedPlayerKey || !sorted.some(row => playerKey(row) === state.selectedPlayerKey)) {
+        state.selectedPlayerKey = playerKey(sorted[0]);
+      }
+      picker.innerHTML = sorted.map(row => `
+        <button class="player-btn ${playerKey(row) === state.selectedPlayerKey ? "active" : ""}" data-player-key="${playerKey(row)}">
+          <span class="player-name">${row.Player}<br><span class="muted">${row.Region} · ${row.Team}</span></span>
+          <span>${fmt(row[state.sortKey], state.sortKey.includes("DMG") || state.sortKey.includes("H/") || state.sortKey.includes("MIT") ? 0 : 1)}</span>
+        </button>`).join("");
+      picker.querySelectorAll("[data-player-key]").forEach(button => {
+        button.addEventListener("click", () => {
+          state.selectedPlayerKey = button.dataset.playerKey;
+          renderAll();
+        });
+      });
+    }
+
+    function renderPlayerDetail(rows) {
+      const detail = document.getElementById("playerDetail");
+      const row = rows.find(item => playerKey(item) === state.selectedPlayerKey);
+      if (!row) {
+        detail.innerHTML = `<div class="empty">선수를 선택하세요.</div>`;
+        return;
+      }
+      const metrics = ["E/10", "A/10", "D/10", "E/D", "DMG/10", "H/10", "MIT/10", "Appearances", "Minutes"];
+      detail.innerHTML = `
+        <p><span class="pill">${row.Region}</span> <b>${row.Player}</b><br><span class="muted">${row.Team} · ${row.Role}</span></p>
+        <div class="stat-grid">
+          ${metrics.map(metric => `
+            <div class="stat-card">
+              <h4>${METRIC_LABELS[metric]}</h4>
+              <b>${metric === "Appearances" ? row[metric] : fmt(row[metric], metric.includes("DMG") || metric.includes("H/") || metric.includes("MIT") ? 0 : 1)}</b>
+            </div>`).join("")}
+        </div>`;
+    }
+
+    function roleBoardRows(rows, role, metric) {
+      return rows
+        .filter(row => row.Role === role)
+        .sort((a, b) => metric === "D/10" ? a[metric] - b[metric] : b[metric] - a[metric])
+        .slice(0, 5);
+    }
+
+    function renderRoleBoards(rows) {
+      const board = document.getElementById("roleBoards");
+      const metrics = { Tank: "MIT/10", DPS: "DMG/10", Support: "H/10" };
+      board.innerHTML = ["Tank", "DPS", "Support"].map(role => {
+        const metric = metrics[role];
+        const leaders = roleBoardRows(rows, role, metric);
+        return `
+          <div class="role-column">
+            <h3>${role} · ${METRIC_LABELS[metric]}</h3>
+            ${leaders.length ? leaders.map((row, idx) => `
+              <div class="role-row">
+                <span>${idx + 1}</span>
+                <b>${row.Player}<br><span class="muted">${row.Region} · ${row.Team}</span></b>
+                <span>${fmt(row[metric], 0)}</span>
+              </div>`).join("") : `<div class="empty">No data</div>`}
+          </div>`;
+      }).join("");
+    }
+
+    function renderGraph() {
+      const periods = rangePeriods();
+      const regions = selectedRegions();
+      const role = document.getElementById("graphRole").value;
+      const metric = document.getElementById("graphMetric").value;
+      const limit = Number(document.getElementById("graphLimit").value);
+      const graph = document.getElementById("graph");
+      const legend = document.getElementById("legend");
+      const baseRows = aggregate(periods, regions)
+        .filter(row => role === "All" || row.Role === role)
+        .sort((a, b) => metric === "D/10" ? a[metric] - b[metric] : b[metric] - a[metric])
+        .slice(0, limit);
+
+      if (!baseRows.length) {
+        graph.innerHTML = `<div class="empty">그래프를 그릴 데이터가 없습니다.</div>`;
+        legend.innerHTML = "";
+        return;
+      }
+
+      const series = baseRows.map(row => ({
+        key: playerKey(row),
+        label: `${row.Region} · ${row.Player}`,
+        team: row.Team,
+        values: periods.map(period => {
+          const periodRows = aggregate([period], regions);
+          const item = periodRows.find(candidate => playerKey(candidate) === playerKey(row));
+          return item ? item[metric] : null;
+        })
+      }));
+
+      const allValues = series.flatMap(s => s.values).filter(v => v !== null);
+      const maxValue = Math.max(...allValues, 1);
+      const minValue = metric === "D/10" ? Math.min(...allValues, 0) : 0;
+      const width = Math.max(820, periods.length * 135);
+      const height = 360;
+      const pad = { left: 64, right: 28, top: 28, bottom: 56 };
+      const plotW = width - pad.left - pad.right;
+      const plotH = height - pad.top - pad.bottom;
+      const x = idx => pad.left + (periods.length === 1 ? plotW / 2 : idx / (periods.length - 1) * plotW);
+      const y = value => pad.top + (maxValue - value) / Math.max(maxValue - minValue, 1) * plotH;
+
+      let svg = `<svg viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img">`;
+      svg += `<line x1="${pad.left}" y1="${pad.top}" x2="${pad.left}" y2="${height - pad.bottom}" stroke="#26384b"/>`;
+      svg += `<line x1="${pad.left}" y1="${height - pad.bottom}" x2="${width - pad.right}" y2="${height - pad.bottom}" stroke="#26384b"/>`;
+      for (let i = 0; i <= 4; i++) {
+        const value = minValue + (maxValue - minValue) * i / 4;
+        const yy = y(value);
+        svg += `<line x1="${pad.left}" y1="${yy}" x2="${width - pad.right}" y2="${yy}" stroke="#152230"/>`;
+        svg += `<text x="${pad.left - 10}" y="${yy + 4}" text-anchor="end">${fmt(value, metric.includes("DMG") || metric.includes("H/") || metric.includes("MIT") ? 0 : 1)}</text>`;
+      }
+      periods.forEach((period, idx) => {
+        svg += `<text x="${x(idx)}" y="${height - 24}" text-anchor="middle">${period}</text>`;
+      });
+      series.forEach(s => {
+        const color = TEAM_COLORS[s.team] || "#7dd3fc";
+        const points = s.values.map((value, idx) => value === null ? null : `${x(idx)},${y(value)}`).filter(Boolean);
+        if (points.length > 1) svg += `<polyline points="${points.join(" ")}" fill="none" stroke="${color}" stroke-width="2.5"/>`;
+        s.values.forEach((value, idx) => {
+          if (value === null) return;
+          svg += `<circle cx="${x(idx)}" cy="${y(value)}" r="4.5" fill="${color}" stroke="#071016" stroke-width="1.5"><title>${s.label} | ${periods[idx]} | ${METRIC_LABELS[metric]} ${fmt(value)}</title></circle>`;
+        });
+      });
+      svg += `</svg>`;
+      graph.innerHTML = svg;
+      legend.innerHTML = series.map(s => `<span class="legend-item"><span class="dot" style="background:${TEAM_COLORS[s.team] || "#7dd3fc"}"></span>${s.label}</span>`).join("");
+    }
+
+    function renderSummary() {
+      const cards = document.getElementById("summaryCards");
+      cards.innerHTML = Object.keys(REGION_LABELS).map(region => `
+        <div class="summary-card">
+          <b>${BUILD_SUMMARY.players[region] || 0}</b>
+          <span>${region} players</span>
+        </div>`).join("");
+    }
+
+    function renderAll() {
+      const rows = filteredRows();
+      renderTable(rows);
+      renderPlayerPicker(rows);
+      renderPlayerDetail(rows);
+      renderRoleBoards(rows);
+      renderGraph();
+    }
+
+    function init() {
+      renderSummary();
+      const regionToggle = document.getElementById("regionToggle");
+      regionToggle.innerHTML = Object.keys(REGION_LABELS).map(region => `
+        <label><input type="checkbox" data-region value="${region}" checked /> ${region}</label>`).join("");
+      for (const id of ["startPeriod", "endPeriod"]) {
+        const select = document.getElementById(id);
+        select.innerHTML = PERIODS.map(period => `<option value="${period}">${period}</option>`).join("");
+      }
+      document.getElementById("startPeriod").value = PERIODS[0];
+      document.getElementById("endPeriod").value = PERIODS[PERIODS.length - 1];
+      document.querySelectorAll("select, input").forEach(element => element.addEventListener("input", renderAll));
+      document.querySelectorAll("[data-region]").forEach(element => element.addEventListener("change", renderAll));
+      renderAll();
+    }
+
+    init();
+  </script>
+</body>
+</html>

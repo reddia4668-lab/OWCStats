@@ -33,7 +33,7 @@ CHART_PRESETS = {
         "y_title": "HEALING per 10 min.",
         "chart_title": "OWCS Korea 2026 Support DMG/10 vs H/10",
         "x_min": 2500,
-        "x_max": 6000,
+        "x_max": 7000,
         "x_step": 500,
         "y_min": 5000,
         "y_max": 12000,
@@ -43,31 +43,31 @@ CHART_PRESETS = {
     "dps": {
         "role": "DPS",
         "x_metric": "dmg_per_10",
-        "y_metric": "elim_per_10",
+        "y_metric": "ed_ratio",
         "x_title": "DAMAGE per 10 min.",
-        "y_title": "KILLS per 10 min.",
-        "chart_title": "OWCS Korea 2026 DPS DMG/10 vs Kills/10",
+        "y_title": "KILLS per LIFE",
+        "chart_title": "OWCS Korea 2026 DPS DMG/10 vs Kills/Life",
         "x_min": 6000,
-        "x_max": 11000,
+        "x_max": 12000,
         "x_step": 1000,
-        "y_min": 5,
-        "y_max": 25,
-        "y_step": 2,
+        "y_min": 0.5,
+        "y_max": 6.0,
+        "y_step": 0.5,
         "svg_name": "owcs_korea_2026_dps_kill_dmg_scatter.svg",
     },
     "tank": {
         "role": "Tank",
         "x_metric": "dmg_per_10",
-        "y_metric": "ed_ratio",
+        "y_metric": "elim_per_10",
         "x_title": "DAMAGE per 10 min.",
-        "y_title": "KILLS per LIFE",
-        "chart_title": "OWCS Korea 2026 Tank DMG/10 vs E/D",
+        "y_title": "KILLS per 10 min.",
+        "chart_title": "OWCS Korea 2026 Tank DMG/10 vs Kills/10",
         "x_min": 5500,
-        "x_max": 11500,
+        "x_max": 11000,
         "x_step": 1000,
-        "y_min": 0.5,
-        "y_max": 8.0,
-        "y_step": 0.5,
+        "y_min": 5,
+        "y_max": 25,
+        "y_step": 2,
         "svg_name": "owcs_korea_2026_tank_ed_dmg_scatter.svg",
     },
 }
@@ -107,7 +107,11 @@ def format_period_label(active_periods: list[str]) -> str:
         for period in active_periods
         if period.startswith("Week ") and len(period.split()) == 2
     )
-    has_playoff = "Playoff" in active_periods
+    special_periods = [
+        period
+        for period in ("Seeding Decider", "LCQ", "Playoff")
+        if period in active_periods
+    ]
 
     parts: list[str] = []
     if week_numbers:
@@ -116,8 +120,7 @@ def format_period_label(active_periods: list[str]) -> str:
         else:
             joined = ", ".join(str(number) for number in week_numbers)
             parts.append(f"Weeks {joined}")
-    if has_playoff:
-        parts.append("Playoffs")
+    parts.extend(special_periods)
     return " + ".join(parts) if parts else "all available periods"
 
 
@@ -135,8 +138,6 @@ def load_rows(role: str, canonical_names: dict[tuple[str, str], str]) -> list[di
     data_rows: list[dict[str, str | float]] = []
 
     for period_name, rows in period_rows.items():
-        if period_name == "Playoff":
-            continue
         for row in rows:
             if str(row["Role"]) != role:
                 continue
