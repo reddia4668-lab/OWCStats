@@ -49,7 +49,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 - Source screenshot: `Week 1 Day 1 Match 1 Game 2.png`
 - Source file index: `2`
 - Map: `Havana`
-- Elapsed time: `7:97`
+- Elapsed time: `20:33`
 
 ### Virtus.pro
 
@@ -67,8 +67,8 @@ This file captures the player stat tables shown in the supplied screenshots.
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Ade | DPS | 29 | 0 | 9 | 28,827 | 1,576 | 0 |
 | Galaa | Support | 14 | 20 | 10 | 6,205 | 22,311 | 0 |
-| SirMajed | Support | 15 | 15 | 11 | 290,239 | 19,549 | 464,212 |
-| Taejong | DPS | 99 | 0 | 15 | 183,592 | 996 | 1,859 |
+| SirMajed | Support | 15 | 35 | 11 | 8,939 | 19,569 | 6,813 |
+| Taejong | DPS | 22 | 0 | 15 | 18,352 | 996 | 1,852 |
 | Vestola | Tank | 33 | 10 | 11 | 24,822 | 1,432 | 18,550 |
 
 ## Game 3
@@ -76,7 +76,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 - Source screenshot: `Week 1 Day 1 Match 1 Game 3.png`
 - Source file index: `3`
 - Map: `Midtown`
-- Elapsed time: `19:79`
+- Elapsed time: `18:19`
 
 ### Virtus.pro
 
@@ -94,8 +94,8 @@ This file captures the player stat tables shown in the supplied screenshots.
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Ade | DPS | 29 | 0 | 9 | 23,191 | 1,288 | 24 |
 | Galaa | Support | 19 | 21 | 7 | 6,471 | 11,721 | 2,117 |
-| SirMajed | Support | 12 | 99 | 5 | 5,289 | 19,655 | 0 |
-| Taejong | DPS | 95 | 3 | 11 | 14,070 | 484 | 19,092 |
+| SirMajed | Support | 18 | 29 | 5 | 5,389 | 19,655 | 0 |
+| Taejong | DPS | 25 | 3 | 11 | 14,070 | 484 | 1,202 |
 | Vestola | Tank | 28 | 5 | 10 | 15,519 | 2,660 | 20,921 |
 
 ## Game 4

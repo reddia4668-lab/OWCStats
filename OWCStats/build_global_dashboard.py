@@ -314,7 +314,7 @@ def build_region_period_rows() -> tuple[dict[str, dict[str, list[dict[str, objec
 
 def render_dashboard(region_period_rows: dict[str, dict[str, list[dict[str, object]]]], summary: dict[str, object]) -> str:
     region_labels = {region: str(config["label"]) for region, config in REGIONS.items()}
-    html = HTML_TEMPLATE
+    html = CURRENT_STYLE_TEMPLATE
     replacements = {
         "__PERIODS_JSON__": json.dumps(PERIODS, ensure_ascii=False, separators=(",", ":")),
         "__REGION_LABELS_JSON__": json.dumps(region_labels, ensure_ascii=False, separators=(",", ":")),
@@ -325,6 +325,842 @@ def render_dashboard(region_period_rows: dict[str, dict[str, list[dict[str, obje
     for marker, value in replacements.items():
         html = html.replace(marker, value)
     return html
+
+
+CURRENT_STYLE_TEMPLATE = """<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OWCS 2026 Global Player Stats Review</title>
+  <style>
+    :root {
+      --bg: #08111a;
+      --panel: #0f1b28;
+      --panel-2: #132335;
+      --panel-3: #172a40;
+      --line: #223852;
+      --line-strong: #36516f;
+      --text: #eef4fb;
+      --muted: #9cb0c4;
+      --accent: #8db9ff;
+      --accent-soft: rgba(141,185,255,0.16);
+      --good: #9ff7b3;
+      --warn: #ffd37b;
+      --danger: #fda4af;
+      --shadow: 0 16px 36px rgba(0,0,0,0.25);
+      --body-bg: linear-gradient(180deg, #06101a 0%, #0b1622 100%);
+      --hero-bg: linear-gradient(135deg, rgba(141,185,255,0.15), rgba(15,27,40,0.95));
+      --thead-bg: rgba(255,255,255,0.02);
+      --row-border: rgba(255,255,255,0.04);
+      --row-hover: rgba(141,185,255,0.06);
+      --grid-line: #223852;
+      --grid-guide: rgba(255,255,255,0.05);
+      --point-stroke: #08111a;
+    }
+    body[data-theme="light"] {
+      --bg: #f4f6f8;
+      --panel: #ffffff;
+      --panel-2: #f8fafc;
+      --panel-3: #eef2f7;
+      --line: #d7dee8;
+      --line-strong: #b9c5d3;
+      --text: #132238;
+      --muted: #64748b;
+      --accent: #1d4ed8;
+      --accent-soft: #dbeafe;
+      --good: #15803d;
+      --warn: #b45309;
+      --danger: #dc2626;
+      --shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+      --body-bg:
+        radial-gradient(circle at top left, rgba(29,78,216,.08), transparent 30%),
+        radial-gradient(circle at bottom right, rgba(148,163,184,.12), transparent 26%),
+        linear-gradient(180deg, #f8fafc 0%, #eef2f6 100%);
+      --hero-bg: linear-gradient(135deg, #ffffff, #f8fafc);
+      --thead-bg: rgba(15,23,42,0.025);
+      --row-border: rgba(15,23,42,0.06);
+      --row-hover: rgba(29,78,216,0.06);
+      --grid-line: #d7dee8;
+      --grid-guide: rgba(15,23,42,0.06);
+      --point-stroke: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--body-bg);
+      color: var(--text);
+    }
+    .page {
+      max-width: 1480px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    .hero, .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+    }
+    .hero {
+      padding: 24px 28px;
+      margin-bottom: 20px;
+      background: var(--hero-bg);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 18px;
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      font-weight: 800;
+    }
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+    .theme-toggle {
+      flex: none;
+      border: 1px solid var(--line);
+      background: var(--panel-2);
+      color: var(--text);
+      border-radius: 14px;
+      padding: 11px 14px;
+      cursor: pointer;
+      font: inherit;
+      font-size: 13px;
+      font-weight: 800;
+      min-width: 116px;
+      transition: .18s ease;
+    }
+    .theme-toggle:hover {
+      border-color: var(--line-strong);
+      background: var(--panel);
+      transform: translateY(-1px);
+    }
+    .controls {
+      display: grid;
+      grid-template-columns: 260px 150px 150px 150px 1fr 150px;
+      gap: 12px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+    .region-checks {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .region-checks label {
+      min-height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin: 0;
+      padding: 8px 10px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--panel-2);
+      color: var(--text);
+      text-transform: none;
+      letter-spacing: 0;
+      cursor: pointer;
+    }
+    .region-checks input {
+      width: auto;
+      accent-color: var(--accent);
+    }
+    .graph-controls {
+      display: grid;
+      grid-template-columns: 180px 180px 180px;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    select, input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: var(--panel-2);
+      color: var(--text);
+      outline: none;
+    }
+    .section-title {
+      margin: 0 0 12px;
+      font-size: 20px;
+      font-weight: 800;
+    }
+    .table-panel { overflow: hidden; margin-bottom: 18px; }
+    .table-scroll { overflow-x: auto; }
+    table {
+      width: 100%;
+      min-width: 1220px;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    thead th {
+      padding: 14px 12px;
+      text-align: left;
+      color: #b8cae0;
+      background: var(--thead-bg);
+      border-bottom: 1px solid var(--line);
+      cursor: pointer;
+      white-space: nowrap;
+      user-select: none;
+    }
+    tbody td {
+      padding: 13px 12px;
+      border-bottom: 1px solid var(--row-border);
+      white-space: nowrap;
+    }
+    tbody tr:hover { background: var(--row-hover); }
+    .rank { font-weight: 800; color: var(--accent); }
+    .muted { color: var(--muted); }
+    .player-panel {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 18px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+    .player-side, .player-main, .graph-panel, .role-board-wrap { padding: 18px; }
+    .player-picker { margin-bottom: 16px; }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .pill {
+      border-radius: 999px;
+      padding: 8px 12px;
+      background: var(--panel-3);
+      border: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .player-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .stat-card {
+      position: relative;
+      background: var(--panel-2);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px;
+      min-height: 108px;
+    }
+    .stat-card h4 {
+      margin: 0 0 8px;
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .stat-card .value {
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+    .stat-card .sub {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .rank-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      border-radius: 999px;
+      padding: 5px 9px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .role-board-wrap { margin-bottom: 18px; }
+    .role-board-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .role-board {
+      background: var(--panel-2);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 16px;
+    }
+    .role-board h3 {
+      margin: 0 0 12px;
+      font-size: 18px;
+    }
+    .board-block { margin-bottom: 14px; }
+    .board-block:last-child { margin-bottom: 0; }
+    .board-block h4 {
+      margin: 0 0 8px;
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .leader-row {
+      display: grid;
+      grid-template-columns: 28px 1fr auto;
+      gap: 10px;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--row-border);
+      font-size: 13px;
+    }
+    .leader-row:last-child { border-bottom: 0; }
+    .graph-panel { margin-bottom: 18px; }
+    .graph-shell {
+      background: var(--panel-2);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 14px;
+      overflow-x: auto;
+    }
+    svg { width: 100%; height: 520px; display: block; }
+    .graph-note {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 10px 0 0;
+    }
+    .empty {
+      padding: 28px;
+      color: var(--muted);
+      text-align: center;
+    }
+    @media (max-width: 1180px) {
+      .controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .player-panel { grid-template-columns: 1fr; }
+      .role-board-grid { grid-template-columns: 1fr; }
+      .graph-controls { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      .page { padding: 14px; }
+      .hero { display: block; }
+      .theme-toggle { margin-top: 14px; width: 100%; }
+      .controls { grid-template-columns: 1fr; }
+      .region-checks { grid-template-columns: 1fr; }
+      .player-grid { grid-template-columns: 1fr; }
+      thead th, tbody td { padding: 10px 8px; font-size: 12px; }
+      .hero h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <section class="hero">
+      <div>
+        <h1>OWCS 2026 Global Player Stats Review</h1>
+        <p>기존 Korea 대시보드 구조를 유지하면서 KR, NA, EMEA 선수 스탯을 지역별로 선택해 합산/비교합니다. 플레이 시간이 읽힌 게임만 분당 지표에 반영됩니다.</p>
+      </div>
+      <button id="themeToggle" class="theme-toggle" type="button">Light Mode</button>
+    </section>
+
+    <section class="panel controls">
+      <div>
+        <label>Region</label>
+        <div id="regionChecks" class="region-checks"></div>
+      </div>
+      <div>
+        <label for="startPeriod">Start Period</label>
+        <select id="startPeriod"></select>
+      </div>
+      <div>
+        <label for="endPeriod">End Period</label>
+        <select id="endPeriod"></select>
+      </div>
+      <div>
+        <label for="roleFilter">Role</label>
+        <select id="roleFilter">
+          <option value="ALL">All Roles</option>
+          <option value="DPS">DPS</option>
+          <option value="Tank">Tank</option>
+          <option value="Support">Support</option>
+        </select>
+      </div>
+      <div>
+        <label for="search">Search</label>
+        <input id="search" type="text" placeholder="Search player, team, or region" />
+      </div>
+      <div>
+        <label for="minMinutes">Min Minutes</label>
+        <input id="minMinutes" type="number" min="0" step="1" value="0" />
+      </div>
+    </section>
+
+    <section class="panel table-panel">
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th data-sort="Rank">Rank</th>
+              <th data-sort="Region">Region</th>
+              <th data-sort="Team">Team</th>
+              <th data-sort="Player">Player</th>
+              <th data-sort="Role">Role</th>
+              <th data-sort="E/10">킬</th>
+              <th data-sort="A/10">어시</th>
+              <th data-sort="D/10">데스</th>
+              <th data-sort="E/D">목숨당 처치</th>
+              <th data-sort="DMG/10">딜</th>
+              <th data-sort="H/10">힐</th>
+              <th data-sort="MIT/10">경감</th>
+              <th data-sort="Appearances">출전 경기</th>
+              <th data-sort="Minutes">출전 시간</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <div id="empty" class="empty" hidden>선택한 조건에 맞는 선수가 없습니다.</div>
+    </section>
+
+    <section class="panel player-panel">
+      <div class="player-side">
+        <h2 class="section-title">Player Detail</h2>
+        <div class="player-picker">
+          <label for="selectedPlayer">Player</label>
+          <select id="selectedPlayer"></select>
+        </div>
+        <div id="playerMeta"></div>
+      </div>
+      <div class="player-main">
+        <div id="playerCards" class="player-grid"></div>
+      </div>
+    </section>
+
+    <section class="panel role-board-wrap">
+      <h2 class="section-title">역할별 리더보드</h2>
+      <div id="roleBoards" class="role-board-grid"></div>
+    </section>
+
+    <section class="panel graph-panel">
+      <h2 class="section-title">기간별 추이 그래프</h2>
+      <div class="graph-controls">
+        <div>
+          <label for="graphRole">Graph Role</label>
+          <select id="graphRole">
+            <option value="DPS">DPS</option>
+            <option value="Tank">Tank</option>
+            <option value="Support">Support</option>
+          </select>
+        </div>
+        <div>
+          <label for="graphMetric">Graph Metric</label>
+          <select id="graphMetric">
+            <option value="E/10">킬</option>
+            <option value="A/10">어시</option>
+            <option value="D/10">데스</option>
+            <option value="E/D">목숨당 처치</option>
+            <option value="DMG/10">딜</option>
+            <option value="H/10">힐</option>
+            <option value="MIT/10">경감</option>
+          </select>
+        </div>
+        <div>
+          <label for="graphMinAppearances">출전 경기 최소</label>
+          <input id="graphMinAppearances" type="number" min="1" step="1" value="1" />
+        </div>
+      </div>
+      <div class="graph-shell">
+        <div id="graph"></div>
+      </div>
+      <p class="graph-note">그래프는 선택한 역할과 지역에서 조건을 만족하는 모든 선수를 대상으로 하며, 팀별 색상으로 구분됩니다.</p>
+    </section>
+  </div>
+
+  <script>
+    const PERIODS = __PERIODS_JSON__;
+    const REGION_LABELS = __REGION_LABELS_JSON__;
+    const REGION_PERIOD_ROWS = __REGION_PERIOD_ROWS_JSON__;
+    const TEAM_COLORS = __TEAM_COLORS_JSON__;
+    const BUILD_SUMMARY = __SUMMARY_JSON__;
+
+    const METRIC_LABELS = {
+      "E/10": "킬",
+      "A/10": "어시",
+      "D/10": "데스",
+      "E/D": "목숨당 처치",
+      "DMG/10": "딜",
+      "H/10": "힐",
+      "MIT/10": "경감"
+    };
+
+    const ROLE_BOARD_METRICS = {
+      DPS: ["E/10", "A/10", "D/10", "DMG/10"],
+      Support: ["E/10", "DMG/10", "H/10", "D/10"],
+      Tank: ["E/10", "DMG/10", "MIT/10", "D/10"]
+    };
+
+    const state = {
+      start: PERIODS[0],
+      end: PERIODS[PERIODS.length - 1],
+      regions: Object.keys(REGION_LABELS),
+      role: "ALL",
+      sort: "DMG/10",
+      dir: "desc",
+      search: "",
+      min: 0,
+      selected: "",
+      graphRole: "DPS",
+      graphMetric: "DMG/10",
+      graphMinApps: 1
+    };
+
+    const $ = (id) => document.getElementById(id);
+    const fmt = (n) => Number.isFinite(n) ? n.toFixed(2) : "0.00";
+    const mins = (n) => Number.isFinite(n) ? n.toFixed(2) : "0.00";
+    const rowKey = (row) => `${row.Region}||${row.Team}||${row.Player}||${row.Role}`;
+
+    function cssVar(name) {
+      return getComputedStyle(document.body).getPropertyValue(name).trim();
+    }
+
+    function applyTheme(theme) {
+      document.body.dataset.theme = theme;
+      $("themeToggle").textContent = theme === "light" ? "Dark Mode" : "Light Mode";
+      localStorage.setItem("owcs-global-dashboard-theme", theme);
+    }
+
+    function rangePeriods() {
+      const s = PERIODS.indexOf(state.start);
+      const e = PERIODS.indexOf(state.end);
+      if (s === -1 || e === -1) return [PERIODS[0]];
+      const from = Math.min(s, e);
+      const to = Math.max(s, e);
+      return PERIODS.slice(from, to + 1);
+    }
+
+    function normalizeRow(row) {
+      const e = Number(row.E || 0);
+      const a = Number(row.A || 0);
+      const d = Number(row.D || 0);
+      const dmg = Number(row.DMG || 0);
+      const h = Number(row.H || 0);
+      const mit = Number(row.MIT || 0);
+      const minutes = Number(row.Minutes || 0);
+      return {
+        Region: row.Region,
+        Team: row.Team,
+        Player: row.Player,
+        Role: row.Role,
+        Appearances: Number(row.Appearances || 0),
+        Minutes: minutes,
+        E: e,
+        A: a,
+        D: d,
+        DMG: dmg,
+        H: h,
+        MIT: mit,
+        "E/10": minutes > 0 ? (e * 10) / minutes : 0,
+        "A/10": minutes > 0 ? (a * 10) / minutes : 0,
+        "D/10": minutes > 0 ? (d * 10) / minutes : 0,
+        "E/D": e / (d + 1),
+        "DMG/10": minutes > 0 ? (dmg * 10) / minutes : 0,
+        "H/10": minutes > 0 ? (h * 10) / minutes : 0,
+        "MIT/10": minutes > 0 ? (mit * 10) / minutes : 0
+      };
+    }
+
+    function aggregate(periods = rangePeriods(), regions = state.regions) {
+      const map = new Map();
+      for (const region of regions) {
+        for (const period of periods) {
+          for (const row of (REGION_PERIOD_ROWS[region] && REGION_PERIOD_ROWS[region][period]) || []) {
+            const key = rowKey(row);
+            if (!map.has(key)) {
+              map.set(key, { Region: row.Region, Team: row.Team, Player: row.Player, Role: row.Role, Appearances: 0, Minutes: 0, E: 0, A: 0, D: 0, DMG: 0, H: 0, MIT: 0 });
+            }
+            const entry = map.get(key);
+            entry.Appearances += Number(row.Appearances || 0);
+            entry.Minutes += Number(row.Minutes || 0);
+            entry.E += Number(row.E || 0);
+            entry.A += Number(row.A || 0);
+            entry.D += Number(row.D || 0);
+            entry.DMG += Number(row.DMG || 0);
+            entry.H += Number(row.H || 0);
+            entry.MIT += Number(row.MIT || 0);
+          }
+        }
+      }
+      return Array.from(map.values()).map(normalizeRow);
+    }
+
+    function sortRows(list) {
+      const metric = state.sort;
+      const direction = state.dir === "asc" ? 1 : -1;
+      return [...list].sort((a, b) => {
+        let av = a[metric];
+        let bv = b[metric];
+        if (["Region", "Team", "Player", "Role"].includes(metric)) {
+          av = String(av);
+          bv = String(bv);
+          return av.localeCompare(bv) * direction;
+        }
+        if (metric === "Rank") return 0;
+        return ((av ?? 0) - (bv ?? 0)) * direction;
+      });
+    }
+
+    function rows() {
+      let list = aggregate();
+      if (state.role !== "ALL") list = list.filter((r) => r.Role === state.role);
+      if (state.search.trim()) {
+        const q = state.search.trim().toLowerCase();
+        list = list.filter((r) =>
+          r.Player.toLowerCase().includes(q) ||
+          r.Team.toLowerCase().includes(q) ||
+          r.Region.toLowerCase().includes(q)
+        );
+      }
+      list = list.filter((r) => r.Minutes >= state.min);
+      list = sortRows(list);
+      return list.map((row, idx) => ({ ...row, Rank: idx + 1 }));
+    }
+
+    function metricRankingPool(list, metric) {
+      const base = [...list];
+      const asc = metric === "D/10";
+      base.sort((a, b) => asc ? (a[metric] - b[metric]) : (b[metric] - a[metric]));
+      return base;
+    }
+
+    function rankForMetric(metric, row, list) {
+      const pool = metricRankingPool(list, metric);
+      const found = pool.findIndex((item) => rowKey(item) === rowKey(row));
+      return found === -1 ? "-" : found + 1;
+    }
+
+    function renderTable(list) {
+      const tbody = $("rows");
+      tbody.innerHTML = list.map((row) => {
+        return `
+        <tr>
+          <td class="rank">${row.Rank}</td>
+          <td>${row.Region}</td>
+          <td>${row.Team}</td>
+          <td>${row.Player}</td>
+          <td>${row.Role}</td>
+          <td>${fmt(row["E/10"])}</td>
+          <td>${fmt(row["A/10"])}</td>
+          <td>${fmt(row["D/10"])}</td>
+          <td>${fmt(row["E/D"])}</td>
+          <td>${fmt(row["DMG/10"])}</td>
+          <td>${fmt(row["H/10"])}</td>
+          <td>${fmt(row["MIT/10"])}</td>
+          <td>${row.Appearances}</td>
+          <td>${mins(row.Minutes)}</td>
+        </tr>`;
+      }).join("");
+      $("empty").hidden = list.length > 0;
+    }
+
+    function renderPlayer(list) {
+      const select = $("selectedPlayer");
+      const current = list.find((r) => `${r.Player} | ${r.Region} | ${r.Team} | ${r.Role}` === state.selected) || list[0] || null;
+      select.innerHTML = list.map((r) => {
+        const key = `${r.Player} | ${r.Region} | ${r.Team} | ${r.Role}`;
+        return `<option value="${key}">${key}</option>`;
+      }).join("");
+      if (current) {
+        state.selected = `${current.Player} | ${current.Region} | ${current.Team} | ${current.Role}`;
+        select.value = state.selected;
+      } else {
+        state.selected = "";
+      }
+      if (!current) {
+        $("playerMeta").innerHTML = '<div class="muted">선수를 선택하면 세부 지표를 볼 수 있습니다.</div>';
+        $("playerCards").innerHTML = "";
+        return;
+      }
+      $("playerMeta").innerHTML = `
+        <div class="pills">
+          <span class="pill">Region: ${current.Region}</span>
+          <span class="pill">Team: ${current.Team}</span>
+          <span class="pill">Role: ${current.Role}</span>
+          <span class="pill">출전 경기 횟수: ${current.Appearances}</span>
+          <span class="pill">출전 시간: ${mins(current.Minutes)}분</span>
+        </div>`;
+      const metrics = ["E/10", "A/10", "D/10", "E/D", "DMG/10", "H/10", "MIT/10"];
+      $("playerCards").innerHTML = metrics.map((metric) => `
+        <article class="stat-card">
+          <span class="rank-badge">#${rankForMetric(metric, current, list)}</span>
+          <h4>${METRIC_LABELS[metric]}</h4>
+          <div class="value">${fmt(current[metric])}</div>
+          <div class="sub">현재 필터 기준 순위</div>
+        </article>`).join("");
+    }
+
+    function roleBoardRows(role, metric) {
+      return aggregate(rangePeriods(), state.regions)
+        .filter((r) => r.Role === role)
+        .filter((r) => r.Minutes >= state.min)
+        .sort((a, b) => metric === "D/10" ? a[metric] - b[metric] : b[metric] - a[metric])
+        .slice(0, 5);
+    }
+
+    function renderRoleBoards() {
+      $("roleBoards").innerHTML = ["DPS", "Support", "Tank"].map((role) => `
+        <section class="role-board">
+          <h3>${role}</h3>
+          ${ROLE_BOARD_METRICS[role].map((metric) => `
+            <div class="board-block">
+              <h4>${METRIC_LABELS[metric]}</h4>
+              ${roleBoardRows(role, metric).map((row, idx) => `
+                <div class="leader-row">
+                  <div class="rank">${idx + 1}</div>
+                  <div>${row.Player} <span class="muted">(${row.Region} · ${row.Team})</span></div>
+                  <div>${fmt(row[metric])}</div>
+                </div>`).join("") || '<div class="muted">데이터 없음</div>'}
+            </div>`).join("")}
+        </section>`).join("");
+    }
+
+    function renderGraph() {
+      const periods = rangePeriods();
+      const role = state.graphRole;
+      const metric = state.graphMetric;
+      const minApps = Math.max(1, Number(state.graphMinApps || 1));
+      const aggregated = aggregate(periods, state.regions).filter((r) => r.Role === role && r.Appearances >= minApps);
+      const players = aggregated.sort((a, b) => metric === "D/10" ? a[metric] - b[metric] : b[metric] - a[metric]);
+      if (!players.length) {
+        $("graph").innerHTML = '<div class="empty">선택한 그래프 조건에 맞는 선수가 없습니다.</div>';
+        return;
+      }
+      const periodData = new Map();
+      for (const period of periods) {
+        const periodRows = aggregate([period], state.regions).filter((r) => r.Role === role);
+        periodData.set(period, periodRows);
+      }
+      const series = players.map((player) => {
+        const values = periods.map((period) => {
+          const row = (periodData.get(period) || []).find((r) => rowKey(r) === rowKey(player));
+          return row ? row[metric] : null;
+        });
+        return { ...player, values };
+      });
+      const numericValues = series.flatMap((s) => s.values.filter((v) => v !== null));
+      const max = Math.max(...numericValues, 1);
+      const min = Math.min(...numericValues, 0);
+      const width = Math.max(820, periods.length * 220);
+      const height = 520;
+      const margin = { top: 20, right: 30, bottom: 70, left: 70 };
+      const innerW = width - margin.left - margin.right;
+      const innerH = height - margin.top - margin.bottom;
+      const x = (idx) => margin.left + (periods.length === 1 ? innerW / 2 : (idx * innerW) / (periods.length - 1));
+      const y = (value) => {
+        if (max === min) return margin.top + innerH / 2;
+        return margin.top + innerH - ((value - min) / (max - min)) * innerH;
+      };
+      const yTicks = 5;
+      let svg = `<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${role} ${metric} trend chart">`;
+      const gridLine = cssVar("--grid-line") || "#223852";
+      const gridGuide = cssVar("--grid-guide") || "rgba(255,255,255,0.05)";
+      const textColor = cssVar("--muted") || "#9cb0c4";
+      const pointStroke = cssVar("--point-stroke") || "#08111a";
+      for (let i = 0; i <= yTicks; i++) {
+        const value = min + ((max - min) * i) / yTicks;
+        const yy = margin.top + innerH - (innerH * i) / yTicks;
+        svg += `<line x1="${margin.left}" y1="${yy}" x2="${width - margin.right}" y2="${yy}" stroke="${gridLine}" stroke-width="1" />`;
+        svg += `<text x="${margin.left - 10}" y="${yy + 4}" fill="${textColor}" font-size="12" text-anchor="end">${fmt(value)}</text>`;
+      }
+      periods.forEach((period, idx) => {
+        const xx = x(idx);
+        svg += `<line x1="${xx}" y1="${margin.top}" x2="${xx}" y2="${margin.top + innerH}" stroke="${gridGuide}" stroke-width="1" />`;
+        svg += `<text x="${xx}" y="${height - 24}" fill="${textColor}" font-size="12" text-anchor="middle">${period}</text>`;
+      });
+      series.forEach((s) => {
+        const color = TEAM_COLORS[s.Team] || '#8db9ff';
+        const points = s.values.map((v, idx) => v === null ? null : `${x(idx)},${y(v)}`).filter(Boolean);
+        if (points.length >= 2) {
+          svg += `<polyline fill="none" stroke="${color}" stroke-width="2.4" points="${points.join(' ')}"><title>${s.Player} (${s.Region} · ${s.Team})</title></polyline>`;
+        }
+        s.values.forEach((v, idx) => {
+          if (v === null) return;
+          svg += `<circle cx="${x(idx)}" cy="${y(v)}" r="4.5" fill="${color}" stroke="${pointStroke}" stroke-width="1.5"><title>${s.Player} | ${s.Region} | ${s.Team} | ${periods[idx]} | ${METRIC_LABELS[metric]} ${fmt(v)}</title></circle>`;
+        });
+      });
+      svg += `</svg>`;
+      $("graph").innerHTML = svg;
+    }
+
+    function render() {
+      const list = rows();
+      renderTable(list);
+      renderPlayer(list);
+      renderRoleBoards();
+      renderGraph();
+    }
+
+    function bind() {
+      const savedTheme = localStorage.getItem("owcs-global-dashboard-theme") || "dark";
+      applyTheme(savedTheme === "light" ? "light" : "dark");
+      $("regionChecks").innerHTML = Object.keys(REGION_LABELS).map((region) => `
+        <label><input type="checkbox" data-region value="${region}" checked /> ${REGION_LABELS[region]}</label>
+      `).join("");
+      const start = $("startPeriod");
+      const end = $("endPeriod");
+      start.innerHTML = PERIODS.map((p) => `<option value="${p}">${p}</option>`).join("");
+      end.innerHTML = PERIODS.map((p) => `<option value="${p}">${p}</option>`).join("");
+      start.value = state.start;
+      end.value = state.end;
+      $("themeToggle").addEventListener("click", () => {
+        const next = document.body.dataset.theme === "light" ? "dark" : "light";
+        applyTheme(next);
+        renderGraph();
+      });
+      document.querySelectorAll("[data-region]").forEach((input) => {
+        input.addEventListener("change", () => {
+          const selected = Array.from(document.querySelectorAll("[data-region]:checked")).map((item) => item.value);
+          state.regions = selected.length ? selected : Object.keys(REGION_LABELS);
+          render();
+        });
+      });
+      start.addEventListener('change', (e) => { state.start = e.target.value; render(); });
+      end.addEventListener('change', (e) => { state.end = e.target.value; render(); });
+      $("roleFilter").addEventListener('change', (e) => { state.role = e.target.value; render(); });
+      $("search").addEventListener('input', (e) => { state.search = e.target.value; render(); });
+      $("minMinutes").addEventListener('input', (e) => { state.min = Number(e.target.value || 0); render(); });
+      $("selectedPlayer").addEventListener('change', (e) => { state.selected = e.target.value; render(); });
+      $("graphRole").addEventListener('change', (e) => { state.graphRole = e.target.value; renderGraph(); });
+      $("graphMetric").addEventListener('change', (e) => { state.graphMetric = e.target.value; renderGraph(); });
+      $("graphMinAppearances").addEventListener('input', (e) => { state.graphMinApps = Number(e.target.value || 1); renderGraph(); });
+      document.querySelectorAll('thead th[data-sort]').forEach((th) => {
+        th.addEventListener('click', () => {
+          const key = th.dataset.sort;
+          if (state.sort === key) {
+            state.dir = state.dir === 'asc' ? 'desc' : 'asc';
+          } else {
+            state.sort = key;
+            state.dir = ['D/10'].includes(key) ? 'asc' : 'desc';
+          }
+          render();
+        });
+      });
+    }
+
+    bind();
+    render();
+  </script>
+</body>
+</html>
+"""
 
 
 HTML_TEMPLATE = """<!doctype html>

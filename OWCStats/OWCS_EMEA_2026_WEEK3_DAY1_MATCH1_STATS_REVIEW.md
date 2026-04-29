@@ -49,7 +49,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 - Source screenshot: `Week 3 Day 1 Match 1 Game 2.png`
 - Source file index: `71`
 - Map: `Runasapi`
-- Elapsed time: `1:75`
+- Elapsed time: `10:25`
 
 ### Twisted Minds
 
@@ -67,7 +67,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Ade | DPS | 17 | 0 | 7 | 11,256 | 506 | 0 |
 | Galaa | Support | 7 | 15 | 7 | 2,955 | 9,286 | 0 |
-| SirMajed | Support | 123 | 15 | 4 | 547 | 109,982 | 400 |
+| SirMajed | Support | 13 | 15 | 6 | 5,407 | 10,928 | 4,098 |
 | Taejong | DPS | 19 | 0 | 5 | 7,913 | 34 | 0 |
 | Vestola | Tank | 17 | 11 | 8 | 12,332 | 1,845 | 4,971 |
 
