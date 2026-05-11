@@ -20,7 +20,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 1
 
-- Source screenshot: `Playoff Upper Bracket Final Game 1 moved NA.png`
+- Source screenshot: `Playoff Upper Bracket Final Game 1.png`
 - Source file index: `134`
 - Map: `Busan`
 - Elapsed time: `6:42`
@@ -47,7 +47,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 2
 
-- Source screenshot: `Playoff Upper Bracket Final Game 2 moved NA.png`
+- Source screenshot: `Playoff Upper Bracket Final Game 2.png`
 - Source file index: `135`
 - Map: `Numbani`
 - Elapsed time: `20:25`
@@ -125,3 +125,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | Lethal | DPS | 0 | 0 | 0 | 0 | 0 | 0 |
 | Sugarfree | DPS | 32 | 0 | 2 | 9,214 | 39 | 6 |
 | UltraViolet | Support | 18 | 24 | 3 | 6,981 | 9,252 | 782 |
+

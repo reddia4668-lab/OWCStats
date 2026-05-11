@@ -1,8 +1,8 @@
 # Player Stats QA Report
 
-- Generated: `2026-04-29 14:59:09`
+- Generated: `2026-04-30 08:51:01`
 - Scanned review files: `87`
-- Critical findings: `117`
+- Critical findings: `63`
 - Warning findings: `51`
 - Info findings: `204`
 
@@ -13,12 +13,6 @@
 - Info: all-zero rows that may be real DNP rows or OCR misses.
 
 ## Critical Findings
-
-- `source_not_found`
-  - File: `OWCS_EMEA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
-  - Game: `1` | Region: `EMEA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/EMEA/스크린샷 2026-04-29 005457.png`
-  - Note: Source screenshot does not exist: `Player Stats\EMEA\스크린샷 2026-04-29 005457.png`.
 
 - `count_outlier` `FiXa` `D=1,539`
   - File: `OWCS_EMEA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
@@ -73,12 +67,6 @@
   - Game: `2` | Region: `EMEA` | Team: `-` | Map: `Runasapi` | Elapsed: `77:77`
   - Image: `Player Stats/EMEA/Playoff Upper Bracket Final Game 2.png`
   - Note: Elapsed time `77:77` is not a valid mm:ss value.
-
-- `source_not_found`
-  - File: `OWCS_EMEA_2026_PLAYOFF_UPPER_BRACKET_FINAL_STATS_REVIEW.md`
-  - Game: `3` | Region: `EMEA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/EMEA/Playoff Lower Bracket Semifinal Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\EMEA\Playoff Lower Bracket Semifinal Game 2 moved NA.png`.
 
 - `elapsed_invalid`
   - File: `OWCS_EMEA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_2_STATS_REVIEW.md`
@@ -236,215 +224,71 @@
   - Image: `(missing source line)`
   - Note: Could not parse numeric stat values: invalid literal for int() with base 10: '---:'
 
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Grand Final Game 2 moved NA.png`.
-
 - `count_outlier` `Lukemino` `D=2,742`
   - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Dallas Fuel` | Map: `Midtown` | Elapsed: `10:14`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Grand Final Game 2.png`
   - Note: D value `2742` is above the critical OCR outlier threshold.
 
 - `count_outlier` `UltraViolet` `D=3,058`
   - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Midtown` | Elapsed: `10:14`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Grand Final Game 2.png`
   - Note: D value `3058` is above the critical OCR outlier threshold.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
-  - Game: `3` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 3 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Grand Final Game 3 moved NA.png`.
 
 - `count_outlier` `Sugarfree` `E=99`
   - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Rialto` | Elapsed: `19:10`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Grand Final Game 3.png`
   - Note: E value `99` is above the critical OCR outlier threshold.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
-  - Game: `4` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 4 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Grand Final Game 4 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_LOWER_BRACKET_FINAL_STATS_REVIEW.md`
-  - Game: `1` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Lower Bracket Final Game 1 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Lower Bracket Final Game 1 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_LOWER_BRACKET_FINAL_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Lower Bracket Final Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Lower Bracket Final Game 2 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_LOWER_BRACKET_SEMIFINAL_STATS_REVIEW.md`
-  - Game: `1` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Lower Bracket Semifinal Game 1 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Lower Bracket Semifinal Game 1 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_LOWER_BRACKET_SEMIFINAL_STATS_REVIEW.md`
-  - Game: `3` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Lower Bracket Semifinal Game 3 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Lower Bracket Semifinal Game 3 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_FINAL_STATS_REVIEW.md`
-  - Game: `1` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Final Game 1 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Upper Bracket Final Game 1 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_FINAL_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Final Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Upper Bracket Final Game 2 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_1_STATS_REVIEW.md`
-  - Game: `1` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 1 Game 1 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Upper Bracket Semifinal Match 1 Game 1 moved NA.png`.
 
 - `elapsed_invalid`
   - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_1_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `-` | Map: `Runasapi` | Elapsed: `9:99`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 1 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 1 Game 2.png`
   - Note: Elapsed time `9:99` is not a valid mm:ss value.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_1_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 1 Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Upper Bracket Semifinal Match 1 Game 2 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_1_STATS_REVIEW.md`
-  - Game: `3` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 1 Game 3 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Upper Bracket Semifinal Match 1 Game 3 moved NA.png`.
 
 - `elapsed_invalid`
   - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_2_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `-` | Map: `Busan` | Elapsed: `17:77`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 2 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 2 Game 1.png`
   - Note: Elapsed time `17:77` is not a valid mm:ss value.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_2_STATS_REVIEW.md`
-  - Game: `1` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 2 Game 1 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Upper Bracket Semifinal Match 2 Game 1 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_2_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 2 Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Upper Bracket Semifinal Match 2 Game 2 moved NA.png`.
 
 - `elapsed_invalid`
   - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_2_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `-` | Map: `Watchpoint: Gibraltar` | Elapsed: `15:74`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 2 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 2 Game 3.png`
   - Note: Elapsed time `15:74` is not a valid mm:ss value.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_2_STATS_REVIEW.md`
-  - Game: `3` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 2 Game 3 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Upper Bracket Semifinal Match 2 Game 3 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_2_STATS_REVIEW.md`
-  - Game: `4` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 2 Game 4 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Upper Bracket Semifinal Match 2 Game 4 moved NA.png`.
 
 - `elapsed_invalid`
   - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_2_STATS_REVIEW.md`
   - Game: `5` | Region: `NA` | Team: `-` | Map: `Runasapi` | Elapsed: `9:77`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 2 Game 5 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 2 Game 5.png`
   - Note: Elapsed time `9:77` is not a valid mm:ss value.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_2_STATS_REVIEW.md`
-  - Game: `5` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 2 Game 5 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Playoff Upper Bracket Semifinal Match 2 Game 5 moved NA.png`.
 
 - `elapsed_invalid`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `-` | Map: `Lijiang Tower` | Elapsed: `4:77`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 1.png`
   - Note: Elapsed time `4:77` is not a valid mm:ss value.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
-  - Game: `1` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 1 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 1 Day 1 Match 1 Game 1 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 1 Day 1 Match 1 Game 2 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
-  - Game: `3` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 3 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 1 Day 1 Match 1 Game 3 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
-  - Game: `4` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 1 Day 1 Match 1 Game 4 moved NA.png`.
 
 - `count_outlier` `Cjay` `D=4,940`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `4` | Region: `NA` | Team: `Dallas Fuel` | Map: `Midtown` | Elapsed: `9:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4.png`
   - Note: D value `4940` is above the critical OCR outlier threshold.
 
 - `count_outlier` `Lep` `D=2,741`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `4` | Region: `NA` | Team: `Disguised` | Map: `Midtown` | Elapsed: `9:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4.png`
   - Note: D value `2741` is above the critical OCR outlier threshold.
 
 - `count_outlier` `Lukemino` `D=6,880`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `4` | Region: `NA` | Team: `Dallas Fuel` | Map: `Midtown` | Elapsed: `9:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4.png`
   - Note: D value `6880` is above the critical OCR outlier threshold.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md`
-  - Game: `1` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 1 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 1 Day 1 Match 2 Game 1 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 1 Day 1 Match 2 Game 2 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md`
-  - Game: `3` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 3 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 1 Day 1 Match 2 Game 3 moved NA.png`.
 
 - `elapsed_invalid`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH3_STATS_REVIEW.md`
@@ -461,109 +305,25 @@
 - `elapsed_invalid`
   - File: `OWCS_NA_2026_WEEK1_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `-` | Map: `Lijiang Tower` | Elapsed: `1:74`
-  - Image: `Player Stats/NA/Week 1 Day 2 Match 1 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 2 Match 1 Game 1.png`
   - Note: Elapsed time `1:74` is not a valid mm:ss value.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK1_DAY2_MATCH1_STATS_REVIEW.md`
-  - Game: `1` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 1 Day 2 Match 1 Game 1 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 1 Day 2 Match 1 Game 1 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK1_DAY2_MATCH1_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 1 Day 2 Match 1 Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 1 Day 2 Match 1 Game 2 moved NA.png`.
 
 - `elapsed_invalid`
   - File: `OWCS_NA_2026_WEEK1_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `-` | Map: `Aatlis` | Elapsed: `19:99`
-  - Image: `Player Stats/NA/Week 1 Day 2 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 2 Match 1 Game 3.png`
   - Note: Elapsed time `19:99` is not a valid mm:ss value.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK1_DAY2_MATCH1_STATS_REVIEW.md`
-  - Game: `3` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 1 Day 2 Match 1 Game 3 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 1 Day 2 Match 1 Game 3 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK1_DAY2_MATCH2_STATS_REVIEW.md`
-  - Game: `1` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 1 Day 2 Match 2 Game 1 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 1 Day 2 Match 2 Game 1 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK1_DAY2_MATCH2_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 1 Day 2 Match 2 Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 1 Day 2 Match 2 Game 2 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK1_DAY2_MATCH2_STATS_REVIEW.md`
-  - Game: `3` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 1 Day 2 Match 2 Game 3 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 1 Day 2 Match 2 Game 3 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK2_DAY1_MATCH1_STATS_REVIEW.md`
-  - Game: `1` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 2 Day 1 Match 1 Game 1 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 2 Day 1 Match 1 Game 1 moved NA.png`.
 
 - `elapsed_invalid`
   - File: `OWCS_NA_2026_WEEK2_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `-` | Map: `Aatlis` | Elapsed: `9:76`
-  - Image: `Player Stats/NA/Week 2 Day 1 Match 1 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 1 Match 1 Game 2.png`
   - Note: Elapsed time `9:76` is not a valid mm:ss value.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK2_DAY1_MATCH1_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 2 Day 1 Match 1 Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 2 Day 1 Match 1 Game 2 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK2_DAY1_MATCH1_STATS_REVIEW.md`
-  - Game: `3` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 2 Day 1 Match 1 Game 3 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 2 Day 1 Match 1 Game 3 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK2_DAY1_MATCH2_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 2 Day 1 Match 2 Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 2 Day 1 Match 2 Game 2 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK2_DAY1_MATCH2_STATS_REVIEW.md`
-  - Game: `3` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 2 Day 1 Match 2 Game 3 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 2 Day 1 Match 2 Game 3 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH1_STATS_REVIEW.md`
-  - Game: `1` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 1 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 2 Day 2 Match 1 Game 1 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH1_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 2 Day 2 Match 1 Game 2 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH1_STATS_REVIEW.md`
-  - Game: `3` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 2 Day 2 Match 1 Game 3 moved NA.png`.
 
 - `count_outlier` `Lukemino` `D=9,871`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Dallas Fuel` | Map: `Watchpoint: Gibraltar` | Elapsed: `9:59`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3.png`
   - Note: D value `9871` is above the critical OCR outlier threshold.
 
 - `count_outlier` `Zeb` `D=6,783`
@@ -575,116 +335,50 @@
 - `elapsed_invalid`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `-` | Map: `Esperanca` | Elapsed: `3:99`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2.png`
   - Note: Elapsed time `3:99` is not a valid mm:ss value.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH2_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 2 Day 2 Match 2 Game 2 moved NA.png`.
 
 - `count_outlier` `Ryan` `D=2,249`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Extinction` | Map: `Esperanca` | Elapsed: `3:99`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2.png`
   - Note: D value `2249` is above the critical OCR outlier threshold.
 
 - `count_outlier` `UltraViolet` `D=585`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Esperanca` | Elapsed: `3:99`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2.png`
   - Note: D value `585` is above the critical OCR outlier threshold.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md`
-  - Game: `1` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 1 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 3 Day 1 Match 1 Game 1 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 3 Day 1 Match 1 Game 2 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md`
-  - Game: `3` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 3 Day 1 Match 1 Game 3 moved NA.png`.
 
 - `count_outlier` `Admiral` `D=5,534`
   - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Blizzard World` | Elapsed: `1:44`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3.png`
   - Note: D value `5534` is above the critical OCR outlier threshold.
 
 - `count_outlier` `SeonJun` `D=2,967`
   - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Dallas Fuel` | Map: `Blizzard World` | Elapsed: `1:44`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3.png`
   - Note: D value `2967` is above the critical OCR outlier threshold.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH2_STATS_REVIEW.md`
-  - Game: `1` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 2 Game 1 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 3 Day 1 Match 2 Game 1 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH2_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 2 Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 3 Day 1 Match 2 Game 2 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH2_STATS_REVIEW.md`
-  - Game: `3` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 2 Game 3 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 3 Day 1 Match 2 Game 3 moved NA.png`.
 
 - `elapsed_invalid`
   - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `4` | Region: `NA` | Team: `-` | Map: `Watchpoint: Gibraltar` | Elapsed: `19:77`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 2 Game 4 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 1 Match 2 Game 4.png`
   - Note: Elapsed time `19:77` is not a valid mm:ss value.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH2_STATS_REVIEW.md`
-  - Game: `4` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 2 Game 4 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 3 Day 1 Match 2 Game 4 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH1_STATS_REVIEW.md`
-  - Game: `1` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 1 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 3 Day 2 Match 1 Game 1 moved NA.png`.
 
 - `count_outlier` `zzz` `A=94`
   - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `LuneX Gaming` | Map: `Lijiang Tower` | Elapsed: `12:55`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 1.png`
   - Note: A value `94` is above the critical OCR outlier threshold.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH1_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 3 Day 2 Match 1 Game 2 moved NA.png`.
 
 - `elapsed_invalid`
   - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `-` | Map: `Suravasa` | Elapsed: `12:75`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 3.png`
   - Note: Elapsed time `12:75` is not a valid mm:ss value.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH1_STATS_REVIEW.md`
-  - Game: `3` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 3 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 3 Day 2 Match 1 Game 3 moved NA.png`.
 
 - `elapsed_invalid`
   - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH1_STATS_REVIEW.md`
@@ -692,29 +386,11 @@
   - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 4.png`
   - Note: Elapsed time `75:75` is not a valid mm:ss value.
 
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH2_STATS_REVIEW.md`
-  - Game: `1` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 2 Game 1 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 3 Day 2 Match 2 Game 1 moved NA.png`.
-
 - `elapsed_invalid`
   - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `-` | Map: `Numbani` | Elapsed: `7:79`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 2 Match 2 Game 2.png`
   - Note: Elapsed time `7:79` is not a valid mm:ss value.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH2_STATS_REVIEW.md`
-  - Game: `2` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 2 Game 2 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 3 Day 2 Match 2 Game 2 moved NA.png`.
-
-- `source_not_found`
-  - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH2_STATS_REVIEW.md`
-  - Game: `3` | Region: `NA` | Team: `-` | Map: `-` | Elapsed: `-`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 2 Game 3 moved NA.png`
-  - Note: Source screenshot does not exist: `Player Stats\NA\Week 3 Day 2 Match 2 Game 3 moved NA.png`.
 
 ## Warning Findings
 
@@ -733,7 +409,7 @@
 - `role_volume_high` `AlphaYi` `H=23,586`
   - File: `OWCS_EMEA_2026_PLAYOFF_UPPER_BRACKET_FINAL_STATS_REVIEW.md`
   - Game: `3` | Region: `EMEA` | Team: `Geekay Esports` | Map: `Havana` | Elapsed: `17:59`
-  - Image: `Player Stats/EMEA/Playoff Lower Bracket Semifinal Game 2 moved NA.png`
+  - Image: `Player Stats/EMEA/Playoff Upper Bracket Final Game 3.png`
   - Note: DPS H value `23,586` is high for the role.
 
 - `elapsed_high`
@@ -883,31 +559,31 @@
 - `role_volume_high` `zeruhh` `H=20,453`
   - File: `OWCS_NA_2026_PLAYOFF_LOWER_BRACKET_FINAL_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Team Liquid` | Map: `Blizzard World` | Elapsed: `14:55`
-  - Image: `Player Stats/NA/Playoff Lower Bracket Final Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Lower Bracket Final Game 2.png`
   - Note: DPS H value `20,453` is high for the role.
 
 - `elapsed_low`
   - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_1_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `-` | Map: `Busan` | Elapsed: `1:17`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 1 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 1 Game 1.png`
   - Note: Elapsed time `1:17` is unusually short for a completed map.
 
 - `elapsed_low`
   - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `-` | Map: `Aatlis` | Elapsed: `1:14`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 1 Game 3.png`
   - Note: Elapsed time `1:14` is unusually short for a completed map.
 
 - `elapsed_unread`
   - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `-` | Map: `Blizzard World` | Elapsed: `unread`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 2 Game 2.png`
   - Note: Elapsed time was not read, so per-10 dashboard stats skip this game.
 
 - `elapsed_unread`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `-` | Map: `Suravasa` | Elapsed: `unread`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 3.png`
   - Note: Elapsed time was not read, so per-10 dashboard stats skip this game.
 
 - `elapsed_unread`
@@ -943,19 +619,19 @@
 - `elapsed_high`
   - File: `OWCS_NA_2026_WEEK1_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `-` | Map: `Esperanca` | Elapsed: `57:57`
-  - Image: `Player Stats/NA/Week 1 Day 2 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 2 Match 2 Game 2.png`
   - Note: Elapsed time `57:57` is unusually long for one map.
 
 - `elapsed_low`
   - File: `OWCS_NA_2026_WEEK2_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `-` | Map: `Aatlis` | Elapsed: `1:57`
-  - Image: `Player Stats/NA/Week 2 Day 1 Match 2 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 1 Match 2 Game 3.png`
   - Note: Elapsed time `1:57` is unusually short for a completed map.
 
 - `elapsed_unread`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `-` | Map: `Runasapi` | Elapsed: `unread`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 2.png`
   - Note: Elapsed time was not read, so per-10 dashboard stats skip this game.
 
 - `elapsed_low`
@@ -973,13 +649,13 @@
 - `elapsed_low`
   - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `-` | Map: `Lijiang Tower` | Elapsed: `1:17`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 1.png`
   - Note: Elapsed time `1:17` is unusually short for a completed map.
 
 - `elapsed_low`
   - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `-` | Map: `Blizzard World` | Elapsed: `1:44`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3.png`
   - Note: Elapsed time `1:44` is unusually short for a completed map.
 
 - `elapsed_unread`
@@ -997,19 +673,19 @@
 - `elapsed_high`
   - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `-` | Map: `Runasapi` | Elapsed: `45:45`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 1 Match 2 Game 2.png`
   - Note: Elapsed time `45:45` is unusually long for one map.
 
 - `elapsed_unread`
   - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `-` | Map: `Suravasa` | Elapsed: `unread`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 2 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 1 Match 2 Game 3.png`
   - Note: Elapsed time was not read, so per-10 dashboard stats skip this game.
 
 - `elapsed_unread`
   - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `-` | Map: `Suravasa` | Elapsed: `unread`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 2 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 2 Match 2 Game 3.png`
   - Note: Elapsed time was not read, so per-10 dashboard stats skip this game.
 
 - `elapsed_low`
@@ -1431,91 +1107,91 @@
 - `all_zero_row` `Admiral`
   - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Midtown` | Elapsed: `10:14`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Grand Final Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Cjay`
   - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Dallas Fuel` | Map: `Midtown` | Elapsed: `10:14`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Grand Final Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Hawk`
   - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Midtown` | Elapsed: `10:14`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Grand Final Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Kellan`
   - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Dallas Fuel` | Map: `Midtown` | Elapsed: `10:14`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Grand Final Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Kronik`
   - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Dallas Fuel` | Map: `Midtown` | Elapsed: `10:14`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Grand Final Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Lethal`
   - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Midtown` | Elapsed: `10:14`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Grand Final Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `SeonJun`
   - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Dallas Fuel` | Map: `Midtown` | Elapsed: `10:14`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Grand Final Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Sugarfree`
   - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Midtown` | Elapsed: `10:14`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Grand Final Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Lethal`
   - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Rialto` | Elapsed: `19:10`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Grand Final Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Lukemino`
   - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
   - Game: `4` | Region: `NA` | Team: `Dallas Fuel` | Map: `Suravasa` | Elapsed: `15:55`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 4 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Grand Final Game 4.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `UltraViolet`
   - File: `OWCS_NA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md`
   - Game: `4` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Suravasa` | Elapsed: `15:55`
-  - Image: `Player Stats/NA/Playoff Grand Final Game 4 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Grand Final Game 4.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Sugarfree`
   - File: `OWCS_NA_2026_PLAYOFF_LOWER_BRACKET_FINAL_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Busan` | Elapsed: `8:44`
-  - Image: `Player Stats/NA/Playoff Lower Bracket Final Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Lower Bracket Final Game 1.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `zeruhh`
   - File: `OWCS_NA_2026_PLAYOFF_LOWER_BRACKET_FINAL_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `Team Liquid` | Map: `Busan` | Elapsed: `8:44`
-  - Image: `Player Stats/NA/Playoff Lower Bracket Final Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Lower Bracket Final Game 1.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Lethal`
   - File: `OWCS_NA_2026_PLAYOFF_LOWER_BRACKET_FINAL_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Blizzard World` | Elapsed: `14:55`
-  - Image: `Player Stats/NA/Playoff Lower Bracket Final Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Lower Bracket Final Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `TR33`
   - File: `OWCS_NA_2026_PLAYOFF_LOWER_BRACKET_SEMIFINAL_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Team Liquid` | Map: `Runasapi` | Elapsed: `11:54`
-  - Image: `Player Stats/NA/Playoff Lower Bracket Semifinal Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Lower Bracket Semifinal Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Lethal`
@@ -1527,127 +1203,127 @@
 - `all_zero_row` `xten`
   - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_1_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `LuneX Gaming` | Map: `Runasapi` | Elapsed: `9:99`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 1 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 1 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Lethal`
   - File: `OWCS_NA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_2_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Busan` | Elapsed: `17:77`
-  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 2 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Playoff Upper Bracket Semifinal Match 2 Game 1.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Rokit`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Disguised` | Map: `Suravasa` | Elapsed: `15:19`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Kellan`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `4` | Region: `NA` | Team: `Dallas Fuel` | Map: `Midtown` | Elapsed: `9:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Kronik`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `4` | Region: `NA` | Team: `Dallas Fuel` | Map: `Midtown` | Elapsed: `9:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `PGE`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `4` | Region: `NA` | Team: `Disguised` | Map: `Midtown` | Elapsed: `9:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Rokit`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `4` | Region: `NA` | Team: `Disguised` | Map: `Midtown` | Elapsed: `9:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Scyle`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `4` | Region: `NA` | Team: `Disguised` | Map: `Midtown` | Elapsed: `9:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `SeonJun`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `4` | Region: `NA` | Team: `Dallas Fuel` | Map: `Midtown` | Elapsed: `9:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Tred`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `4` | Region: `NA` | Team: `Disguised` | Map: `Midtown` | Elapsed: `9:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 1 Game 4.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Zeb`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `LuneX Gaming` | Map: `Lijiang Tower` | Elapsed: `7:45`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 1.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Admiral`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Watchpoint: Gibraltar` | Elapsed: `5:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Hawk`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Watchpoint: Gibraltar` | Elapsed: `5:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Lethal`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Watchpoint: Gibraltar` | Elapsed: `5:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `NenWhy`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `LuneX Gaming` | Map: `Watchpoint: Gibraltar` | Elapsed: `5:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Sugarfree`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Watchpoint: Gibraltar` | Elapsed: `5:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `UltraViolet`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Watchpoint: Gibraltar` | Elapsed: `5:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Zeb`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `LuneX Gaming` | Map: `Watchpoint: Gibraltar` | Elapsed: `5:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `xomba`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `LuneX Gaming` | Map: `Watchpoint: Gibraltar` | Elapsed: `5:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `xten`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `LuneX Gaming` | Map: `Watchpoint: Gibraltar` | Elapsed: `5:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `zzz`
   - File: `OWCS_NA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `LuneX Gaming` | Map: `Watchpoint: Gibraltar` | Elapsed: `5:57`
-  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 1 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Escanor`
@@ -1839,121 +1515,121 @@
 - `all_zero_row` `Scyle`
   - File: `OWCS_NA_2026_WEEK1_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Disguised` | Map: `Aatlis` | Elapsed: `19:99`
-  - Image: `Player Stats/NA/Week 1 Day 2 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 2 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `scuffed`
   - File: `OWCS_NA_2026_WEEK1_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `Extinction` | Map: `Lijiang Tower` | Elapsed: `17:09`
-  - Image: `Player Stats/NA/Week 1 Day 2 Match 2 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 2 Match 2 Game 1.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `scuffed`
   - File: `OWCS_NA_2026_WEEK1_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Extinction` | Map: `Esperanca` | Elapsed: `57:57`
-  - Image: `Player Stats/NA/Week 1 Day 2 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 2 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Zeb`
   - File: `OWCS_NA_2026_WEEK1_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `LuneX Gaming` | Map: `Suravasa` | Elapsed: `17:56`
-  - Image: `Player Stats/NA/Week 1 Day 2 Match 2 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 2 Match 2 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `scuffed`
   - File: `OWCS_NA_2026_WEEK1_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Extinction` | Map: `Suravasa` | Elapsed: `17:56`
-  - Image: `Player Stats/NA/Week 1 Day 2 Match 2 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 1 Day 2 Match 2 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `SeonJun`
   - File: `OWCS_NA_2026_WEEK2_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `Dallas Fuel` | Map: `Lijiang Tower` | Elapsed: `15:27`
-  - Image: `Player Stats/NA/Week 2 Day 1 Match 1 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 1 Match 1 Game 1.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `TR33`
   - File: `OWCS_NA_2026_WEEK2_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `Team Liquid` | Map: `Lijiang Tower` | Elapsed: `15:27`
-  - Image: `Player Stats/NA/Week 2 Day 1 Match 1 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 1 Match 1 Game 1.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Kellan`
   - File: `OWCS_NA_2026_WEEK2_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Dallas Fuel` | Map: `Aatlis` | Elapsed: `9:76`
-  - Image: `Player Stats/NA/Week 2 Day 1 Match 1 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 1 Match 1 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Kronik`
   - File: `OWCS_NA_2026_WEEK2_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Dallas Fuel` | Map: `Watchpoint: Gibraltar` | Elapsed: `7:37`
-  - Image: `Player Stats/NA/Week 2 Day 1 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 1 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `zeruhh`
   - File: `OWCS_NA_2026_WEEK2_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Team Liquid` | Map: `Watchpoint: Gibraltar` | Elapsed: `7:37`
-  - Image: `Player Stats/NA/Week 2 Day 1 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 1 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `sniper`
   - File: `OWCS_NA_2026_WEEK2_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Extinction` | Map: `Rialto` | Elapsed: `12:24`
-  - Image: `Player Stats/NA/Week 2 Day 1 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 1 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `scuffed`
   - File: `OWCS_NA_2026_WEEK2_DAY1_MATCH2_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Extinction` | Map: `Aatlis` | Elapsed: `1:57`
-  - Image: `Player Stats/NA/Week 2 Day 1 Match 2 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 1 Match 2 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Cjay`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Dallas Fuel` | Map: `Watchpoint: Gibraltar` | Elapsed: `9:59`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Kellan`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Dallas Fuel` | Map: `Watchpoint: Gibraltar` | Elapsed: `9:59`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Kronik`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Dallas Fuel` | Map: `Watchpoint: Gibraltar` | Elapsed: `9:59`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `NenWhy`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `LuneX Gaming` | Map: `Watchpoint: Gibraltar` | Elapsed: `9:59`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Zeb`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `LuneX Gaming` | Map: `Watchpoint: Gibraltar` | Elapsed: `9:59`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `xomba`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `LuneX Gaming` | Map: `Watchpoint: Gibraltar` | Elapsed: `9:59`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `xten`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `LuneX Gaming` | Map: `Watchpoint: Gibraltar` | Elapsed: `9:59`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `zzz`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `LuneX Gaming` | Map: `Watchpoint: Gibraltar` | Elapsed: `9:59`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Cjay`
@@ -2007,49 +1683,49 @@
 - `all_zero_row` `Admiral`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Esperanca` | Elapsed: `3:99`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Grapes`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Extinction` | Map: `Esperanca` | Elapsed: `3:99`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Hawk`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Esperanca` | Elapsed: `3:99`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Lethal`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Esperanca` | Elapsed: `3:99`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Sugarfree`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Esperanca` | Elapsed: `3:99`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `pdk`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Extinction` | Map: `Esperanca` | Elapsed: `3:99`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `scuffed`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Extinction` | Map: `Esperanca` | Elapsed: `3:99`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `sniper`
   - File: `OWCS_NA_2026_WEEK2_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `2` | Region: `NA` | Team: `Extinction` | Map: `Esperanca` | Elapsed: `3:99`
-  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2 moved NA.png`
+  - Image: `Player Stats/NA/Week 2 Day 2 Match 2 Game 2.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Infekted`
@@ -2079,49 +1755,49 @@
 - `all_zero_row` `Cjay`
   - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Dallas Fuel` | Map: `Blizzard World` | Elapsed: `1:44`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Hawk`
   - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Blizzard World` | Elapsed: `1:44`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Kellan`
   - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Dallas Fuel` | Map: `Blizzard World` | Elapsed: `1:44`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Kronik`
   - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Dallas Fuel` | Map: `Blizzard World` | Elapsed: `1:44`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Lethal`
   - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Blizzard World` | Elapsed: `1:44`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Lukemino`
   - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Dallas Fuel` | Map: `Blizzard World` | Elapsed: `1:44`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Sugarfree`
   - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Blizzard World` | Elapsed: `1:44`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `UltraViolet`
   - File: `OWCS_NA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Spacestation Gaming` | Map: `Blizzard World` | Elapsed: `1:44`
-  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 1 Match 1 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Admiral`
@@ -2175,25 +1851,25 @@
 - `all_zero_row` `Lep`
   - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `Disguised` | Map: `Lijiang Tower` | Elapsed: `12:55`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 1.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `PGE`
   - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `Disguised` | Map: `Lijiang Tower` | Elapsed: `12:55`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 1.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `xomba`
   - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `LuneX Gaming` | Map: `Lijiang Tower` | Elapsed: `12:55`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 1.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `xten`
   - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH1_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `LuneX Gaming` | Map: `Lijiang Tower` | Elapsed: `12:55`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 2 Match 1 Game 1.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `xomba`
@@ -2211,19 +1887,19 @@
 - `all_zero_row` `Kellan`
   - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `1` | Region: `NA` | Team: `Dallas Fuel` | Map: `Busan` | Elapsed: `8:05`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 2 Game 1 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 2 Match 2 Game 1.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Ryan`
   - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Extinction` | Map: `Suravasa` | Elapsed: `unread`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 2 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 2 Match 2 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `scuffed`
   - File: `OWCS_NA_2026_WEEK3_DAY2_MATCH2_STATS_REVIEW.md`
   - Game: `3` | Region: `NA` | Team: `Extinction` | Map: `Suravasa` | Elapsed: `unread`
-  - Image: `Player Stats/NA/Week 3 Day 2 Match 2 Game 3 moved NA.png`
+  - Image: `Player Stats/NA/Week 3 Day 2 Match 2 Game 3.png`
   - Note: All stat values are zero; verify if this was a real DNP/blank row or OCR failure.
 
 - `all_zero_row` `Admiral`

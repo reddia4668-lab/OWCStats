@@ -19,7 +19,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 1
 
-- Source screenshot: `Week 1 Day 1 Match 1 Game 1 moved NA.png`
+- Source screenshot: `Week 1 Day 1 Match 1 Game 1.png`
 - Source file index: `8`
 - Map: `Lijiang Tower`
 - Elapsed time: `4:77`
@@ -46,7 +46,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 2
 
-- Source screenshot: `Week 1 Day 1 Match 1 Game 2 moved NA.png`
+- Source screenshot: `Week 1 Day 1 Match 1 Game 2.png`
 - Source file index: `9`
 - Map: `Rialto`
 - Elapsed time: `19:46`
@@ -73,7 +73,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 3
 
-- Source screenshot: `Week 1 Day 1 Match 1 Game 3 moved NA.png`
+- Source screenshot: `Week 1 Day 1 Match 1 Game 3.png`
 - Source file index: `10`
 - Map: `Suravasa`
 - Elapsed time: `15:19`
@@ -100,7 +100,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 4
 
-- Source screenshot: `Week 1 Day 1 Match 1 Game 4 moved NA.png`
+- Source screenshot: `Week 1 Day 1 Match 1 Game 4.png`
 - Source file index: `11`
 - Map: `Midtown`
 - Elapsed time: `9:57`
@@ -124,3 +124,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | Rokit | DPS | 0 | 0 | 0 | 0 | 0 | 0 |
 | Scyle | Support | 0 | 0 | 0 | 0 | 0 | 0 |
 | Tred | Tank | 0 | 0 | 0 | 0 | 0 | 0 |
+

@@ -19,7 +19,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 1
 
-- Source screenshot: `Week 2 Day 1 Match 1 Game 1 moved NA.png`
+- Source screenshot: `Week 2 Day 1 Match 1 Game 1.png`
 - Source file index: `49`
 - Map: `Lijiang Tower`
 - Elapsed time: `15:27`
@@ -46,7 +46,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 2
 
-- Source screenshot: `Week 2 Day 1 Match 1 Game 2 moved NA.png`
+- Source screenshot: `Week 2 Day 1 Match 1 Game 2.png`
 - Source file index: `50`
 - Map: `Aatlis`
 - Elapsed time: `9:76`
@@ -73,7 +73,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 3
 
-- Source screenshot: `Week 2 Day 1 Match 1 Game 3 moved NA.png`
+- Source screenshot: `Week 2 Day 1 Match 1 Game 3.png`
 - Source file index: `51`
 - Map: `Watchpoint: Gibraltar`
 - Elapsed time: `7:37`
@@ -97,3 +97,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | TR33 | DPS | 14 | 4 | 6 | 13,104 | 0 | 0 |
 | Vega | Support | 12 | 20 | 6 | 10,813 | 16,902 | 5,317 |
 | zeruhh | DPS | 0 | 0 | 0 | 0 | 0 | 0 |
+

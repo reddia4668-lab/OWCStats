@@ -101,7 +101,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 1
 
-- Source screenshot: `스크린샷 2026-04-29 005457.png`
+- Source screenshot: `Playoff Grand Final Game 1.png`
 - Source file index: `manual correction`
 - Map: `Lijiang Tower`
 - Elapsed time: `10:21`
@@ -125,4 +125,5 @@ This file captures the player stat tables shown in the supplied screenshots.
 | Quartz | DPS | 23 | 0 | 7 | 12,241 | 619 | 0 |
 | Simple | Support | 9 | 28 | 5 | 4,160 | 15,672 | 0 |
 | TVNT | Tank | 27 | 17 | 5 | 9,467 | 970 | 10,191 |
+
 

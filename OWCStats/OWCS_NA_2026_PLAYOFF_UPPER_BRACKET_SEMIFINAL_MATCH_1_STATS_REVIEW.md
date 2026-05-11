@@ -19,7 +19,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 1
 
-- Source screenshot: `Playoff Upper Bracket Semifinal Match 1 Game 1 moved NA.png`
+- Source screenshot: `Playoff Upper Bracket Semifinal Match 1 Game 1.png`
 - Source file index: `118`
 - Map: `Busan`
 - Elapsed time: `1:17`
@@ -46,7 +46,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 2
 
-- Source screenshot: `Playoff Upper Bracket Semifinal Match 1 Game 2 moved NA.png`
+- Source screenshot: `Playoff Upper Bracket Semifinal Match 1 Game 2.png`
 - Source file index: `119`
 - Map: `Runasapi`
 - Elapsed time: `9:99`
@@ -73,7 +73,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 3
 
-- Source screenshot: `Playoff Upper Bracket Semifinal Match 1 Game 3 moved NA.png`
+- Source screenshot: `Playoff Upper Bracket Semifinal Match 1 Game 3.png`
 - Source file index: `120`
 - Map: `Aatlis`
 - Elapsed time: `1:14`
@@ -97,3 +97,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | xten | DPS | 12 | 0 | 10 | 7,571 | 0 | 0 |
 | zzz | Support | 3 | 9 | 10 | 2,368 | 12,140 | 0 |
 | Zeb | Tank | 12 | 5 | 7 | 10,214 | 0 | 5,045 |
+

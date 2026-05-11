@@ -20,7 +20,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 3
 
-- Source screenshot: `Playoff Lower Bracket Semifinal Game 3 moved NA.png`
+- Source screenshot: `Playoff Lower Bracket Semifinal Game 3.png`
 - Source file index: `133`
 - Map: `Runasapi`
 - Elapsed time: `11:54`
@@ -47,7 +47,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 1
 
-- Source screenshot: `Playoff Lower Bracket Semifinal Game 1 moved NA.png`
+- Source screenshot: `Playoff Lower Bracket Semifinal Game 1.png`
 - Source file index: `manual correction`
 - Map: `Lijiang Tower`
 - Elapsed time: `8:27`
@@ -71,4 +71,5 @@ This file captures the player stat tables shown in the supplied screenshots.
 | xten | DPS | 7 | 0 | 4 | 9,503 | 637 | 0 |
 | zzz | Support | 4 | 3 | 4 | 1,947 | 13,795 | 0 |
 | Zeb | Tank | 6 | 2 | 7 | 7,731 | 0 | 5,853 |
+
 

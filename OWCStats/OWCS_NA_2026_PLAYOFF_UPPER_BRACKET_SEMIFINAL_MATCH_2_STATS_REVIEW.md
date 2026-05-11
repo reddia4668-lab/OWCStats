@@ -19,7 +19,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 1
 
-- Source screenshot: `Playoff Upper Bracket Semifinal Match 2 Game 1 moved NA.png`
+- Source screenshot: `Playoff Upper Bracket Semifinal Match 2 Game 1.png`
 - Source file index: `121`
 - Map: `Busan`
 - Elapsed time: `17:77`
@@ -46,7 +46,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 2
 
-- Source screenshot: `Playoff Upper Bracket Semifinal Match 2 Game 2 moved NA.png`
+- Source screenshot: `Playoff Upper Bracket Semifinal Match 2 Game 2.png`
 - Source file index: `122`
 - Map: `Blizzard World`
 - Elapsed time: `unread`
@@ -73,7 +73,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 3
 
-- Source screenshot: `Playoff Upper Bracket Semifinal Match 2 Game 3 moved NA.png`
+- Source screenshot: `Playoff Upper Bracket Semifinal Match 2 Game 3.png`
 - Source file index: `123`
 - Map: `Watchpoint: Gibraltar`
 - Elapsed time: `15:74`
@@ -100,7 +100,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 4
 
-- Source screenshot: `Playoff Upper Bracket Semifinal Match 2 Game 4 moved NA.png`
+- Source screenshot: `Playoff Upper Bracket Semifinal Match 2 Game 4.png`
 - Source file index: `124`
 - Map: `Suravasa`
 - Elapsed time: `7:47`
@@ -127,7 +127,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 5
 
-- Source screenshot: `Playoff Upper Bracket Semifinal Match 2 Game 5 moved NA.png`
+- Source screenshot: `Playoff Upper Bracket Semifinal Match 2 Game 5.png`
 - Source file index: `125`
 - Map: `Runasapi`
 - Elapsed time: `9:77`
@@ -151,3 +151,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | Lethal | DPS | 23 | 0 | 2 | 10,619 | 0 | 0 |
 | Sugarfree | DPS | 26 | 0 | 2 | 6,639 | 0 | 0 |
 | UltraViolet | Support | 14 | 23 | 3 | 3,881 | 8,747 | 0 |
+

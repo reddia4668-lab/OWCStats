@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import csv
 import re
 from collections import defaultdict
 from pathlib import Path
@@ -8,6 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DASHBOARD_PATH = ROOT / "owcstats_global_dashboard.html"
+CLEANED_EMEA_NA_PLAYER_STATS_PATH = ROOT / "EMEA_NA_PLAYER_STATS_CLEANED.csv"
 
 POSTSEASON_QUALIFIER_PERIOD = "Seeding Decider & LCQ"
 PERIODS = ["Week 1", "Week 2", "Week 3", "Week 4", POSTSEASON_QUALIFIER_PERIOD, "Playoff"]
@@ -57,6 +59,14 @@ REGIONS = {
     },
 }
 
+TRUSTED_PLAYER_STAT_REGIONS = {"KR", "NA", "EMEA"}
+CLEANED_PLAYER_STAT_REGIONS = {"NA", "EMEA"}
+PLAYER_STAT_DATA_NOTES = {
+    "KR": "KR uses the reviewed markdown player-stat tables.",
+    "NA": "NA uses EMEA_NA_PLAYER_STATS_CLEANED.csv after row-level re-OCR verification.",
+    "EMEA": "EMEA uses EMEA_NA_PLAYER_STATS_CLEANED.csv after row-level re-OCR verification and one manual image review override.",
+}
+
 SPECIAL_PHASE_PATTERNS = [
     (
         POSTSEASON_QUALIFIER_PERIOD,
@@ -94,7 +104,10 @@ def parse_elapsed_to_minutes(text: str) -> float | None:
     match = re.fullmatch(r"(\d+):(\d{1,2})", text.strip())
     if not match:
         return None
-    return int(match.group(1)) + int(match.group(2)) / 60.0
+    seconds = int(match.group(2))
+    if seconds >= 60:
+        return None
+    return int(match.group(1)) + seconds / 60.0
 
 
 def load_canonical_names(roster_path: Path) -> dict[tuple[str, str], str]:
@@ -198,6 +211,46 @@ def parse_review_file(region: str, path: Path, known_teams: set[str]) -> tuple[s
     return period, rows, skipped_unread_tables
 
 
+def load_cleaned_player_stat_rows(region: str, known_teams: set[str]) -> tuple[dict[str, list[dict[str, object]]], int]:
+    raw_by_period: dict[str, list[dict[str, object]]] = {period: [] for period in PERIODS}
+    if not CLEANED_EMEA_NA_PLAYER_STATS_PATH.exists():
+        return raw_by_period, 0
+
+    loaded = 0
+    with CLEANED_EMEA_NA_PLAYER_STATS_PATH.open("r", encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle)
+        for record in reader:
+            if record.get("Region") != region:
+                continue
+            team = str(record.get("Team", ""))
+            if team not in known_teams:
+                continue
+            elapsed = parse_elapsed_to_minutes(str(record.get("Elapsed", "")))
+            if elapsed is None or elapsed <= 0:
+                continue
+            period = infer_period(Path(str(record.get("ReviewFile", ""))), "")
+            if period not in PERIODS:
+                continue
+            raw_by_period[period].append(
+                {
+                    "Region": region,
+                    "Team": team,
+                    "Player": record["Player"],
+                    "Role": record["Role"],
+                    "Minutes": elapsed,
+                    "E": parse_int(record["E"]),
+                    "A": parse_int(record["A"]),
+                    "D": parse_int(record["D"]),
+                    "DMG": parse_int(record["DMG"]),
+                    "H": parse_int(record["H"]),
+                    "MIT": parse_int(record["MIT"]),
+                }
+            )
+            loaded += 1
+
+    return raw_by_period, loaded
+
+
 def aggregate_period_rows(
     raw_rows: list[dict[str, object]], canonical: dict[tuple[str, str], str]
 ) -> list[dict[str, object]]:
@@ -274,31 +327,40 @@ def aggregate_period_rows(
 
 def build_region_period_rows() -> tuple[dict[str, dict[str, list[dict[str, object]]]], dict[str, object]]:
     region_period_rows: dict[str, dict[str, list[dict[str, object]]]] = {
-        region: {period: [] for period in PERIODS} for region in REGIONS
+        region: {period: [] for period in PERIODS} for region in TRUSTED_PLAYER_STAT_REGIONS
     }
     summary: dict[str, object] = {
         "files": {},
         "raw_rows": {},
         "players": {},
         "skipped_unread_game_tables": {},
+        "trusted_regions": sorted(TRUSTED_PLAYER_STAT_REGIONS),
+        "cleaned_regions": sorted(CLEANED_PLAYER_STAT_REGIONS),
+        "data_notes": PLAYER_STAT_DATA_NOTES,
     }
 
     for region, config in REGIONS.items():
+        files = sorted(ROOT.glob(str(config["pattern"])))
+        summary["files"][region] = len(files)
+
         canonical = load_canonical_names(ROOT / str(config["roster"]))
         raw_by_period: dict[str, list[dict[str, object]]] = {period: [] for period in PERIODS}
-        files = sorted(ROOT.glob(str(config["pattern"])))
         skipped = 0
-        for path in files:
-            period, rows, skipped_tables = parse_review_file(region, path, set(config["teams"]))
-            skipped += skipped_tables
-            if period is None:
-                continue
-            raw_by_period[period].extend(rows)
+        if region in CLEANED_PLAYER_STAT_REGIONS:
+            raw_by_period, loaded = load_cleaned_player_stat_rows(region, set(config["teams"]))
+            summary["cleaned_source_rows"] = summary.get("cleaned_source_rows", {})
+            summary["cleaned_source_rows"][region] = loaded
+        else:
+            for path in files:
+                period, rows, skipped_tables = parse_review_file(region, path, set(config["teams"]))
+                skipped += skipped_tables
+                if period is None:
+                    continue
+                raw_by_period[period].extend(rows)
 
         region_period_rows[region] = {
             period: aggregate_period_rows(raw_by_period[period], canonical) for period in PERIODS
         }
-        summary["files"][region] = len(files)
         summary["raw_rows"][region] = sum(len(rows) for rows in raw_by_period.values())
         summary["players"][region] = len(
             {
@@ -313,13 +375,23 @@ def build_region_period_rows() -> tuple[dict[str, dict[str, list[dict[str, objec
 
 
 def render_dashboard(region_period_rows: dict[str, dict[str, list[dict[str, object]]]], summary: dict[str, object]) -> str:
-    region_labels = {region: str(config["label"]) for region, config in REGIONS.items()}
+    region_labels = {
+        region: str(REGIONS[region]["label"])
+        for region in sorted(TRUSTED_PLAYER_STAT_REGIONS)
+        if region in REGIONS
+    }
+    trusted_teams = {
+        team
+        for region in TRUSTED_PLAYER_STAT_REGIONS
+        for team in REGIONS.get(region, {}).get("teams", set())
+    }
+    team_colors = {team: color for team, color in TEAM_COLORS.items() if team in trusted_teams}
     html = CURRENT_STYLE_TEMPLATE
     replacements = {
         "__PERIODS_JSON__": json.dumps(PERIODS, ensure_ascii=False, separators=(",", ":")),
         "__REGION_LABELS_JSON__": json.dumps(region_labels, ensure_ascii=False, separators=(",", ":")),
         "__REGION_PERIOD_ROWS_JSON__": json.dumps(region_period_rows, ensure_ascii=False, separators=(",", ":")),
-        "__TEAM_COLORS_JSON__": json.dumps(TEAM_COLORS, ensure_ascii=False, separators=(",", ":")),
+        "__TEAM_COLORS_JSON__": json.dumps(team_colors, ensure_ascii=False, separators=(",", ":")),
         "__SUMMARY_JSON__": json.dumps(summary, ensure_ascii=False, separators=(",", ":")),
     }
     for marker, value in replacements.items():
@@ -421,6 +493,20 @@ CURRENT_STYLE_TEMPLATE = """<!doctype html>
       margin: 0;
       color: var(--muted);
       line-height: 1.55;
+    }
+    .quality-note {
+      margin-top: 14px;
+      max-width: 900px;
+      padding: 12px 14px;
+      border: 1px solid rgba(255,211,123,0.38);
+      border-radius: 14px;
+      background: rgba(255,211,123,0.10);
+      color: var(--warn);
+      line-height: 1.55;
+      font-size: 13px;
+    }
+    .quality-note strong {
+      color: var(--text);
     }
     .theme-toggle {
       flex: none;
@@ -667,7 +753,8 @@ CURRENT_STYLE_TEMPLATE = """<!doctype html>
     <section class="hero">
       <div>
         <h1>OWCS 2026 Global Player Stats Review</h1>
-        <p>기존 Korea 대시보드 구조를 유지하면서 KR, NA, EMEA 선수 스탯을 지역별로 선택해 합산/비교합니다. 플레이 시간이 읽힌 게임만 분당 지표에 반영됩니다.</p>
+        <p>KR, NA, EMEA 선수 스탯을 지역별로 선택해 비교합니다. 플레이 시간이 읽힌 게임만 분당 지표에 반영됩니다.</p>
+        <div class="quality-note"><strong>Data quality note:</strong> NA/EMEA player stat은 원본 OCR markdown을 그대로 쓰지 않고, 전체 이미지 재OCR과 row-level 검증을 거친 cleaned dataset만 반영합니다. 명백한 열 밀림/전체 0 row만 교체했고 정상 범위 row는 기존 검토값을 유지했습니다.</div>
       </div>
       <button id="themeToggle" class="theme-toggle" type="button">Light Mode</button>
     </section>
@@ -781,7 +868,7 @@ CURRENT_STYLE_TEMPLATE = """<!doctype html>
       <div class="graph-shell">
         <div id="graph"></div>
       </div>
-      <p class="graph-note">그래프는 선택한 역할과 지역에서 조건을 만족하는 모든 선수를 대상으로 하며, 팀별 색상으로 구분됩니다.</p>
+      <p class="graph-note">그래프는 신뢰 승인된 지역에서 조건을 만족하는 모든 선수를 대상으로 하며, 팀별 색상으로 구분됩니다.</p>
     </section>
   </div>
 
@@ -1517,7 +1604,7 @@ HTML_TEMPLATE = """<!doctype html>
     <section class="hero">
       <div>
         <h1>OWCS 2026 Global Player Stats Dashboard</h1>
-        <p>KR, NA, EMEA 선수 스탯을 지역별로 선택해 비교합니다. 플레이 시간이 읽힌 게임만 분당 지표에 반영됩니다.</p>
+        <p>KR, NA, EMEA 선수 스탯을 지역별로 선택해 비교합니다. NA/EMEA는 재OCR 검증 후 정제된 player stat만 반영합니다.</p>
       </div>
       <div class="summary" id="summaryCards"></div>
     </section>

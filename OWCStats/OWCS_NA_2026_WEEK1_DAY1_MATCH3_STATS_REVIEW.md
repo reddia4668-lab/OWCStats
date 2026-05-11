@@ -151,3 +151,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | Ryan | DPS | 0 | 0 | 0 | 0 | 0 | 0 |
 | scuffed | Support | 0 | 0 | 0 | 0 | 0 | 0 |
 | sniper | Tank | 0 | 0 | 0 | 0 | 0 | 0 |
+

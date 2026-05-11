@@ -19,7 +19,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 1
 
-- Source screenshot: `Week 1 Day 2 Match 1 Game 1 moved NA.png`
+- Source screenshot: `Week 1 Day 2 Match 1 Game 1.png`
 - Source file index: `30`
 - Map: `Lijiang Tower`
 - Elapsed time: `1:74`
@@ -46,7 +46,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 2
 
-- Source screenshot: `Week 1 Day 2 Match 1 Game 2 moved NA.png`
+- Source screenshot: `Week 1 Day 2 Match 1 Game 2.png`
 - Source file index: `31`
 - Map: `Rialto`
 - Elapsed time: `9:59`
@@ -73,7 +73,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 3
 
-- Source screenshot: `Week 1 Day 2 Match 1 Game 3 moved NA.png`
+- Source screenshot: `Week 1 Day 2 Match 1 Game 3.png`
 - Source file index: `32`
 - Map: `Aatlis`
 - Elapsed time: `19:99`
@@ -151,3 +151,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | Lethal | DPS | 25 | 2 | 7 | 11,017 | 594 | 258 |
 | Sugarfree | DPS | 28 | 0 | 5 | 8,611 | 0 | 0 |
 | UltraViolet | Support | 13 | 22 | 5 | 4,211 | 9,893 | 0 |
+

@@ -19,7 +19,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 1
 
-- Source screenshot: `Week 3 Day 2 Match 2 Game 1 moved NA.png`
+- Source screenshot: `Week 3 Day 2 Match 2 Game 1.png`
 - Source file index: `103`
 - Map: `Busan`
 - Elapsed time: `8:05`
@@ -46,7 +46,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 2
 
-- Source screenshot: `Week 3 Day 2 Match 2 Game 2 moved NA.png`
+- Source screenshot: `Week 3 Day 2 Match 2 Game 2.png`
 - Source file index: `104`
 - Map: `Numbani`
 - Elapsed time: `7:79`
@@ -73,7 +73,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 3
 
-- Source screenshot: `Week 3 Day 2 Match 2 Game 3 moved NA.png`
+- Source screenshot: `Week 3 Day 2 Match 2 Game 3.png`
 - Source file index: `105`
 - Map: `Suravasa`
 - Elapsed time: `unread`
@@ -97,3 +97,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | Ryan | DPS | 0 | 0 | 0 | 0 | 0 | 0 |
 | scuffed | Support | 0 | 0 | 0 | 0 | 0 | 0 |
 | sniper | Tank | 16 | 0 | 9 | 8,608 | 441 | 861 |
+

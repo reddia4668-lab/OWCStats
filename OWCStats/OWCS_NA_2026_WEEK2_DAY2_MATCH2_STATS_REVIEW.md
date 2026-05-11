@@ -20,7 +20,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 2
 
-- Source screenshot: `Week 2 Day 2 Match 2 Game 2 moved NA.png`
+- Source screenshot: `Week 2 Day 2 Match 2 Game 2.png`
 - Source file index: `64`
 - Map: `Esperanca`
 - Elapsed time: `3:99`
@@ -71,3 +71,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | Ryan | DPS | 16 | 0 | 3 | 7,643 | 293 | 0 |
 | scuffed | Support | 22 | 6 | 2 | 8,178 | 470 | 4,087 |
 | sniper | Tank | 9 | 18 | 3 | 2,806 | 8,418 | 0 |
+

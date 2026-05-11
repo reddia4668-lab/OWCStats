@@ -20,7 +20,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 1
 
-- Source screenshot: `Playoff Lower Bracket Final Game 1 moved NA.png`
+- Source screenshot: `Playoff Lower Bracket Final Game 1.png`
 - Source file index: `145`
 - Map: `Busan`
 - Elapsed time: `8:44`
@@ -47,7 +47,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 2
 
-- Source screenshot: `Playoff Lower Bracket Final Game 2 moved NA.png`
+- Source screenshot: `Playoff Lower Bracket Final Game 2.png`
 - Source file index: `146`
 - Map: `Blizzard World`
 - Elapsed time: `14:55`
@@ -71,3 +71,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | TR33 | DPS | 37 | 0 | 6 | 18,494 | 931 | 0 |
 | Vega | Support | 38 | 0 | 3 | 10,396 | 0 | 0 |
 | zeruhh | DPS | 18 | 33 | 5 | 5,377 | 20,453 | 0 |
+

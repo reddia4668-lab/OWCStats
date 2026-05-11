@@ -47,7 +47,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 2
 
-- Source screenshot: `Playoff Grand Final Game 2 moved NA.png`
+- Source screenshot: `Playoff Grand Final Game 2.png`
 - Source file index: `148`
 - Map: `Midtown`
 - Elapsed time: `10:14`
@@ -74,7 +74,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 3
 
-- Source screenshot: `Playoff Grand Final Game 3 moved NA.png`
+- Source screenshot: `Playoff Grand Final Game 3.png`
 - Source file index: `149`
 - Map: `Rialto`
 - Elapsed time: `19:10`
@@ -101,7 +101,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 4
 
-- Source screenshot: `Playoff Grand Final Game 4 moved NA.png`
+- Source screenshot: `Playoff Grand Final Game 4.png`
 - Source file index: `150`
 - Map: `Suravasa`
 - Elapsed time: `15:55`
@@ -125,3 +125,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | Lethal | DPS | 4 | 0 | 7 | 18,927 | 12,232 | 0 |
 | Sugarfree | DPS | 19 | 6 | 12 | 11,552 | 1,949 | 6,408 |
 | UltraViolet | Support | 0 | 0 | 0 | 0 | 0 | 0 |
+

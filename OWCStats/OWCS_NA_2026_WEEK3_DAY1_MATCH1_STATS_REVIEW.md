@@ -19,7 +19,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 1
 
-- Source screenshot: `Week 3 Day 1 Match 1 Game 1 moved NA.png`
+- Source screenshot: `Week 3 Day 1 Match 1 Game 1.png`
 - Source file index: `82`
 - Map: `Lijiang Tower`
 - Elapsed time: `1:17`
@@ -46,7 +46,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 2
 
-- Source screenshot: `Week 3 Day 1 Match 1 Game 2 moved NA.png`
+- Source screenshot: `Week 3 Day 1 Match 1 Game 2.png`
 - Source file index: `83`
 - Map: `Suravasa`
 - Elapsed time: `3:47`
@@ -73,7 +73,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 3
 
-- Source screenshot: `Week 3 Day 1 Match 1 Game 3 moved NA.png`
+- Source screenshot: `Week 3 Day 1 Match 1 Game 3.png`
 - Source file index: `84`
 - Map: `Blizzard World`
 - Elapsed time: `1:44`
@@ -151,3 +151,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | Lethal | DPS | 8 | 0 | 10 | 10,459 | 570 | 0 |
 | Sugarfree | DPS | 12 | 1 | 7 | 6,838 | 0 | 772 |
 | UltraViolet | Support | 0 | 0 | 0 | 0 | 0 | 0 |
+

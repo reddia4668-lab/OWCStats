@@ -124,3 +124,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | TR33 | DPS | 26 | 0 | 7 | 17,823 | 543 | 0 |
 | Vega | Support | 0 | 0 | 0 | 0 | 0 | 0 |
 | zeruhh | DPS | 18 | 21 | 5 | 9,464 | 11,407 | 49 |
+

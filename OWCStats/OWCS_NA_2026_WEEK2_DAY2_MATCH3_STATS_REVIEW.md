@@ -124,3 +124,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | Rokit | DPS | 23 | 2 | 7 | 9,627 | 11 | 154 |
 | Scyle | Support | 0 | 0 | 0 | 0 | 0 | 0 |
 | Tred | Tank | 24 | 14 | 4 | 8,023 | 3,870 | 11,878 |
+

@@ -73,7 +73,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 3
 
-- Source screenshot: `Playoff Lower Bracket Semifinal Game 2 moved NA.png`
+- Source screenshot: `Playoff Upper Bracket Final Game 3.png`
 - Source file index: `132`
 - Map: `Havana`
 - Elapsed time: `17:59`
@@ -97,3 +97,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | Haku | Support | 18 | 0 | 8 | 15,732 | 756 | 0 |
 | LBBD7 | DPS | 17 | 22 | 14 | 5,938 | 13,513 | 0 |
 | ZIYAD | Tank | 28 | 7 | 8 | 21,347 | 0 | 12,446 |
+

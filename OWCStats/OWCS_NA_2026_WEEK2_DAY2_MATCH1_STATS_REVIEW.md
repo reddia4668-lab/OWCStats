@@ -19,7 +19,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 1
 
-- Source screenshot: `Week 2 Day 2 Match 1 Game 1 moved NA.png`
+- Source screenshot: `Week 2 Day 2 Match 1 Game 1.png`
 - Source file index: `59`
 - Map: `Oasis`
 - Elapsed time: `9:17`
@@ -46,7 +46,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 2
 
-- Source screenshot: `Week 2 Day 2 Match 1 Game 2 moved NA.png`
+- Source screenshot: `Week 2 Day 2 Match 1 Game 2.png`
 - Source file index: `60`
 - Map: `Runasapi`
 - Elapsed time: `unread`
@@ -73,7 +73,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 3
 
-- Source screenshot: `Week 2 Day 2 Match 1 Game 3 moved NA.png`
+- Source screenshot: `Week 2 Day 2 Match 1 Game 3.png`
 - Source file index: `61`
 - Map: `Watchpoint: Gibraltar`
 - Elapsed time: `9:59`
@@ -151,3 +151,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | xten | DPS | 0 | 0 | 0 | 0 | 0 | 0 |
 | zzz | Support | 0 | 0 | 0 | 0 | 0 | 0 |
 | Zeb | Tank | 3 | 5 | 6,783 | 0 | 4,731 | 4 |
+

@@ -20,7 +20,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 2
 
-- Source screenshot: `Week 2 Day 1 Match 2 Game 2 moved NA.png`
+- Source screenshot: `Week 2 Day 1 Match 2 Game 2.png`
 - Source file index: `52`
 - Map: `Rialto`
 - Elapsed time: `12:24`
@@ -47,7 +47,7 @@ This file captures the player stat tables shown in the supplied screenshots.
 
 ## Game 3
 
-- Source screenshot: `Week 2 Day 1 Match 2 Game 3 moved NA.png`
+- Source screenshot: `Week 2 Day 1 Match 2 Game 3.png`
 - Source file index: `53`
 - Map: `Aatlis`
 - Elapsed time: `1:57`
@@ -71,3 +71,4 @@ This file captures the player stat tables shown in the supplied screenshots.
 | Ryan | DPS | 30 | 8 | 4 | 10,132 | 33 | 0 |
 | scuffed | Support | 0 | 0 | 0 | 0 | 0 | 0 |
 | sniper | Tank | 27 | 15 | 4 | 8,416 | 3,216 | 14,131 |
+
