@@ -1,0 +1,51 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_playoff_semifinal_match_2,Playoff Semifinal Match 2,Playoff,1,Playoff Semifinal Match 2 Game 1.png,Lijiang Tower,10:39,10.65,Team Falcons,Checkmate,DPS,1,12,0,3,10744,157,0
+,,,,,,,,,Team Falcons,ChiYo,Support,2,10,7,4,3450,9296,0
+,,,,,,,,,Team Falcons,Fielder,Support,3,13,21,5,5456,13943,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,15,3,3,11121,1152,15223
+,,,,,,,,,Team Falcons,MER1T,DPS,5,17,1,7,15295,429,1313
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,11,9,4,3494,10441,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,11,0,6,8973,255,0
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,8,10,6,6,10571,1008,8955
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,14,0,8,12655,480,1751
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,13,10,4,5277,14101,0
+Korea Stage,korea_playoff_semifinal_match_2,Playoff Semifinal Match 2,Playoff,2,Playoff Semifinal Match 2 Game 2.png,Suravasa,12:05,12.0833,Crazy Raccoon,CH0R0NG,Support,1,24,16,5,5074,9493,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,27,0,10,12675,1682,0
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,3,27,21,6,19282,4090,8884
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,21,3,10,16406,277,1825
+,,,,,,,,,Crazy Raccoon,vigilante,Support,5,17,27,8,6348,16058,0
+,,,,,,,,,Team Falcons,Checkmate,DPS,6,32,0,7,15879,3168,0
+,,,,,,,,,Team Falcons,ChiYo,Support,7,21,17,6,4570,13139,0
+,,,,,,,,,Team Falcons,Fielder,Support,8,17,28,7,7519,16606,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,9,22,12,8,12450,3243,7110
+,,,,,,,,,Team Falcons,MER1T,DPS,10,21,3,9,16849,745,1993
+Korea Stage,korea_playoff_semifinal_match_2,Playoff Semifinal Match 2,Playoff,3,Playoff Semifinal Match 2 Game 3.png,Havana,11:53,11.8833,Team Falcons,Checkmate,DPS,1,13,0,4,8987,186,0
+,,,,,,,,,Team Falcons,ChiYo,Support,2,8,9,4,2547,10114,0
+,,,,,,,,,Team Falcons,Fielder,Support,3,9,10,5,4781,10338,838
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,13,3,2,8257,2975,23838
+,,,,,,,,,Team Falcons,MER1T,DPS,5,10,1,6,13898,298,1456
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,7,12,3,2766,10053,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,15,0,6,10142,190,0
+,,,,,,,,,Crazy Raccoon,MAX,Tank,8,16,10,4,8660,2887,15662
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,13,1,6,13579,431,1827
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,7,8,4,5173,8928,1422
+Korea Stage,korea_playoff_semifinal_match_2,Playoff Semifinal Match 2,Playoff,4,Playoff Semifinal Match 2 Game 4.png,Blizzard World,14:46,14.7667,Team Falcons,Checkmate,DPS,1,16,0,8,11613,261,0
+,,,,,,,,,Team Falcons,ChiYo,Support,2,5,11,9,2472,10867,0
+,,,,,,,,,Team Falcons,Fielder,Support,3,8,11,7,7386,13849,1405
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,14,9,7,7883,3433,20792
+,,,,,,,,,Team Falcons,MER1T,DPS,5,11,0,7,19407,686,1596
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,14,14,5,2477,9344,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,20,0,2,12402,417,0
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,8,18,2,4,9991,2652,7743
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,29,3,4,18713,726,1555
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,11,10,7,6656,9161,1757
+Korea Stage,korea_playoff_semifinal_match_2,Playoff Semifinal Match 2,Playoff,5,Playoff Semifinal Match 2 Game 5.png,Watchpoint: Gibraltar,13:51,13.85,Team Falcons,Checkmate,DPS,1,26,0,8,14821,3430,0
+,,,,,,,,,Team Falcons,ChiYo,Support,2,21,17,5,3270,15282,0
+,,,,,,,,,Team Falcons,Fielder,Support,3,15,19,8,6053,13970,2149
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,23,10,5,10012,4153,21417
+,,,,,,,,,Team Falcons,MER1T,DPS,5,32,1,7,22643,1035,1905
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,12,16,8,3498,9530,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,12,0,14,11160,2208,4596
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,8,24,13,6,15883,3024,8834
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,17,3,11,18994,439,2131
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,16,12,4,9085,9861,2343

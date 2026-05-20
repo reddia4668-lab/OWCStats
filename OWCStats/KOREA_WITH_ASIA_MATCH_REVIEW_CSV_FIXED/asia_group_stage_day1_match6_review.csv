@@ -1,0 +1,31 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Asia Stage,asia_group_stage_day1_match6,Group Stage Day 1 Match 6,Group Stage,1,Group Stage Day 1 Match 6 Game 1.png,Busan,12:28,12.4667,VARREL,KSG,Tank,1,20,10,4,9825,3959,18103
+,,,,,,,,,VARREL,Nico,DPS,2,19,2,10,13074,1503,2482
+,,,,,,,,,VARREL,Qloud,Support,3,8,9,11,5195,6365,1789
+,,,,,,,,,VARREL,Sley,Support,4,12,13,4,3405,12278,0
+,,,,,,,,,VARREL,TOPDRAGON,DPS,5,21,0,1,10991,158,0
+,,,,,,,,,Team Falcons,Checkmate,DPS,6,17,0,4,10401,408,0
+,,,,,,,,,Team Falcons,ChiYo,Support,7,14,14,7,3202,10305,0
+,,,,,,,,,Team Falcons,Fielder,Support,8,7,10,7,6900,6969,1084
+,,,,,,,,,Team Falcons,Hanbin,Tank,9,18,4,8,9466,2647,14182
+,,,,,,,,,Team Falcons,MER1T,DPS,10,18,2,11,14213,688,1731
+Asia Stage,asia_group_stage_day1_match6,Group Stage Day 1 Match 6,Group Stage,2,Group Stage Day 1 Match 6 Game 2.png,Runasapi,11:08,11.1333,Team Falcons,Checkmate,DPS,1,18,0,3,8404,0,0
+,,,,,,,,,Team Falcons,ChiYo,Support,2,12,12,5,1898,9049,0
+,,,,,,,,,Team Falcons,Fielder,Support,3,9,12,5,3156,9074,115
+,,,,,,,,,Team Falcons,MER1T,DPS,4,18,5,7,14133,597,1767
+,,,,,,,,,Team Falcons,SOMEONE,Tank,5,11,10,5,6655,0,5028
+,,,,,,,,,VARREL,KSG,Tank,6,10,7,6,5854,0,6330
+,,,,,,,,,VARREL,Nico,DPS,7,16,1,8,13596,1145,2392
+,,,,,,,,,VARREL,Qloud,Support,8,5,9,6,3088,8777,741
+,,,,,,,,,VARREL,Sley,Support,9,12,10,2,3074,9262,0
+,,,,,,,,,VARREL,TOPDRAGON,DPS,10,10,0,5,7321,105,0
+Asia Stage,asia_group_stage_day1_match6,Group Stage Day 1 Match 6,Group Stage,3,Group Stage Day 1 Match 6 Game 3.png,Blizzard World,15:23,15.3833,VARREL,KSG,Tank,1,19,8,9,12291,3508,20894
+,,,,,,,,,VARREL,Nico,DPS,2,0,0,0,0,0,0
+,,,,,,,,,VARREL,Qloud,Support,3,8,17,12,7606,14436,0
+,,,,,,,,,VARREL,Sley,Support,4,7,13,7,3251,13484,0
+,,,,,,,,,VARREL,TOPDRAGON,DPS,5,15,0,11,9736,228,970
+,,,,,,,,,Team Falcons,Checkmate,DPS,6,27,5,8,14008,411,2955
+,,,,,,,,,Team Falcons,ChiYo,Support,7,25,28,4,4808,9888,1026
+,,,,,,,,,Team Falcons,Fielder,Support,8,14,35,7,5550,17246,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,9,36,20,2,13905,4978,29227
+,,,,,,,,,Team Falcons,MER1T,DPS,10,30,2,7,19788,1537,1020

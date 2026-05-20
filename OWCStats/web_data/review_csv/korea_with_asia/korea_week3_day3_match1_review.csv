@@ -1,0 +1,31 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_week3_day3_match1,Week3 Day 3 Match 1,Regular Season,1,,Lijiang Tower,15:09,15.15,Team Falcons,Checkmate,DPS,1,20,1,12,9468,300,1311
+,,,,,,,,,Team Falcons,ChiYo,Support,2,28,22,7,7583,11495,3545
+,,,,,,,,,Team Falcons,Fielder,Support,3,22,38,12,6362,17958,0
+,,,,,,,,,Team Falcons,MER1T,DPS,4,32,0,12,14912,1268,0
+,,,,,,,,,Team Falcons,SOMEONE,Tank,5,34,13,8,12662,0,12276
+,,,,,,,,,ZAN Esports,A1IEN,DPS,6,30,0,11,14420,191,0
+,,,,,,,,,ZAN Esports,Becky,DPS,7,36,5,11,14855,141,504
+,,,,,,,,,ZAN Esports,HEISER,Tank,8,25,8,14,12520,24,12359
+,,,,,,,,,ZAN Esports,KIVIS,Support,9,24,29,9,7915,14046,0
+,,,,,,,,,ZAN Esports,YangJun,Support,10,23,26,9,5119,10744,3156
+Korea Stage,korea_week3_day3_match1,Week3 Day 3 Match 1,Regular Season,2,,Suravasa,10:22,10.3667,ZAN Esports,A1IEN,DPS,1,19,0,6,12602,854,0
+,,,,,,,,,ZAN Esports,Becky,DPS,2,18,3,6,8203,315,1346
+,,,,,,,,,ZAN Esports,HEISER,Tank,3,16,12,8,8402,0,7781
+,,,,,,,,,ZAN Esports,KIVIS,Support,4,10,19,8,4751,9760,0
+,,,,,,,,,ZAN Esports,YangJun,Support,5,13,14,4,3298,7934,2031
+,,,,,,,,,Team Falcons,Checkmate,DPS,6,18,1,6,7275,763,1311
+,,,,,,,,,Team Falcons,ChiYo,Support,7,21,14,5,4324,8512,3069
+,,,,,,,,,Team Falcons,Fielder,Support,8,10,22,6,2789,11749,0
+,,,,,,,,,Team Falcons,MER1T,DPS,9,22,0,8,11838,746,0
+,,,,,,,,,Team Falcons,SOMEONE,Tank,10,21,13,5,7971,0,7638
+Korea Stage,korea_week3_day3_match1,Week3 Day 3 Match 1,Regular Season,3,,Watchpoint: Gibraltar,12:48,12.8,ZAN Esports,A1IEN,DPS,1,14,0,10,12363,734,46
+,,,,,,,,,ZAN Esports,Becky,DPS,2,11,0,9,8964,66,0
+,,,,,,,,,ZAN Esports,HEISER,Tank,3,16,1,9,12201,2743,11200
+,,,,,,,,,ZAN Esports,KIVIS,Support,4,7,13,11,7217,9483,0
+,,,,,,,,,ZAN Esports,YangJun,Support,5,6,15,12,5487,9070,4795
+,,,,,,,,,Team Falcons,Checkmate,DPS,6,40,0,3,9231,83,0
+,,,,,,,,,Team Falcons,ChiYo,Support,7,26,35,7,6269,12752,4771
+,,,,,,,,,Team Falcons,Fielder,Support,8,11,39,5,3982,12580,0
+,,,,,,,,,Team Falcons,MER1T,DPS,9,30,4,5,15103,165,215
+,,,,,,,,,Team Falcons,SOMEONE,Tank,10,36,25,2,10789,3867,14673

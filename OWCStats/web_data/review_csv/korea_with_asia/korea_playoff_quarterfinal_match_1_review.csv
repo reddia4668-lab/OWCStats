@@ -1,0 +1,41 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_playoff_quarterfinal_match_1,Playoff Quarterfinal Match 1,Playoff,1,Playoff Quarterfinal Match 1 Game 1.png,Lijiang Tower,12:22,12.3667,Team Falcons,Checkmate,DPS,1,29,8,7,10739,45,0
+,,,,,,,,,Team Falcons,ChiYo,Support,2,20,16,5,7919,9028,1890
+,,,,,,,,,Team Falcons,Fielder,Support,3,21,34,5,7981,18018,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,33,19,5,9350,2367,30483
+,,,,,,,,,Team Falcons,MER1T,DPS,5,29,0,8,14505,1066,0
+,,,,,,,,,ZAN Esports,A1IEN,DPS,6,18,0,11,12171,822,0
+,,,,,,,,,ZAN Esports,Becky,DPS,7,19,5,11,11349,0,0
+,,,,,,,,,ZAN Esports,HEISER,Tank,8,18,10,10,13352,2404,6220
+,,,,,,,,,ZAN Esports,KIVIS,Support,9,10,16,9,4524,12536,0
+,,,,,,,,,ZAN Esports,YangJun,Support,10,10,18,9,5058,8702,1568
+Korea Stage,korea_playoff_quarterfinal_match_1,Playoff Quarterfinal Match 1,Playoff,2,Playoff Quarterfinal Match 1 Game 2.png,Runasapi,10:00,10.0,Team Falcons,Checkmate,DPS,1,17,0,3,7382,172,0
+,,,,,,,,,Team Falcons,ChiYo,Support,2,7,9,4,3568,7247,0
+,,,,,,,,,Team Falcons,Fielder,Support,3,7,13,9,4327,6462,317
+,,,,,,,,,Team Falcons,MER1T,DPS,4,19,1,4,11845,310,934
+,,,,,,,,,Team Falcons,SOMEONE,Tank,5,18,7,4,7159,1047,7481
+,,,,,,,,,ZAN Esports,A1IEN,DPS,6,14,0,7,10010,958,1326
+,,,,,,,,,ZAN Esports,Becky,DPS,7,10,0,6,5946,75,0
+,,,,,,,,,ZAN Esports,HEISER,Tank,8,16,6,5,6609,1321,4814
+,,,,,,,,,ZAN Esports,KIVIS,Support,9,7,7,8,5249,3670,487
+,,,,,,,,,ZAN Esports,YangJun,Support,10,5,10,6,1906,5991,0
+Korea Stage,korea_playoff_quarterfinal_match_1,Playoff Quarterfinal Match 1,Playoff,3,Playoff Quarterfinal Match 1 Game 3.png,Havana,10:35,10.5833,Team Falcons,Checkmate,DPS,1,18,0,5,6826,112,0
+,,,,,,,,,Team Falcons,ChiYo,Support,2,17,14,5,2142,7340,0
+,,,,,,,,,Team Falcons,Fielder,Support,3,14,15,5,3852,9753,1394
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,23,13,4,6978,702,9482
+,,,,,,,,,Team Falcons,MER1T,DPS,5,24,3,5,13851,334,1151
+,,,,,,,,,ZAN Esports,A1IEN,DPS,6,19,2,8,12999,654,1885
+,,,,,,,,,ZAN Esports,Becky,DPS,7,10,2,8,5069,883,727
+,,,,,,,,,ZAN Esports,HEISER,Tank,8,13,7,8,8923,0,6275
+,,,,,,,,,ZAN Esports,KIVIS,Support,9,11,10,7,3849,7024,1707
+,,,,,,,,,ZAN Esports,YangJun,Support,10,8,12,7,1709,7273,0
+Korea Stage,korea_playoff_quarterfinal_match_1,Playoff Quarterfinal Match 1,Playoff,4,Playoff Quarterfinal Match 1 Game 4.png,Blizzard World,5:49,5.8167,Team Falcons,Checkmate,DPS,1,10,0,1,3913,24,0
+,,,,,,,,,Team Falcons,ChiYo,Support,2,8,3,3,2441,3717,865
+,,,,,,,,,Team Falcons,Fielder,Support,3,7,13,1,3208,5640,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,10,5,1,4617,795,4449
+,,,,,,,,,Team Falcons,MER1T,DPS,5,9,0,3,5073,0,0
+,,,,,,,,,ZAN Esports,A1IEN,DPS,6,5,0,5,3769,0,0
+,,,,,,,,,ZAN Esports,Becky,DPS,7,6,0,2,4134,130,0
+,,,,,,,,,ZAN Esports,HEISER,Tank,8,3,1,4,4221,1013,4010
+,,,,,,,,,ZAN Esports,KIVIS,Support,9,4,2,3,2671,2501,81
+,,,,,,,,,ZAN Esports,YangJun,Support,10,2,3,4,1599,4191,2244

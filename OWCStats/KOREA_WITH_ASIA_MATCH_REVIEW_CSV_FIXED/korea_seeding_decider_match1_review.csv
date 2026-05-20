@@ -1,0 +1,41 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_seeding_decider_match1,Seeding Decider Match 1,Seeding Decider,1,,Lijiang Tower,11:59,11.9833,ONSIDE GAMING,Attack,Tank,1,13,5,7,10748,3386,11448
+,,,,,,,,,ONSIDE GAMING,IRONY,Support,2,6,7,8,6651,9142,0
+,,,,,,,,,ONSIDE GAMING,Kilo,DPS,3,11,0,10,12450,974,2063
+,,,,,,,,,ONSIDE GAMING,OPENER,Support,4,5,9,6,1419,8426,0
+,,,,,,,,,ONSIDE GAMING,SP1NT,DPS,5,13,5,10,10677,1759,0
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,19,2,6,15846,534,1978
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,21,3,3,8500,1444,5149
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,18,5,7,9600,1287,2222
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,16,14,4,8470,6738,817
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,12,15,1,3412,8767,0
+Korea Stage,korea_seeding_decider_match1,Seeding Decider Match 1,Seeding Decider,2,,Runasapi,12:12,12.2,ONSIDE GAMING,Attack,Tank,1,29,9,5,11638,4540,19875
+,,,,,,,,,ONSIDE GAMING,IRONY,Support,2,8,26,6,5634,13663,0
+,,,,,,,,,ONSIDE GAMING,Kilo,DPS,3,25,0,6,15300,896,0
+,,,,,,,,,ONSIDE GAMING,OPENER,Support,4,18,24,3,5229,11872,3383
+,,,,,,,,,ONSIDE GAMING,SP1NT,DPS,5,22,0,5,9950,41,0
+,,,,,,,,,ZETA DIVISION,Bernar,Tank,6,11,5,8,12049,3475,25121
+,,,,,,,,,ZETA DIVISION,knife,DPS,7,15,1,10,12274,456,0
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,14,1,7,10569,71,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,6,8,8,4265,12995,0
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,16,8,8,9952,10558,4516
+Korea Stage,korea_seeding_decider_match1,Seeding Decider Match 1,Seeding Decider,3,,Blizzard World,17:52,17.8667,ONSIDE GAMING,Attack,Tank,1,25,4,11,15074,2209,16479
+,,,,,,,,,ONSIDE GAMING,IRONY,Support,2,13,22,9,6763,19889,563
+,,,,,,,,,ONSIDE GAMING,Kilo,DPS,3,26,0,12,18631,771,190
+,,,,,,,,,ONSIDE GAMING,OPENER,Support,4,15,23,11,6094,11135,5295
+,,,,,,,,,ONSIDE GAMING,SP1NT,DPS,5,29,0,10,12742,199,0
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,18,1,14,12385,475,190
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,42,6,9,17562,2824,16778
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,37,0,7,11629,137,46
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,17,30,7,6940,16802,1270
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,24,16,12,15153,13625,0
+Korea Stage,korea_seeding_decider_match1,Seeding Decider Match 1,Seeding Decider,4,,Havana,10:27,10.45,ONSIDE GAMING,Attack,Tank,1,12,7,10,11701,1211,6005
+,,,,,,,,,ONSIDE GAMING,IRONY,Support,2,7,9,11,3734,9821,514
+,,,,,,,,,ONSIDE GAMING,Kilo,DPS,3,12,1,13,10541,35,1559
+,,,,,,,,,ONSIDE GAMING,OPENER,Support,4,9,10,12,1954,7188,0
+,,,,,,,,,ONSIDE GAMING,SP1NT,DPS,5,10,0,10,7098,186,544
+,,,,,,,,,ZETA DIVISION,Bernar,Tank,6,36,15,3,12429,745,6315
+,,,,,,,,,ZETA DIVISION,knife,DPS,7,30,2,7,11176,295,1429
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,32,0,1,10533,86,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,24,21,7,4453,7844,119
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,31,25,2,3111,10692,0

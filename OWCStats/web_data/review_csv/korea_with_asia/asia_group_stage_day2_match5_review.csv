@@ -1,0 +1,21 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Asia Stage,asia_group_stage_day2_match5,Group Stage Day 2 Match 5,Group Stage,1,Group Stage Day 2 Match 5 Game 1.png,Lijiang Tower,7:57,7.95,ENTER FORCE.36,Edison,DPS,1,9,0,5,7595,225,0
+,,,,,,,,,ENTER FORCE.36,Gaisen,Support,2,4,10,6,3075,4882,194
+,,,,,,,,,ENTER FORCE.36,HEESUNG,Tank,3,8,2,6,6515,1553,9509
+,,,,,,,,,ENTER FORCE.36,NewJ,DPS,4,10,2,6,8504,366,977
+,,,,,,,,,ENTER FORCE.36,Ydot,Support,5,6,8,5,1345,5809,0
+,,,,,,,,,T1,Bliss,Support,6,9,13,2,1278,6091,0
+,,,,,,,,,T1,DONGHAK,Tank,7,17,7,3,8786,667,2480
+,,,,,,,,,T1,Proud,DPS,8,17,3,5,10093,180,510
+,,,,,,,,,T1,skewed,Support,9,8,10,3,3098,6765,508
+,,,,,,,,,T1,ZEST,DPS,10,14,0,2,7071,132,0
+Asia Stage,asia_group_stage_day2_match5,Group Stage Day 2 Match 5,Group Stage,2,Group Stage Day 2 Match 5 Game 2.png,Blizzard World,16:33,16.55,T1,Bliss,Support,1,10,22,8,4976,13197,1396
+,,,,,,,,,T1,DONGHAK,Tank,2,30,13,6,13084,4035,15913
+,,,,,,,,,T1,Proud,DPS,3,24,4,12,18853,380,1264
+,,,,,,,,,T1,skewed,Support,4,15,13,9,10076,13520,758
+,,,,,,,,,T1,ZEST,DPS,5,28,0,9,12425,1,0
+,,,,,,,,,ENTER FORCE.36,Edison,DPS,6,28,0,4,12715,253,0
+,,,,,,,,,ENTER FORCE.36,Gaisen,Support,7,9,11,12,7006,15984,1218
+,,,,,,,,,ENTER FORCE.36,HEESUNG,Tank,8,17,10,10,15111,1464,14727
+,,,,,,,,,ENTER FORCE.36,NewJ,DPS,9,18,3,12,15929,642,182
+,,,,,,,,,ENTER FORCE.36,Ydot,Support,10,19,4,10,12883,10866,0

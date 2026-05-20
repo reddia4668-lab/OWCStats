@@ -1,0 +1,1371 @@
+﻿Event,MatchId,Match,Phase,Game,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Asia Stage,asia_group_stage_day2_match2,Crazy Raccoon vs Please Not Hero Ban,Group Stage,1,Busan,6:16,6.2667,Crazy Raccoon,CH0R0NG,Support,1,9,11,1,1534,3346,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,17,0,3,5250,105,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,13,1,2,4665,0,7767
+,,,,,,,,Crazy Raccoon,LIP,DPS,4,13,2,4,7877,230,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,6,7,3,2372,3084,72
+Asia Stage,asia_group_stage_day2_match2,Crazy Raccoon vs Please Not Hero Ban,Group Stage,2,Esperanca,5:44,5.7333,Crazy Raccoon,CH0R0NG,Support,1,5,13,2,330,2115,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,15,0,1,4774,0,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,7,4,4,4159,2525,652
+,,,,,,,,Crazy Raccoon,LIP,DPS,4,16,1,3,5170,89,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,10,10,1,4493,3184,214
+Asia Stage,asia_group_stage_day2_match6,Crazy Raccoon vs VARREL,Group Stage,1,Busan,10:23,10.3833,Crazy Raccoon,CH0R0NG,Support,1,5,6,5,2914,7454,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,11,0,6,7361,301,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,10,3,4,9141,2614,10768
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,16,2,10,10710,996,1411
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,7,5,6,4802,6294,994
+Asia Stage,asia_group_stage_day2_match6,Crazy Raccoon vs VARREL,Group Stage,2,Runasapi,10:27,10.45,Crazy Raccoon,CH0R0NG,Support,1,19,13,3,1703,8647,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,24,0,1,8153,84,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,28,15,4,9365,0,6728
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,22,4,6,11358,442,1458
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,13,14,4,2963,7290,963
+Asia Stage,asia_group_stage_day2_match6,Crazy Raccoon vs VARREL,Group Stage,3,Watchpoint: Gibraltar,6:05,6.0833,Crazy Raccoon,CH0R0NG,Support,1,3,4,5,2668,5048,1116
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,3,1,4,4869,240,1352
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,4,2,4,3396,970,10331
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,4,0,5,5316,538,39
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,0,2,4,1724,5092,0
+Asia Stage,asia_group_stage_day2_match5,T1 vs ENTER FORCE.36,Group Stage,1,Lijiang Tower,7:57,7.95,T1,Bliss,Support,1,9,13,2,1278,6091,0
+,,,,,,,,T1,DONGHAK,Tank,2,17,7,3,8786,667,2480
+,,,,,,,,T1,Proud,DPS,3,17,3,5,10093,180,510
+,,,,,,,,T1,skewed,Support,4,8,10,3,3098,6765,508
+,,,,,,,,T1,ZEST,DPS,5,14,0,2,7071,132,0
+Asia Stage,asia_group_stage_day2_match5,T1 vs ENTER FORCE.36,Group Stage,2,Blizzard World,16:33,16.55,T1,Bliss,Support,1,10,22,8,4976,13197,1396
+,,,,,,,,T1,DONGHAK,Tank,2,30,13,6,13084,4035,15913
+,,,,,,,,T1,Proud,DPS,3,24,4,12,18853,380,1264
+,,,,,,,,T1,skewed,Support,4,15,13,9,10076,13520,758
+,,,,,,,,T1,ZEST,DPS,5,28,0,9,12425,1,0
+Asia Stage,asia_group_stage_day1_match2,Team Falcons vs Crazy Raccoon,Group Stage,1,Oasis,8:45,8.75,Crazy Raccoon,CH0R0NG,Support,1,8,10,3,3428,7756,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,14,0,3,7176,161,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,9,4,3,7360,6057,2302
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,18,3,3,13670,423,1121
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,7,17,3,4768,15810,0
+,,,,,,,,Team Falcons,Checkmate,DPS,1,9,0,5,7512,185,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,7,4,4,2209,6389,0
+,,,,,,,,Team Falcons,Fielder,Support,3,7,10,6,5356,9049,62
+,,,,,,,,Team Falcons,Hanbin,Tank,4,11,4,6,12002,2952,9462
+,,,,,,,,Team Falcons,MER1T,DPS,5,12,1,5,12502,561,1185
+Asia Stage,asia_group_stage_day1_match2,Team Falcons vs Crazy Raccoon,Group Stage,2,Watchpoint: Gibraltar,15:58,15.9667,Crazy Raccoon,CH0R0NG,Support,1,31,23,8,6049,12572,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,31,0,11,17960,2101,469
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,32,18,8,19857,2368,8171
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,40,7,11,22129,597,2500
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,22,45,9,8008,22070,0
+,,,,,,,,Team Falcons,Checkmate,DPS,1,31,0,13,18069,3797,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,23,24,9,4373,15180,0
+,,,,,,,,Team Falcons,Fielder,Support,3,21,36,9,9731,19982,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,33,23,9,14597,5501,39026
+,,,,,,,,Team Falcons,MER1T,DPS,5,32,6,14,24626,991,2833
+Asia Stage,asia_group_stage_day2_match4,Team Falcons vs Please Not Hero Ban,Group Stage,1,Lijiang Tower,7:38,7.6333,Team Falcons,Checkmate,DPS,1,17,0,1,5799,103,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,6,10,1,1483,5242,0
+,,,,,,,,Team Falcons,Fielder,Support,3,8,13,1,4449,9505,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,16,12,1,6233,2415,14040
+,,,,,,,,Team Falcons,MER1T,DPS,5,14,0,1,10602,33,356
+Asia Stage,asia_group_stage_day2_match4,Team Falcons vs Please Not Hero Ban,Group Stage,2,Esperanca,8:14,8.2333,Team Falcons,Checkmate,DPS,1,12,1,4,7246,209,2977
+,,,,,,,,Team Falcons,ChiYo,Support,2,11,13,1,3726,4898,834
+,,,,,,,,Team Falcons,Fielder,Support,3,10,16,2,3053,9059,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,22,16,1,7231,2173,13597
+,,,,,,,,Team Falcons,MER1T,DPS,5,21,0,3,9615,89,0
+Asia Stage,asia_group_stage_day1_match6,Team Falcons vs VARREL,Group Stage,1,Busan,12:28,12.4667,Team Falcons,Checkmate,DPS,1,17,0,4,10401,408,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,14,14,7,3202,10305,0
+,,,,,,,,Team Falcons,Fielder,Support,3,7,10,7,6900,6969,1084
+,,,,,,,,Team Falcons,Hanbin,Tank,4,18,4,8,9466,2647,14182
+,,,,,,,,Team Falcons,MER1T,DPS,5,18,2,11,14213,688,1731
+Asia Stage,asia_group_stage_day1_match6,Team Falcons vs VARREL,Group Stage,2,Runasapi,11:08,11.1333,Team Falcons,Checkmate,DPS,1,18,0,3,8404,0,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,12,12,5,1898,9049,0
+,,,,,,,,Team Falcons,Fielder,Support,3,9,12,5,3156,9074,115
+,,,,,,,,Team Falcons,MER1T,DPS,4,18,5,7,14133,597,1767
+,,,,,,,,Team Falcons,SOMEONE,Tank,5,11,10,5,6655,0,5028
+Asia Stage,asia_group_stage_day1_match6,Team Falcons vs VARREL,Group Stage,3,Blizzard World,15:23,15.3833,Team Falcons,Checkmate,DPS,1,27,5,8,14008,411,2955
+,,,,,,,,Team Falcons,ChiYo,Support,2,25,28,4,4808,9888,1026
+,,,,,,,,Team Falcons,Fielder,Support,3,14,35,7,5550,17246,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,36,20,2,13905,4978,29227
+,,,,,,,,Team Falcons,MER1T,DPS,5,30,2,7,19788,1537,1020
+Asia Stage,asia_group_stage_day1_match5,ZETA DIVISION vs ENTER FORCE.36,Group Stage,1,Lijiang Tower,6:29,6.4833,ZETA DIVISION,knife,DPS,1,10,5,2,5651,1622,2795
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,17,5,2,4071,1151,1922
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,22,1,0,5081,0,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,15,14,1,3553,6145,210
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,14,7,2,6648,4179,0
+Asia Stage,asia_group_stage_day1_match5,ZETA DIVISION vs ENTER FORCE.36,Group Stage,2,Aatlis,11:35,11.5833,ZETA DIVISION,Bernar,Tank,1,20,7,6,9348,1789,11780
+,,,,,,,,ZETA DIVISION,knife,DPS,2,28,3,8,14069,459,1294
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,26,0,3,7582,0,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,12,22,7,4224,8148,557
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,22,24,4,3062,9777,0
+Asia Stage,asia_group_stage_day1_match1,ZETA DIVISION vs T1,Group Stage,1,Lijiang Tower,9:20,9.3333,T1,Bliss,Support,1,12,9,3,3608,6018,929
+,,,,,,,,T1,Jasm1ne,Tank,2,15,9,5,8219,1004,7326
+,,,,,,,,T1,Proud,DPS,3,10,0,8,9316,226,490
+,,,,,,,,T1,skewed,Support,4,4,8,8,3418,10130,0
+,,,,,,,,T1,ZEST,DPS,5,14,0,7,8770,800,0
+,,,,,,,,ZETA DIVISION,knife,DPS,1,21,4,5,10226,350,1034
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,17,7,3,8301,1336,3979
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,19,0,4,8796,21,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,10,22,5,5433,9093,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,20,15,6,2495,6380,0
+Asia Stage,asia_group_stage_day1_match1,ZETA DIVISION vs T1,Group Stage,2,Aatlis,13:09,13.15,T1,Bliss,Support,1,19,18,5,4762,9968,0
+,,,,,,,,T1,DONGHAK,Tank,2,36,11,3,13551,2383,11606
+,,,,,,,,T1,Proud,DPS,3,31,4,6,19573,486,2565
+,,,,,,,,T1,skewed,Support,4,21,37,4,7385,15214,0
+,,,,,,,,T1,ZEST,DPS,5,36,0,7,19644,3560,0
+,,,,,,,,ZETA DIVISION,knife,DPS,1,18,4,11,19387,474,2296
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,16,9,7,14384,3635,8703
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,12,0,11,14150,3028,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,9,15,12,7061,13445,452
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,15,13,7,5173,13834,0
+Asia Stage,asia_group_stage_day1_match1,ZETA DIVISION vs T1,Group Stage,3,Blizzard World,12:41,12.6833,T1,Bliss,Support,1,8,7,7,2608,9683,0
+,,,,,,,,T1,DONGHAK,Tank,2,13,4,6,8563,2106,5997
+,,,,,,,,T1,Proud,DPS,3,13,3,13,16154,140,2054
+,,,,,,,,T1,skewed,Support,4,8,9,8,8392,5972,997
+,,,,,,,,T1,ZEST,DPS,5,7,0,5,10138,95,0
+,,,,,,,,ZETA DIVISION,knife,DPS,1,25,2,7,17008,252,2153
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,23,2,3,9943,2512,5794
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,21,0,3,11215,93,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,21,15,5,9747,7606,880
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,17,20,5,2789,10499,0
+Asia Stage,asia_group_stage_day2_match3,ZETA DIVISION vs The Gatos Guapos,Group Stage,1,Busan,6:08,6.1333,ZETA DIVISION,knife,DPS,1,12,1,4,4510,30,0
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,13,5,3,4741,100,1428
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,19,0,3,7648,71,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,13,2,4,3879,1205,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,9,16,1,802,2654,0
+Asia Stage,asia_group_stage_day2_match3,ZETA DIVISION vs The Gatos Guapos,Group Stage,2,Rialto,10:21,10.35,ZETA DIVISION,Bernar,Tank,1,31,4,5,8485,522,3595
+,,,,,,,,ZETA DIVISION,knife,DPS,2,21,3,8,5895,102,60
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,29,6,5,9529,108,200
+,,,,,,,,ZETA DIVISION,Shu,Support,4,21,12,7,6217,3856,150
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,20,17,8,2791,3946,0
+Asia Stage,asia_playoff_lower_bracket_final,Crazy Raccoon vs T1,Playoff,1,Lijiang Tower,12:54,12.9,Crazy Raccoon,CH0R0NG,Support,1,15,17,6,5379,10873,0
+Asia Stage,asia_playoff_upper_bracket_semifinal_2,Crazy Raccoon vs T1,Playoff,1,Lijiang Tower,11:06,11.1,Crazy Raccoon,CH0R0NG,Support,1,15,13,9,3111,8638,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,29,0,6,16379,2414,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,13,0,9,11701,958,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,30,13,7,16018,3418,8873
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,14,6,7,10651,1736,4336
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,20,3,9,14882,695,1732
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,20,2,9,16224,206,2038
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,15,29,8,5208,17350,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,6,9,9,5513,7934,772
+,,,,,,,,T1,Bliss,Support,1,21,13,6,5500,10320,0
+,,,,,,,,T1,Bliss,Support,1,22,22,5,2566,8900,0
+,,,,,,,,T1,DONGHAK,Tank,2,19,12,10,18737,2410,10526
+,,,,,,,,T1,DONGHAK,Tank,2,27,14,7,11920,2650,5899
+,,,,,,,,T1,Proud,DPS,3,22,4,9,18407,428,1600
+,,,,,,,,T1,Proud,DPS,3,34,3,7,14930,250,1574
+,,,,,,,,T1,skewed,Support,4,13,21,9,5816,13805,586
+,,,,,,,,T1,skewed,Support,4,20,22,5,7547,8574,1498
+,,,,,,,,T1,ZEST,DPS,5,25,0,8,12987,1452,0
+,,,,,,,,T1,ZEST,DPS,5,21,0,5,10368,1208,0
+Asia Stage,asia_playoff_lower_bracket_final,Crazy Raccoon vs T1,Playoff,2,Aatlis,8:20,8.3333,Crazy Raccoon,CH0R0NG,Support,1,7,8,4,2225,3520,505
+Asia Stage,asia_playoff_upper_bracket_semifinal_2,Crazy Raccoon vs T1,Playoff,2,Runasapi,10:33,10.55,Crazy Raccoon,CH0R0NG,Support,1,10,12,0,2433,9772,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,12,0,3,7709,320,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,22,0,5,11089,2197,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,12,9,1,6115,2000,12672
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,21,9,3,9898,2369,19033
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,15,2,4,10072,0,411
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,16,4,3,15195,720,1658
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,7,15,4,2726,8759,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,9,11,6,4812,8184,523
+,,,,,,,,T1,Bliss,Support,1,1,8,4,624,5931,0
+,,,,,,,,T1,Bliss,Support,1,2,4,3,1491,11678,0
+,,,,,,,,T1,DONGHAK,Tank,2,11,2,1,5955,1619,3698
+,,,,,,,,T1,DONGHAK,Tank,2,9,4,8,8716,2841,11718
+,,,,,,,,T1,Proud,DPS,3,10,1,4,9673,28,888
+,,,,,,,,T1,Proud,DPS,3,10,1,5,13819,387,1758
+,,,,,,,,T1,skewed,Support,4,3,7,5,3665,6247,0
+,,,,,,,,T1,skewed,Support,4,5,7,8,3650,9503,631
+,,,,,,,,T1,ZEST,DPS,5,11,0,7,4287,311,371
+,,,,,,,,T1,ZEST,DPS,5,10,0,6,7144,1488,0
+Asia Stage,asia_playoff_lower_bracket_final,Crazy Raccoon vs T1,Playoff,3,Watchpoint: Gibraltar,13:35,13.5833,Crazy Raccoon,CH0R0NG,Support,1,14,20,6,6343,9829,3000
+Asia Stage,asia_playoff_upper_bracket_semifinal_2,Crazy Raccoon vs T1,Playoff,3,Watchpoint: Gibraltar,18:44,18.7333,Crazy Raccoon,CH0R0NG,Support,1,48,40,9,6886,16828,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,28,2,4,10435,107,933
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,46,0,12,21032,2988,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,31,15,1,11741,2039,15828
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,49,37,10,29784,4617,10515
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,32,1,6,15394,313,175
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,53,11,10,25354,582,3255
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,14,36,2,4411,20878,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,32,53,11,8970,26362,0
+,,,,,,,,T1,Bliss,Support,1,8,11,12,5810,9191,1965
+,,,,,,,,T1,Bliss,Support,1,29,26,13,5507,14000,0
+,,,,,,,,T1,DONGHAK,Tank,2,13,6,6,11437,1236,10818
+,,,,,,,,T1,DONGHAK,Tank,2,35,23,13,27052,6290,15781
+,,,,,,,,T1,Proud,DPS,3,13,0,13,13334,238,2
+,,,,,,,,T1,Proud,DPS,3,29,1,17,26371,349,3469
+,,,,,,,,T1,skewed,Support,4,7,14,8,5825,13034,0
+,,,,,,,,T1,skewed,Support,4,26,37,14,9469,25094,0
+,,,,,,,,T1,ZEST,DPS,5,13,2,8,10383,94,1283
+,,,,,,,,T1,ZEST,DPS,5,40,0,14,21093,3465,0
+Asia Stage,asia_playoff_upper_bracket_semifinal_2,Crazy Raccoon vs T1,Playoff,4,Blizzard World,13:28,13.4667,Crazy Raccoon,CH0R0NG,Support,1,14,8,9,5011,9873,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,26,0,11,11866,185,276
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,21,7,12,17370,2107,8622
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,15,2,16,12783,128,2000
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,9,15,12,6097,16877,0
+,,,,,,,,T1,Bliss,Support,1,26,29,7,3148,10294,0
+,,,,,,,,T1,DONGHAK,Tank,2,41,29,6,17970,3571,7913
+,,,,,,,,T1,Proud,DPS,3,42,1,7,20926,372,1678
+,,,,,,,,T1,skewed,Support,4,24,35,7,7116,15946,0
+,,,,,,,,T1,ZEST,DPS,5,33,0,5,13273,99,647
+Asia Stage,asia_playoff_upper_bracket_semifinal_2,Crazy Raccoon vs T1,Playoff,5,Havana,11:30,11.5,Crazy Raccoon,CH0R0NG,Support,1,20,19,5,4032,7619,1661
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,20,7,4,10027,0,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,22,3,3,9204,394,14187
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,23,0,5,10122,0,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,8,25,4,3016,15416,0
+,,,,,,,,T1,Bliss,Support,1,3,11,5,3691,6356,1471
+,,,,,,,,T1,DONGHAK,Tank,2,13,3,7,8113,27,18385
+,,,,,,,,T1,Proud,DPS,3,15,0,8,10997,0,0
+,,,,,,,,T1,skewed,Support,4,4,10,5,4495,13948,0
+,,,,,,,,T1,ZEST,DPS,5,13,3,9,9077,75,4
+Asia Stage,asia_playoff_lower_bracket_semifinal,VARREL vs T1,Playoff,1,Busan,6:34,6.5667,T1,Bliss,Support,1,14,14,0,2469,3681,502
+,,,,,,,,T1,DONGHAK,Tank,2,21,11,1,6467,1908,8079
+,,,,,,,,T1,Proud,DPS,3,18,0,1,9144,525,0
+,,,,,,,,T1,skewed,Support,4,13,20,1,3000,10194,0
+,,,,,,,,T1,ZEST,DPS,5,15,3,5,3719,62,296
+Asia Stage,asia_playoff_lower_bracket_semifinal,VARREL vs T1,Playoff,2,Esperanca,10:49,10.8167,T1,Bliss,Support,1,22,22,0,2287,6102,0
+,,,,,,,,T1,DONGHAK,Tank,2,25,14,5,8531,1132,5123
+,,,,,,,,T1,Proud,DPS,3,32,1,3,13564,311,647
+,,,,,,,,T1,skewed,Support,4,16,23,4,4457,6897,325
+,,,,,,,,T1,ZEST,DPS,5,21,0,4,6392,63,0
+Asia Stage,asia_playoff_lower_bracket_semifinal,VARREL vs T1,Playoff,3,Rialto,12:17,12.2833,T1,Bliss,Support,1,14,17,4,3002,7965,0
+,,,,,,,,T1,DONGHAK,Tank,2,22,12,4,10972,3286,17513
+,,,,,,,,T1,Proud,DPS,3,31,2,6,15346,435,1362
+,,,,,,,,T1,skewed,Support,4,12,15,6,5809,9769,879
+,,,,,,,,T1,ZEST,DPS,5,30,0,4,14524,2807,0
+Asia Stage,asia_playoff_grand_final,ZETA DIVISION vs Crazy Raccoon,Playoff,1,Lijiang Tower,14:13,14.2167,Crazy Raccoon,CH0R0NG,Support,1,26,26,11,5924,7944,0
+Asia Stage,asia_playoff_upper_bracket_final,ZETA DIVISION vs Crazy Raccoon,Playoff,1,Lijiang Tower,8:30,8.5,Crazy Raccoon,CH0R0NG,Support,1,9,8,8,1938,6949,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,39,0,11,17527,3123,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,16,0,8,8530,1448,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,35,22,8,20113,3382,8229
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,17,12,9,10184,2173,5579
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,33,3,14,17646,903,1911
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,17,2,6,12020,343,1741
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,23,45,10,8378,20276,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,8,14,7,3205,8376,1300
+,,,,,,,,ZETA DIVISION,knife,DPS,1,31,8,14,16439,382,1746
+,,,,,,,,ZETA DIVISION,knife,DPS,1,20,2,7,10565,173,1440
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,34,20,11,20933,5245,10435
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,25,13,5,11685,1712,4129
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,32,0,11,14701,2405,0
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,25,0,5,10297,1665,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,25,31,12,8627,9410,1115
+,,,,,,,,ZETA DIVISION,Shu,Support,4,15,19,7,4868,5344,505
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,31,21,8,7637,12145,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,15,18,4,1894,7717,0
+Asia Stage,asia_playoff_grand_final,ZETA DIVISION vs Crazy Raccoon,Playoff,2,Blizzard World,15:09,15.15,Crazy Raccoon,CH0R0NG,Support,1,23,21,6,3938,12028,0
+Asia Stage,asia_playoff_upper_bracket_final,ZETA DIVISION vs Crazy Raccoon,Playoff,2,Midtown,14:01,14.0167,Crazy Raccoon,CH0R0NG,Support,1,13,13,9,8535,8773,1352
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,31,0,6,14865,351,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,22,4,6,10905,97,901
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,32,8,5,10613,2720,6452
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,21,10,4,11094,3802,18602
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,37,6,5,24137,435,2717
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,24,2,6,13834,359,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,13,19,7,7688,11730,1289
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,9,23,2,4777,18325,655
+,,,,,,,,ZETA DIVISION,knife,DPS,1,19,3,13,20030,328,2608
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,18,8,6,13254,2982,21390
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,15,3,8,9605,2867,5868
+,,,,,,,,ZETA DIVISION,knife,DPS,2,16,1,9,12009,1222,689
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,11,0,8,14364,254,0
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,12,0,6,9259,893,3209
+,,,,,,,,ZETA DIVISION,Shu,Support,4,7,10,12,8514,9673,1443
+,,,,,,,,ZETA DIVISION,Shu,Support,4,6,10,9,6120,12552,937
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,18,15,7,4500,11222,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,7,3,10,7435,10523,180
+Asia Stage,asia_playoff_grand_final,ZETA DIVISION vs Crazy Raccoon,Playoff,3,Havana,14:49,14.8167,Crazy Raccoon,CH0R0NG,Support,1,14,16,12,4807,11592,0
+Asia Stage,asia_playoff_upper_bracket_final,ZETA DIVISION vs Crazy Raccoon,Playoff,3,Suravasa,11:31,11.5167,Crazy Raccoon,CH0R0NG,Support,1,13,13,10,4370,8497,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,22,0,13,12201,2556,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,12,0,13,8308,1362,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,29,17,11,17057,3484,16972
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,17,11,7,15811,2596,7115
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,24,3,12,20613,216,1857
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,16,6,13,12476,244,1953
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,13,28,14,6319,17797,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,12,19,8,4436,17759,0
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,33,20,6,16025,2733,19714
+,,,,,,,,ZETA DIVISION,knife,DPS,1,24,4,8,14614,381,1286
+,,,,,,,,ZETA DIVISION,knife,DPS,2,42,3,11,18211,290,1636
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,36,22,4,17731,2836,12675
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,46,0,4,17405,2578,0
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,33,0,7,14162,2324,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,20,42,10,6770,17031,81
+,,,,,,,,ZETA DIVISION,Shu,Support,4,27,30,6,6498,8295,1757
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,32,26,9,11281,13654,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,30,21,2,4134,10547,0
+Asia Stage,asia_playoff_grand_final,ZETA DIVISION vs Crazy Raccoon,Playoff,4,Runasapi,9:40,9.6667,Crazy Raccoon,CH0R0NG,Support,1,11,14,9,3939,4956,1509
+Asia Stage,asia_playoff_upper_bracket_final,ZETA DIVISION vs Crazy Raccoon,Playoff,4,Havana,5:30,5.5,Crazy Raccoon,CH0R0NG,Support,1,2,1,6,1968,4504,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,18,0,6,7733,14,709
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,3,0,4,2605,105,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,23,4,6,7174,1990,10350
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,4,2,4,4586,0,8986
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,20,0,8,10374,652,0
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,4,0,5,4060,178,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,5,17,6,2453,11509,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,1,2,2,1360,6198,416
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,21,5,5,10025,551,17069
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,9,2,1,5821,0,8234
+,,,,,,,,ZETA DIVISION,knife,DPS,2,20,0,7,7568,600,122
+,,,,,,,,ZETA DIVISION,knife,DPS,2,8,0,2,4654,296,0
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,18,5,4,8369,160,2648
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,15,0,0,4329,0,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,10,12,8,3268,9281,547
+,,,,,,,,ZETA DIVISION,Shu,Support,4,9,10,1,2122,4008,290
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,15,11,8,7799,5511,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,8,3,2,4598,4298,0
+Asia Stage,asia_playoff_grand_final,ZETA DIVISION vs Crazy Raccoon,Playoff,5,Suravasa,10:22,10.3667,Crazy Raccoon,CH0R0NG,Support,1,27,22,2,3472,8881,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,31,0,8,12407,2271,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,32,20,5,12836,3272,6745
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,34,6,5,15396,388,1473
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,16,37,8,4773,13042,0
+,,,,,,,,ZETA DIVISION,knife,DPS,1,17,2,12,12384,392,1531
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,24,15,8,12959,3444,7448
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,19,0,8,12479,1864,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,11,16,8,5274,8172,1880
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,17,20,9,2786,9613,0
+Asia Stage,asia_playoff_grand_final,ZETA DIVISION vs Crazy Raccoon,Playoff,6,Oasis,16:27,16.45,Crazy Raccoon,CH0R0NG,Support,1,32,35,7,5599,13124,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,46,0,9,17851,3109,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,41,34,8,18377,4708,7659
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,36,8,11,21751,1064,2238
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,32,44,9,6919,20014,0
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,25,17,12,19695,3445,7792
+,,,,,,,,ZETA DIVISION,knife,DPS,2,28,4,15,19496,565,2577
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,28,0,11,16424,2181,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,16,29,11,7470,16434,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,32,24,7,6169,13439,0
+Asia Stage,asia_playoff_grand_final,ZETA DIVISION vs Crazy Raccoon,Playoff,7,Watchpoint: Gibraltar,16:40,16.6667,Crazy Raccoon,CH0R0NG,Support,1,18,15,7,5419,11589,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,24,5,13,12327,287,5104
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,17,8,9,13455,2846,14858
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,22,2,10,19562,433,2182
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,9,22,10,6056,20760,0
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,34,20,7,15504,3306,21687
+,,,,,,,,ZETA DIVISION,knife,DPS,2,25,3,9,18331,54,1821
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,34,2,9,16034,288,3372
+,,,,,,,,ZETA DIVISION,Shu,Support,4,17,25,7,8934,12745,2017
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,27,17,7,4346,13994,0
+Asia Stage,asia_playoff_upper_bracket_semifinal_1,ZETA DIVISION vs VARREL,Playoff,1,Lijiang Tower,8:00,8.0,ZETA DIVISION,knife,DPS,1,12,1,7,10248,0,1094
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,7,1,6,6286,671,7077
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,9,1,6,6108,1205,1132
+,,,,,,,,ZETA DIVISION,Shu,Support,4,6,6,6,4786,3383,902
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,4,7,7,1702,5003,0
+Asia Stage,asia_playoff_upper_bracket_semifinal_1,ZETA DIVISION vs VARREL,Playoff,2,Blizzard World,10:10,10.1667,ZETA DIVISION,knife,DPS,1,32,3,4,13627,118,1381
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,28,7,0,6385,2121,4207
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,22,0,0,8648,42,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,18,17,6,5618,5316,591
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,19,26,1,2407,8211,0
+Asia Stage,asia_playoff_upper_bracket_semifinal_1,ZETA DIVISION vs VARREL,Playoff,3,Esperanca,10:23,10.3833,ZETA DIVISION,knife,DPS,1,9,1,10,11204,351,1490
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,8,3,7,6916,694,10135
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,9,0,4,7710,0,2069
+,,,,,,,,ZETA DIVISION,Shu,Support,4,6,12,7,6399,6531,659
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,8,7,6,2063,7374,0
+Asia Stage,asia_playoff_upper_bracket_semifinal_1,ZETA DIVISION vs VARREL,Playoff,4,Havana,15:41,15.6833,ZETA DIVISION,Bernar,Tank,1,29,10,7,15472,4854,26021
+,,,,,,,,ZETA DIVISION,knife,DPS,2,26,2,12,16236,379,1789
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,24,0,6,13646,1349,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,16,25,11,8491,12558,2102
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,19,18,12,4753,12106,0
+Asia Stage,asia_playoff_upper_bracket_semifinal_1,ZETA DIVISION vs VARREL,Playoff,5,Busan,11:44,11.7333,ZETA DIVISION,Bernar,Tank,1,25,11,6,9571,2787,9877
+,,,,,,,,ZETA DIVISION,knife,DPS,2,18,1,6,10626,1240,2819
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,21,0,3,11097,1034,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,7,10,4,4988,10086,598
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,12,1,8,10206,6317,0
+Korea Stage,korea_lcq_day1_match1,Lcq Day 1 Match 1,LCQ,1,Lijiang Tower,13:07,13.1167,T1,Bliss,Support,1,17,17,5,4419,6165,1361
+,,,,,,,,T1,DONGHAK,Tank,2,29,10,5,13348,2261,9505
+,,,,,,,,T1,Proud,DPS,3,25,0,7,15233,1107,0
+,,,,,,,,T1,skewed,Support,4,17,30,4,6132,15456,0
+,,,,,,,,T1,ZEST,DPS,5,27,2,5,12654,94,1439
+Korea Stage,korea_lcq_day1_match1,Lcq Day 1 Match 1,LCQ,2,Esperanca,6:37,6.6167,T1,Bliss,Support,1,7,18,0,667,3337,0
+,,,,,,,,T1,DONGHAK,Tank,2,14,5,0,5114,1314,2755
+,,,,,,,,T1,Proud,DPS,3,19,0,1,8423,0,748
+,,,,,,,,T1,skewed,Support,4,13,9,2,4272,4047,315
+,,,,,,,,T1,ZEST,DPS,5,20,0,1,6543,0,0
+Korea Stage,korea_lcq_day1_match1,Lcq Day 1 Match 1,LCQ,3,Havana,6:07,6.1167,T1,Bliss,Support,1,11,12,0,1025,5020,0
+,,,,,,,,T1,DONGHAK,Tank,2,11,7,3,4080,338,5505
+,,,,,,,,T1,Proud,DPS,3,14,0,2,7753,0,684
+,,,,,,,,T1,skewed,Support,4,7,9,2,2698,4484,499
+,,,,,,,,T1,ZEST,DPS,5,12,1,2,3939,87,0
+Korea Stage,korea_playoff_semifinal_match_2,Crazy Raccoon vs Team Falcons,Playoff,1,Lijiang Tower,10:39,10.65,Crazy Raccoon,CH0R0NG,Support,1,11,9,4,3494,10441,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,11,0,6,8973,255,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,10,6,6,10571,1008,8955
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,14,0,8,12655,480,1751
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,13,10,4,5277,14101,0
+,,,,,,,,Team Falcons,Checkmate,DPS,1,12,0,3,10744,157,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,10,7,4,3450,9296,0
+,,,,,,,,Team Falcons,Fielder,Support,3,13,21,5,5456,13943,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,15,3,3,11121,1152,15223
+,,,,,,,,Team Falcons,MER1T,DPS,5,17,1,7,15295,429,1313
+Korea Stage,korea_playoff_semifinal_match_2,Crazy Raccoon vs Team Falcons,Playoff,2,Suravasa,12:05,12.0833,Crazy Raccoon,CH0R0NG,Support,1,24,16,5,5074,9493,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,27,0,10,12675,1682,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,27,21,6,19282,4090,8884
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,21,3,10,16406,277,1825
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,17,27,8,6348,16058,0
+,,,,,,,,Team Falcons,Checkmate,DPS,1,32,0,7,15879,3168,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,21,17,6,4570,13139,0
+,,,,,,,,Team Falcons,Fielder,Support,3,17,28,7,7519,16606,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,22,12,8,12450,3243,7110
+,,,,,,,,Team Falcons,MER1T,DPS,5,21,3,9,16849,745,1993
+Korea Stage,korea_playoff_semifinal_match_2,Crazy Raccoon vs Team Falcons,Playoff,3,Havana,11:53,11.8833,Crazy Raccoon,CH0R0NG,Support,1,7,12,3,2766,10053,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,15,0,6,10142,190,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,16,10,4,8660,2887,15662
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,13,1,6,13579,431,1827
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,7,8,4,5173,8928,1422
+,,,,,,,,Team Falcons,Checkmate,DPS,1,13,0,4,8987,186,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,8,9,4,2547,10114,0
+,,,,,,,,Team Falcons,Fielder,Support,3,9,10,5,4781,10338,838
+,,,,,,,,Team Falcons,Hanbin,Tank,4,13,3,2,8257,2975,23838
+,,,,,,,,Team Falcons,MER1T,DPS,5,10,1,6,13898,298,1456
+Korea Stage,korea_playoff_semifinal_match_2,Crazy Raccoon vs Team Falcons,Playoff,4,Blizzard World,14:46,14.7667,Crazy Raccoon,CH0R0NG,Support,1,14,14,5,2477,9344,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,20,0,2,12402,417,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,18,2,4,9991,2652,7743
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,29,3,4,18713,726,1555
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,11,10,7,6656,9161,1757
+,,,,,,,,Team Falcons,Checkmate,DPS,1,16,0,8,11613,261,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,5,11,9,2472,10867,0
+,,,,,,,,Team Falcons,Fielder,Support,3,8,11,7,7386,13849,1405
+,,,,,,,,Team Falcons,Hanbin,Tank,4,14,9,7,7883,3433,20792
+,,,,,,,,Team Falcons,MER1T,DPS,5,11,0,7,19407,686,1596
+Korea Stage,korea_playoff_semifinal_match_2,Crazy Raccoon vs Team Falcons,Playoff,5,Watchpoint: Gibraltar,13:51,13.85,Crazy Raccoon,CH0R0NG,Support,1,12,16,8,3498,9530,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,12,0,14,11160,2208,4596
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,24,13,6,15883,3024,8834
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,17,3,11,18994,439,2131
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,16,12,4,9085,9861,2343
+,,,,,,,,Team Falcons,Checkmate,DPS,1,26,0,8,14821,3430,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,21,17,5,3270,15282,0
+,,,,,,,,Team Falcons,Fielder,Support,3,15,19,8,6053,13970,2149
+,,,,,,,,Team Falcons,Hanbin,Tank,4,23,10,5,10012,4153,21417
+,,,,,,,,Team Falcons,MER1T,DPS,5,32,1,7,22643,1035,1905
+Korea Stage,korea_playoff_quarterfinal_match_2,ONSIDE GAMING vs T1,Playoff,1,Oasis,14:08,14.1333,T1,Bliss,Support,1,8,17,5,3649,8790,1314
+,,,,,,,,T1,DONGHAK,Tank,2,29,20,6,10728,5559,27501
+,,,,,,,,T1,Proud,DPS,3,30,0,5,18612,689,0
+,,,,,,,,T1,skewed,Support,4,8,25,3,5969,18179,0
+,,,,,,,,T1,ZEST,DPS,5,26,4,7,13378,0,0
+Korea Stage,korea_playoff_quarterfinal_match_2,ONSIDE GAMING vs T1,Playoff,2,Havana,18:57,18.95,T1,Bliss,Support,1,36,33,11,6760,15628,3809
+,,,,,,,,T1,DONGHAK,Tank,2,38,13,7,21022,255,17013
+,,,,,,,,T1,Proud,DPS,3,47,0,11,26103,1723,2
+,,,,,,,,T1,skewed,Support,4,22,43,6,8318,31854,0
+,,,,,,,,T1,ZEST,DPS,5,36,2,11,13333,320,522
+Korea Stage,korea_playoff_quarterfinal_match_2,ONSIDE GAMING vs T1,Playoff,3,Numbani,16:11,16.1833,T1,Bliss,Support,1,18,24,4,3107,12552,0
+,,,,,,,,T1,DONGHAK,Tank,2,31,6,5,11764,2694,11729
+,,,,,,,,T1,Proud,DPS,3,30,2,8,21979,596,2546
+,,,,,,,,T1,skewed,Support,4,11,12,5,8914,11140,2439
+,,,,,,,,T1,ZEST,DPS,5,29,0,3,13625,190,0
+Korea Stage,korea_playoff_quarterfinal_match_2,ONSIDE GAMING vs T1,Playoff,4,Esperanca,10:07,10.1167,T1,Bliss,Support,1,6,15,5,811,6941,0
+,,,,,,,,T1,DONGHAK,Tank,2,20,4,1,6271,2016,4191
+,,,,,,,,T1,Proud,DPS,3,16,1,7,12440,401,1610
+,,,,,,,,T1,skewed,Support,4,10,12,3,5265,6351,998
+,,,,,,,,T1,ZEST,DPS,5,20,0,2,7406,44,0
+Korea Stage,korea_playoff_third_place_match,T1 vs Crazy Raccoon,Playoff,1,Busan,9:34,9.5667,Crazy Raccoon,CH0R0NG,Support,1,16,20,3,2277,6749,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,17,0,4,5883,225,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,20,8,4,8642,2134,6066
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,20,5,5,11391,472,1514
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,16,16,5,4185,8155,912
+,,,,,,,,T1,Bliss,Support,1,10,14,5,1897,6071,0
+,,,,,,,,T1,DONGHAK,Tank,2,13,1,6,7771,1199,4564
+,,,,,,,,T1,Proud,DPS,3,17,2,8,12646,32,1182
+,,,,,,,,T1,skewed,Support,4,7,6,6,4173,6551,710
+,,,,,,,,T1,ZEST,DPS,5,15,0,4,6312,236,0
+Korea Stage,korea_playoff_third_place_match,T1 vs Crazy Raccoon,Playoff,2,Havana,13:46,13.7667,Crazy Raccoon,CH0R0NG,Support,1,16,18,6,3074,11127,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,24,0,6,8000,56,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,26,12,4,13340,3730,21897
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,24,1,11,13623,223,2270
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,14,12,5,5801,11633,1554
+,,,,,,,,T1,Bliss,Support,1,13,12,5,3072,9360,0
+,,,,,,,,T1,Jasm1ne,Tank,2,20,9,6,11965,2414,24743
+,,,,,,,,T1,Proud,DPS,3,18,3,11,15033,143,1463
+,,,,,,,,T1,skewed,Support,4,13,13,9,6269,8892,870
+,,,,,,,,T1,ZEST,DPS,5,19,0,7,9667,22,0
+Korea Stage,korea_playoff_third_place_match,T1 vs Crazy Raccoon,Playoff,3,Numbani,15:58,15.9667,Crazy Raccoon,CH0R0NG,Support,1,13,16,6,2876,14922,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,19,0,9,11305,122,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,16,11,7,12512,144,12469
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,27,5,13,20768,209,2735
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,11,11,7,5790,13791,1163
+,,,,,,,,T1,Bliss,Support,1,18,23,4,2326,12898,0
+,,,,,,,,T1,Jasm1ne,Tank,2,20,10,10,10080,2760,14363
+,,,,,,,,T1,Proud,DPS,3,27,3,10,19906,133,2633
+,,,,,,,,T1,skewed,Support,4,15,18,8,5870,12063,1217
+,,,,,,,,T1,ZEST,DPS,5,30,0,5,12885,111,0
+Korea Stage,korea_playoff_third_place_match,T1 vs Crazy Raccoon,Playoff,4,Aatlis,14:10,14.1667,Crazy Raccoon,CH0R0NG,Support,1,14,15,9,6769,6860,2011
+,,,,,,,,Crazy Raccoon,LIP,DPS,2,13,0,10,12606,0,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,16,7,8,10004,3529,22639
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,17,0,10,9908,45,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,4,16,10,5343,12722,0
+,,,,,,,,T1,Bliss,Support,1,17,16,5,5820,9971,2448
+,,,,,,,,T1,DONGHAK,Tank,2,26,7,4,11801,2114,11989
+,,,,,,,,T1,Proud,DPS,3,26,0,9,12821,0,0
+,,,,,,,,T1,skewed,Support,4,16,26,4,7903,15692,0
+,,,,,,,,T1,ZEST,DPS,5,25,0,2,9159,172,0
+Korea Stage,korea_playoff_third_place_match,T1 vs Crazy Raccoon,Playoff,5,Runasapi,5:30,5.5,Crazy Raccoon,CH0R0NG,Support,1,10,7,1,2457,4024,1166
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,13,5,2,5192,0,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,14,4,0,6560,487,2300
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,12,0,1,6147,393,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,7,12,1,1209,8123,0
+,,,,,,,,T1,Bliss,Support,1,3,1,2,2030,3230,1444
+,,,,,,,,T1,DONGHAK,Tank,2,2,1,4,2905,1135,10092
+,,,,,,,,T1,Proud,DPS,3,2,0,4,6843,257,0
+,,,,,,,,T1,skewed,Support,4,1,3,3,2737,7367,0
+,,,,,,,,T1,ZEST,DPS,5,1,0,5,4195,0,20
+Korea Stage,korea_playoff_quarterfinal_match_1,Team Falcons vs ZAN Esports,Playoff,1,Lijiang Tower,12:22,12.3667,Team Falcons,Checkmate,DPS,1,29,8,7,10739,45,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,20,16,5,7919,9028,1890
+,,,,,,,,Team Falcons,Fielder,Support,3,21,34,5,7981,18018,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,33,19,5,9350,2367,30483
+,,,,,,,,Team Falcons,MER1T,DPS,5,29,0,8,14505,1066,0
+Korea Stage,korea_playoff_quarterfinal_match_1,Team Falcons vs ZAN Esports,Playoff,2,Runasapi,10:00,10.0,Team Falcons,Checkmate,DPS,1,17,0,3,7382,172,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,7,9,4,3568,7247,0
+,,,,,,,,Team Falcons,Fielder,Support,3,7,13,9,4327,6462,317
+,,,,,,,,Team Falcons,MER1T,DPS,4,19,1,4,11845,310,934
+,,,,,,,,Team Falcons,SOMEONE,Tank,5,18,7,4,7159,1047,7481
+Korea Stage,korea_playoff_quarterfinal_match_1,Team Falcons vs ZAN Esports,Playoff,3,Havana,10:35,10.5833,Team Falcons,Checkmate,DPS,1,18,0,5,6826,112,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,17,14,5,2142,7340,0
+,,,,,,,,Team Falcons,Fielder,Support,3,14,15,5,3852,9753,1394
+,,,,,,,,Team Falcons,Hanbin,Tank,4,23,13,4,6978,702,9482
+,,,,,,,,Team Falcons,MER1T,DPS,5,24,3,5,13851,334,1151
+Korea Stage,korea_playoff_quarterfinal_match_1,Team Falcons vs ZAN Esports,Playoff,4,Blizzard World,5:49,5.8167,Team Falcons,Checkmate,DPS,1,10,0,1,3913,24,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,8,3,3,2441,3717,865
+,,,,,,,,Team Falcons,Fielder,Support,3,7,13,1,3208,5640,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,10,5,1,4617,795,4449
+,,,,,,,,Team Falcons,MER1T,DPS,5,9,0,3,5073,0,0
+Korea Stage,korea_playoff_semifinal_match_1,ZETA DIVISION vs T1,Playoff,1,Lijiang Tower,6:25,6.4167,T1,Bliss,Support,1,2,3,5,1032,5564,0
+,,,,,,,,T1,DONGHAK,Tank,2,5,3,4,5127,1904,11595
+,,,,,,,,T1,Proud,DPS,3,4,0,8,9617,17,1049
+,,,,,,,,T1,skewed,Support,4,2,5,7,3817,5470,0
+,,,,,,,,T1,ZEST,DPS,5,5,0,6,4596,0,0
+,,,,,,,,ZETA DIVISION,knife,DPS,1,19,0,1,10682,519,1319
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,21,6,1,4908,706,2938
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,15,0,2,4935,0,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,8,18,1,3560,5840,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,8,14,3,1744,5920,0
+Korea Stage,korea_playoff_semifinal_match_1,ZETA DIVISION vs T1,Playoff,2,Runasapi,11:20,11.3333,T1,Bliss,Support,1,14,21,5,4560,7026,1923
+,,,,,,,,T1,DONGHAK,Tank,2,27,15,4,8951,4471,19281
+,,,,,,,,T1,Proud,DPS,3,20,0,7,8976,0,0
+,,,,,,,,T1,skewed,Support,4,12,21,4,4331,13129,0
+,,,,,,,,T1,ZEST,DPS,5,28,6,8,9660,0,0
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,17,6,8,8225,2430,18367
+,,,,,,,,ZETA DIVISION,knife,DPS,2,16,0,10,8880,0,0
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,15,3,6,10851,0,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,3,15,10,4217,7848,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,10,12,6,6151,9022,372
+Korea Stage,korea_playoff_semifinal_match_1,ZETA DIVISION vs T1,Playoff,3,Watchpoint: Gibraltar,13:15,13.25,T1,Bliss,Support,1,11,14,9,4689,10543,4050
+,,,,,,,,T1,DONGHAK,Tank,2,20,5,5,12601,2992,13710
+,,,,,,,,T1,Proud,DPS,3,13,0,8,13863,1440,0
+,,,,,,,,T1,skewed,Support,4,19,20,6,6070,18688,513
+,,,,,,,,T1,ZEST,DPS,5,16,0,7,7295,56,0
+,,,,,,,,ZETA DIVISION,knife,DPS,1,11,0,10,9538,860,75
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,17,7,6,12618,3234,14888
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,20,2,1,11064,432,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,8,12,7,5610,11255,1313
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,18,7,7,13713,8819,0
+Korea Stage,korea_playoff_semifinal_match_1,ZETA DIVISION vs T1,Playoff,4,Numbani,10:28,10.4667,T1,Bliss,Support,1,5,9,7,1205,9067,0
+,,,,,,,,T1,DONGHAK,Tank,2,10,4,6,7671,2070,5675
+,,,,,,,,T1,Proud,DPS,3,11,2,8,10700,122,1386
+,,,,,,,,T1,skewed,Support,4,2,5,7,5165,5667,846
+,,,,,,,,T1,ZEST,DPS,5,7,0,7,7188,289,0
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,25,10,1,8381,1862,13078
+,,,,,,,,ZETA DIVISION,knife,DPS,2,18,2,5,13605,248,1314
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,19,0,2,10008,31,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,11,10,5,7624,7085,1107
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,16,17,4,3122,8983,0
+Korea Stage,korea_playoff_semifinal_match_1,ZETA DIVISION vs T1,Playoff,5,Aatlis,17:40,17.6667,T1,Bliss,Support,1,24,29,9,6992,11125,1602
+,,,,,,,,T1,DONGHAK,Tank,2,33,15,13,13742,658,11772
+,,,,,,,,T1,Proud,DPS,3,37,3,16,19915,361,1029
+,,,,,,,,T1,skewed,Support,4,22,31,10,7534,20183,0
+,,,,,,,,T1,ZEST,DPS,5,29,1,13,14340,750,382
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,35,22,12,13702,378,13798
+,,,,,,,,ZETA DIVISION,knife,DPS,2,32,6,17,21093,0,1944
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,40,4,7,17933,2900,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,19,34,13,7577,16939,1888
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,24,16,13,5739,13339,0
+Korea Stage,korea_playoff_semifinal_match_1,ZETA DIVISION vs T1,Playoff,6,Blizzard World,8:28,8.4667,T1,Bliss,Support,1,1,4,6,839,6128,0
+,,,,,,,,T1,DONGHAK,Tank,2,7,4,7,5467,509,4109
+,,,,,,,,T1,Proud,DPS,3,4,0,8,11981,0,811
+,,,,,,,,T1,skewed,Support,4,4,3,5,6385,5883,581
+,,,,,,,,T1,ZEST,DPS,5,5,0,7,6639,87,100
+,,,,,,,,ZETA DIVISION,knife,DPS,1,22,2,2,12225,0,1263
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,18,1,1,4242,1387,3750
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,16,0,2,7578,111,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,11,12,4,5575,6644,1298
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,11,13,1,1271,7339,0
+Korea Stage,korea_playoff_grand_final,ZETA DIVISION vs Team Falcons,Playoff,1,Lijiang Tower,11:07,11.1167,Team Falcons,Checkmate,DPS,1,10,0,9,7945,158,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,4,11,9,4472,8715,2861
+,,,,,,,,Team Falcons,Fielder,Support,3,8,16,8,4556,7392,625
+,,,,,,,,Team Falcons,Hanbin,Tank,4,13,2,8,5159,2497,11831
+,,,,,,,,Team Falcons,MER1T,DPS,5,18,3,10,12654,573,38
+,,,,,,,,ZETA DIVISION,knife,DPS,1,16,4,7,8013,1350,2030
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,27,11,3,9106,682,8728
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,28,1,4,10082,30,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,14,9,6,5835,4962,360
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,22,5,6,10190,6551,0
+Korea Stage,korea_playoff_grand_final,ZETA DIVISION vs Team Falcons,Playoff,2,Watchpoint: Gibraltar,8:54,8.9,Team Falcons,Checkmate,DPS,1,24,0,1,10071,2150,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,12,7,3,2344,8815,0
+,,,,,,,,Team Falcons,Fielder,Support,3,6,16,4,2658,12336,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,14,7,2,6643,2048,10153
+,,,,,,,,Team Falcons,MER1T,DPS,5,17,1,3,13760,509,1040
+,,,,,,,,ZETA DIVISION,knife,DPS,1,9,0,7,10449,449,1485
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,8,5,3,8319,1494,3951
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,6,0,5,8681,675,1640
+,,,,,,,,ZETA DIVISION,Shu,Support,4,4,6,6,5825,7238,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,4,5,7,2662,7007,0
+Korea Stage,korea_playoff_grand_final,ZETA DIVISION vs Team Falcons,Playoff,3,Blizzard World,16:11,16.1833,Team Falcons,Checkmate,DPS,1,32,0,10,15217,2749,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,13,17,8,4237,15427,0
+,,,,,,,,Team Falcons,Fielder,Support,3,13,24,11,5583,19539,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,26,20,11,16683,3983,9865
+,,,,,,,,Team Falcons,MER1T,DPS,5,30,2,11,22808,590,2421
+,,,,,,,,ZETA DIVISION,knife,DPS,1,36,4,12,22537,330,2309
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,29,19,4,17556,3186,8728
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,27,0,10,18646,2794,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,18,34,12,8136,15090,128
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,25,30,4,5144,12359,0
+Korea Stage,korea_playoff_grand_final,ZETA DIVISION vs Team Falcons,Playoff,4,Esperanca,8:46,8.7667,Team Falcons,Checkmate,DPS,1,12,0,7,4888,0,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,7,6,3,1757,6042,0
+,,,,,,,,Team Falcons,Fielder,Support,3,4,4,6,3342,5299,703
+,,,,,,,,Team Falcons,Hanbin,Tank,4,12,5,5,4643,1729,11719
+,,,,,,,,Team Falcons,MER1T,DPS,5,12,0,7,11171,495,913
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,17,9,3,6419,1992,12053
+,,,,,,,,ZETA DIVISION,knife,DPS,2,10,1,4,8691,467,962
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,17,0,4,5888,0,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,9,7,6,3524,4823,657
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,9,7,4,1919,5803,0
+Korea Stage,korea_playoff_grand_final,ZETA DIVISION vs Team Falcons,Playoff,5,Rialto,15:31,15.5167,Team Falcons,Checkmate,DPS,1,22,3,11,13089,250,2784
+,,,,,,,,Team Falcons,ChiYo,Support,2,12,22,12,4046,11003,980
+,,,,,,,,Team Falcons,Fielder,Support,3,11,23,12,5040,19237,370
+,,,,,,,,Team Falcons,MER1T,DPS,4,27,1,14,20448,1705,892
+,,,,,,,,Team Falcons,SOMEONE,Tank,5,23,11,10,11275,1678,21374
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,30,14,8,12950,2217,18719
+,,,,,,,,ZETA DIVISION,knife,DPS,2,43,2,12,19881,129,2815
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,32,6,5,16480,106,100
+,,,,,,,,ZETA DIVISION,Shu,Support,4,17,28,9,7855,11453,1766
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,27,28,4,4834,15208,0
+Korea Stage,korea_week1_day2_match2,Cheeseburger vs Team Falcons,Regular Season,1,Oasis,6:57,6.95,Team Falcons,Checkmate,DPS,1,9,1,3,5201,123,1298
+,,,,,,,,Team Falcons,ChiYo,Support,2,8,11,0,3862,6658,1360
+,,,,,,,,Team Falcons,Fielder,Support,3,8,16,2,2775,6817,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,18,9,0,6154,2528,10050
+,,,,,,,,Team Falcons,MER1T,DPS,5,14,0,4,5207,0,0
+Korea Stage,korea_week1_day2_match2,Cheeseburger vs Team Falcons,Regular Season,2,Watchpoint: Gibraltar,9:04,9.0667,Team Falcons,Checkmate,DPS,1,18,3,2,8857,150,1479
+,,,,,,,,Team Falcons,ChiYo,Support,2,12,20,2,4393,8811,2580
+,,,,,,,,Team Falcons,Fielder,Support,3,16,25,0,4878,12649,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,23,4,0,9769,1952,12198
+,,,,,,,,Team Falcons,MER1T,DPS,5,20,3,3,9178,0,127
+Korea Stage,korea_week1_day2_match2,Cheeseburger vs Team Falcons,Regular Season,3,Suravasa,6:35,6.5833,Team Falcons,Checkmate,DPS,1,16,2,0,6489,103,877
+,,,,,,,,Team Falcons,ChiYo,Support,2,10,14,0,3316,4853,536
+,,,,,,,,Team Falcons,Fielder,Support,3,12,18,0,3346,7602,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,19,6,0,3520,1272,9265
+,,,,,,,,Team Falcons,MER1T,DPS,5,13,4,1,4959,145,2425
+Korea Stage,korea_week2_day1_match3,Crazy Raccoon vs ONSIDE GAMING,Regular Season,1,Busan,8:03,8.05,Crazy Raccoon,CH0R0NG,Support,1,7,5,4,3562,6358,1393
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,7,0,6,4431,33,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,8,4,5,5421,2634,14886
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,7,0,3,5988,168,401
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,6,6,3,4178,8501,0
+Korea Stage,korea_week2_day1_match3,Crazy Raccoon vs ONSIDE GAMING,Regular Season,2,Havana,15:08,15.1333,Crazy Raccoon,CH0R0NG,Support,1,25,19,5,6950,10878,3994
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,21,1,7,12933,369,512
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,34,15,6,16087,64,14746
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,24,0,6,14205,576,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,15,23,9,4287,15421,0
+Korea Stage,korea_week2_day1_match3,Crazy Raccoon vs ONSIDE GAMING,Regular Season,3,Blizzard World,10:19,10.3167,Crazy Raccoon,CH0R0NG,Support,1,4,7,6,5552,5066,245
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,11,0,4,5976,197,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,8,5,5,7805,2319,18738
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,7,0,8,6632,0,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,3,3,5,3623,9519,1246
+Korea Stage,korea_week2_day1_match3,Crazy Raccoon vs ONSIDE GAMING,Regular Season,4,Runasapi,10:18,10.3,Crazy Raccoon,CH0R0NG,Support,1,26,21,6,5126,7492,2834
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,26,7,6,11914,429,656
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,27,12,5,10164,82,7200
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,24,0,4,8125,0,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,18,27,4,3351,11332,0
+Korea Stage,korea_week2_day1_match3,Crazy Raccoon vs ONSIDE GAMING,Regular Season,5,Rialto,14:00,14.0,Crazy Raccoon,CH0R0NG,Support,1,30,23,8,7488,11895,3114
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,32,3,5,10651,315,1979
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,38,20,6,11864,3052,21276
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,37,6,7,13791,430,3112
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,28,37,5,8580,17840,0
+Korea Stage,korea_week1_day1_match2,Crazy Raccoon vs ZETA DIVISION,Regular Season,1,Busan,11:52,11.8667,Crazy Raccoon,CH0R0NG,Support,1,8,9,5,5792,10452,2175
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,11,1,7,9108,786,4978
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,17,2,5,8304,1010,16879
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,18,0,4,15573,0,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,9,18,6,5434,12158,0
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,16,3,6,12051,1068,8973
+,,,,,,,,ZETA DIVISION,knife,DPS,2,20,4,4,9349,1122,7914
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,17,0,4,11043,634,175
+,,,,,,,,ZETA DIVISION,shu,Support,4,11,17,6,4789,16754,417
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,13,24,4,3695,10529,6440
+Korea Stage,korea_week1_day1_match2,Crazy Raccoon vs ZETA DIVISION,Regular Season,2,Suravasa,10:24,10.4,Crazy Raccoon,CH0R0NG,Support,1,7,9,7,4110,8550,2711
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,6,0,3,5833,201,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,8,3,7,6137,2414,14576
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,12,0,7,7624,388,521
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,5,7,8,3433,9868,0
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,19,10,3,9487,2989,15142
+,,,,,,,,ZETA DIVISION,knife,DPS,2,21,8,5,9092,325,2452
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,18,1,2,8465,21,0
+,,,,,,,,ZETA DIVISION,shu,Support,4,11,10,3,4970,5237,548
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,12,6,6,9798,7012,0
+Korea Stage,korea_week1_day1_match2,Crazy Raccoon vs ZETA DIVISION,Regular Season,3,Havana,18:58,18.9667,Crazy Raccoon,CH0R0NG,Support,1,31,32,9,9919,20309,4640
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,34,2,11,15919,545,7091
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,42,21,6,17337,3828,31719
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,42,3,11,19825,84,3077
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,30,41,7,6524,23066,0
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,19,8,13,17903,1466,22376
+,,,,,,,,ZETA DIVISION,knife,DPS,2,29,6,11,18488,1186,4216
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,26,3,13,14530,14,5117
+,,,,,,,,ZETA DIVISION,shu,Support,4,14,29,10,8171,19920,821
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,30,18,11,15436,16961,2128
+Korea Stage,korea_week1_day1_match2,Crazy Raccoon vs ZETA DIVISION,Regular Season,4,Blizzard World,12:14,12.2333,Crazy Raccoon,CH0R0NG,Support,1,13,13,8,6650,9549,3319
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,14,0,9,9086,148,118
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,16,14,9,15652,2761,6798
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,19,0,9,12689,0,203
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,11,19,8,6159,15025,0
+,,,,,,,,ZETA DIVISION,knife,DPS,1,36,0,5,15804,0,0
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,22,12,5,16164,2367,6314
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,28,0,2,8923,58,0
+,,,,,,,,ZETA DIVISION,shu,Support,4,15,25,6,5547,13020,274
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,19,28,5,6403,14253,2726
+Korea Stage,korea_week1_day2_match1,New Era vs T1,Regular Season,1,Lijiang Tower,6:18,6.3,T1,BLISS,Support,1,12,9,2,2939,6755,1752
+,,,,,,,,T1,JASM1NE,Tank,2,16,7,0,7279,0,6638
+,,,,,,,,T1,PROUD,DPS,3,18,0,4,5745,0,0
+,,,,,,,,T1,SKEWED,Support,4,9,18,3,3418,8311,0
+,,,,,,,,T1,ZEST,DPS,5,15,1,2,5180,29,538
+Korea Stage,korea_week1_day2_match1,New Era vs T1,Regular Season,2,Blizzard World,10:09,10.15,T1,BLISS,Support,1,9,13,3,3254,6672,1346
+,,,,,,,,T1,JASM1NE,Tank,2,13,1,3,10937,931,19333
+,,,,,,,,T1,PROUD,DPS,3,16,0,2,9304,0,0
+,,,,,,,,T1,SKEWED,Support,4,6,12,1,4398,11921,1007
+,,,,,,,,T1,ZEST,DPS,5,18,3,2,6193,49,609
+Korea Stage,korea_week1_day2_match1,New Era vs T1,Regular Season,3,Suravasa,7:33,7.55,T1,BLISS,Support,1,14,14,1,4256,6130,1464
+,,,,,,,,T1,JASM1NE,Tank,2,19,15,1,6033,2174,11414
+,,,,,,,,T1,PROUD,DPS,3,15,0,1,8226,0,0
+,,,,,,,,T1,SKEWED,Support,4,12,14,0,4981,8705,0
+,,,,,,,,T1,ZEST,DPS,5,15,1,3,7898,187,634
+Korea Stage,korea_week1_day3_match2,ONSIDE GAMING vs T1,Regular Season,1,Busan,10:43,10.7167,T1,BLISS,Support,1,7,11,5,5345,9230,2936
+,,,,,,,,T1,JASM1NE,Tank,2,17,9,4,8863,3504,13704
+,,,,,,,,T1,PROUD,DPS,3,15,0,9,13616,1292,0
+,,,,,,,,T1,SKEWED,Support,4,3,14,6,6312,10582,0
+,,,,,,,,T1,ZEST,DPS,5,13,4,8,10109,404,1411
+Korea Stage,korea_week1_day3_match2,ONSIDE GAMING vs T1,Regular Season,2,Rialto,11:36,11.6,T1,BLISS,Support,1,9,13,3,4470,9034,1312
+,,,,,,,,T1,JASM1NE,Tank,2,15,7,6,6866,2598,24865
+,,,,,,,,T1,PROUD,DPS,3,21,0,4,12876,0,0
+,,,,,,,,T1,SKEWED,Support,4,7,17,3,4989,14607,0
+,,,,,,,,T1,ZEST,DPS,5,13,4,6,9029,169,6309
+Korea Stage,korea_week1_day3_match2,ONSIDE GAMING vs T1,Regular Season,3,Aatlis,7:20,7.3333,T1,BLISS,Support,1,17,16,2,2919,5468,1177
+,,,,,,,,T1,JASM1NE,Tank,2,23,6,2,10008,0,6770
+,,,,,,,,T1,PROUD,DPS,3,18,0,2,5779,199,643
+,,,,,,,,T1,SKEWED,Support,4,12,25,1,2651,11126,0
+,,,,,,,,T1,ZEST,DPS,5,18,4,4,5860,50,189
+Korea Stage,korea_week1_day3_match2,ONSIDE GAMING vs T1,Regular Season,4,Numbani,14:16,14.2667,T1,BLISS,Support,1,16,21,5,5866,12105,3441
+,,,,,,,,T1,JASM1NE,Tank,2,26,18,6,12749,4768,22627
+,,,,,,,,T1,PROUD,DPS,3,17,0,9,13696,0,0
+,,,,,,,,T1,SKEWED,Support,4,12,19,7,7602,17272,0
+,,,,,,,,T1,ZEST,DPS,5,20,2,10,10650,498,1520
+Korea Stage,korea_week1_day3_match2,ONSIDE GAMING vs T1,Regular Season,5,Runasapi,10:07,10.1167,T1,BLISS,Support,1,9,19,5,4584,9939,6439
+,,,,,,,,T1,JASM1NE,Tank,2,20,13,5,7841,2896,14355
+,,,,,,,,T1,PROUD,DPS,3,19,0,4,9932,0,0
+,,,,,,,,T1,SKEWED,Support,4,7,16,4,4483,10697,0
+,,,,,,,,T1,ZEST,DPS,5,21,5,4,8008,221,697
+Korea Stage,korea_week2_day1_match2,Poker Face vs ZETA DIVISION,Regular Season,1,Lijiang Tower,9:22,9.3667,ZETA DIVISION,Bernar,Tank,1,20,7,5,6643,0,5751
+,,,,,,,,ZETA DIVISION,knife,DPS,2,19,2,8,8114,0,88
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,20,6,4,9606,0,0
+,,,,,,,,ZETA DIVISION,shu,Support,4,14,12,5,6259,4057,973
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,14,19,4,2290,6440,0
+Korea Stage,korea_week2_day1_match2,Poker Face vs ZETA DIVISION,Regular Season,2,Esperanca,7:31,7.5167,ZETA DIVISION,knife,DPS,1,19,5,3,6419,17,130
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,25,2,3,4643,1093,3167
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,22,0,2,5443,61,0
+,,,,,,,,ZETA DIVISION,shu,Support,4,8,14,4,2856,3283,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,13,10,3,2441,5647,0
+Korea Stage,korea_week2_day1_match2,Poker Face vs ZETA DIVISION,Regular Season,3,Rialto,12:27,12.45,ZETA DIVISION,Bernar,Tank,1,35,20,2,11432,3454,14898
+,,,,,,,,ZETA DIVISION,knife,DPS,2,23,2,7,10861,934,1085
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,18,0,5,8317,2,62
+,,,,,,,,ZETA DIVISION,shu,Support,4,7,9,8,6281,7607,798
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,21,14,5,4585,8614,0
+Korea Stage,korea_week2_day2_match1,Week2 Day 2 Match 1,Regular Season,1,Oasis,6:46,6.7667,Team Falcons,Checkmate,DPS,1,20,4,3,5312,78,977
+,,,,,,,,Team Falcons,ChiYo,Support,2,13,24,2,2810,5782,2793
+,,,,,,,,Team Falcons,Fielder,Support,3,15,23,1,2823,8813,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,21,16,1,6842,0,5110
+,,,,,,,,Team Falcons,MER1T,DPS,5,29,0,3,10439,734,0
+Korea Stage,korea_week2_day2_match1,Week2 Day 2 Match 1,Regular Season,2,Havana,9:14,9.2333,Team Falcons,Checkmate,DPS,1,18,0,1,8764,378,983
+,,,,,,,,Team Falcons,ChiYo,Support,2,9,16,2,4167,8213,3372
+,,,,,,,,Team Falcons,Fielder,Support,3,6,10,2,2375,10202,541
+,,,,,,,,Team Falcons,Hanbin,Tank,4,12,3,1,4871,1840,20139
+,,,,,,,,Team Falcons,MER1T,DPS,5,17,0,1,11996,345,0
+Korea Stage,korea_week2_day2_match1,Week2 Day 2 Match 1,Regular Season,3,Midtown,9:07,9.1167,Team Falcons,Checkmate,DPS,1,12,2,3,7238,8,4118
+,,,,,,,,Team Falcons,ChiYo,Support,2,15,8,0,5066,6522,1091
+,,,,,,,,Team Falcons,Fielder,Support,3,3,14,2,2892,10370,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,19,7,0,6220,1779,15433
+,,,,,,,,Team Falcons,MER1T,DPS,5,14,0,2,9212,101,28
+Korea Stage,korea_week2_day2_match2,Week2 Day 2 Match 2,Regular Season,1,Oasis,9:02,9.0333,T1,Bliss,Support,1,20,22,0,3159,5987,717
+,,,,,,,,T1,Jasm1ne,Tank,2,25,6,1,7959,0,6084
+,,,,,,,,T1,Proud,DPS,3,30,0,5,8045,0,0
+,,,,,,,,T1,skewed,Support,4,17,30,2,3941,9217,0
+,,,,,,,,T1,ZEST,DPS,5,20,2,2,5620,559,278
+Korea Stage,korea_week2_day2_match2,Week2 Day 2 Match 2,Regular Season,2,Numbani,13:49,13.8167,T1,Bliss,Support,1,15,16,2,4374,9058,2020
+,,,,,,,,T1,Jasm1ne,Tank,2,21,4,5,11675,0,10204
+,,,,,,,,T1,Proud,DPS,3,27,0,5,15684,502,0
+,,,,,,,,T1,skewed,Support,4,13,25,3,5378,15677,0
+,,,,,,,,T1,ZEST,DPS,5,23,2,5,9272,485,915
+Korea Stage,korea_week2_day2_match2,Week2 Day 2 Match 2,Regular Season,3,Esperanca,6:45,6.75,T1,Bliss,Support,1,15,11,0,2977,5092,1137
+,,,,,,,,T1,Jasm1ne,Tank,2,19,16,1,4871,1512,9078
+,,,,,,,,T1,Proud,DPS,3,20,0,2,7601,0,0
+,,,,,,,,T1,skewed,Support,4,13,17,0,4011,7171,0
+,,,,,,,,T1,ZEST,DPS,5,17,3,1,6105,238,2958
+Korea Stage,korea_week2_day2_match3,Week2 Day 2 Match 3,Regular Season,1,Lijiang Tower,7:42,7.7,Crazy Raccoon,CH0R0NG,Support,1,14,20,3,3832,3740,1018
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,21,2,2,9799,0,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,17,8,2,5930,1057,9028
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,17,0,1,4859,0,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,9,14,0,3749,7202,0
+Korea Stage,korea_week2_day2_match3,Week2 Day 2 Match 3,Regular Season,2,Aatlis,12:22,12.3667,Crazy Raccoon,CH0R0NG,Support,1,20,26,5,4849,9362,5533
+,,,,,,,,Crazy Raccoon,LIP,DPS,2,21,0,4,10584,604,2053
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,25,14,8,12438,0,9930
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,24,2,7,9877,494,920
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,16,21,7,4703,12587,0
+Korea Stage,korea_week2_day2_match3,Week2 Day 2 Match 3,Regular Season,3,Havana,15:09,15.15,Crazy Raccoon,CH0R0NG,Support,1,15,21,6,6742,11146,361
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,25,3,4,10829,598,2379
+,,,,,,,,Crazy Raccoon,LIP,DPS,3,28,0,8,15353,0,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,4,26,11,3,12543,3138,24744
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,16,20,3,6094,13830,884
+Korea Stage,korea_week2_day3_match2,Week2 Day 3 Match 2,Regular Season,1,Busan,11:54,11.9,ZETA DIVISION,Bernar,Tank,1,32,8,7,13472,0,9140
+,,,,,,,,ZETA DIVISION,knife,DPS,2,25,0,8,10802,640,0
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,32,0,2,9035,128,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,26,28,5,6345,11341,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,28,20,7,5749,10274,2775
+Korea Stage,korea_week2_day3_match2,Week2 Day 3 Match 2,Regular Season,2,Suravasa,12:47,12.7833,ZETA DIVISION,Bernar,Tank,1,31,21,4,9078,3588,18102
+,,,,,,,,ZETA DIVISION,knife,DPS,2,23,0,6,11455,908,0
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,20,0,5,9717,382,1041
+,,,,,,,,ZETA DIVISION,Shu,Support,4,11,16,8,5812,5892,1629
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,33,11,6,11630,9504,0
+Korea Stage,korea_week2_day3_match2,Week2 Day 3 Match 2,Regular Season,3,Havana,12:24,12.4,ZETA DIVISION,Bernar,Tank,1,28,11,7,12786,917,14358
+,,,,,,,,ZETA DIVISION,knife,DPS,2,27,0,7,12745,946,0
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,31,0,3,9060,20,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,19,21,5,5693,9679,895
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,23,23,4,5055,10236,400
+Korea Stage,korea_week2_day3_match3,Week2 Day 3 Match 3,Regular Season,1,Busan,7:41,7.6833,T1,Bliss,Support,1,14,16,1,3196,5956,1436
+,,,,,,,,T1,Jasm1ne,Tank,2,16,5,4,8508,0,6703
+,,,,,,,,T1,Proud,DPS,3,21,0,4,5832,0,0
+,,,,,,,,T1,skewed,Support,4,12,26,3,4082,9320,0
+,,,,,,,,T1,ZEST,DPS,5,18,1,5,5966,250,808
+,,,,,,,,Team Falcons,Checkmate,DPS,1,10,1,9,5455,185,858
+,,,,,,,,Team Falcons,ChiYo,Support,2,11,9,6,3229,4609,1067
+,,,,,,,,Team Falcons,Fielder,Support,3,6,13,7,3585,8218,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,10,1,5,6134,1110,8492
+,,,,,,,,Team Falcons,MER1T,DPS,5,14,0,7,5948,0,0
+Korea Stage,korea_week2_day3_match3,Week2 Day 3 Match 3,Regular Season,2,Esperanca,11:56,11.9333,T1,Bliss,Support,1,20,20,5,4269,8879,1779
+,,,,,,,,T1,Jasm1ne,Tank,2,27,12,4,13138,0,8313
+,,,,,,,,T1,Proud,DPS,3,30,0,6,13137,0,0
+,,,,,,,,T1,skewed,Support,4,17,24,5,6100,12237,0
+,,,,,,,,T1,ZEST,DPS,5,19,1,9,9409,0,1812
+,,,,,,,,Team Falcons,Checkmate,DPS,1,20,9,9,8981,795,4413
+,,,,,,,,Team Falcons,ChiYo,Support,2,17,14,7,5062,9378,3655
+,,,,,,,,Team Falcons,Fielder,Support,3,9,23,8,3953,13143,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,15,5,7,5241,3093,24849
+,,,,,,,,Team Falcons,MER1T,DPS,5,16,1,9,12146,0,698
+Korea Stage,korea_week2_day3_match3,Week2 Day 3 Match 3,Regular Season,3,Havana,12:14,12.2333,T1,Bliss,Support,1,20,17,7,3729,7619,1645
+,,,,,,,,T1,Jasm1ne,Tank,2,23,10,8,11100,0,11209
+,,,,,,,,T1,Proud,DPS,3,27,0,8,16868,870,0
+,,,,,,,,T1,skewed,Support,4,13,27,8,4390,13963,0
+,,,,,,,,T1,ZEST,DPS,5,26,5,9,9580,174,1606
+,,,,,,,,Team Falcons,Checkmate,DPS,1,14,2,11,6049,41,1600
+,,,,,,,,Team Falcons,ChiYo,Support,2,19,17,7,4777,11027,3227
+,,,,,,,,Team Falcons,Fielder,Support,3,17,25,7,3580,15642,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,30,5,7,10665,0,10094
+,,,,,,,,Team Falcons,MER1T,DPS,5,29,0,6,15233,1101,79
+Korea Stage,korea_week2_day3_match3,Week2 Day 3 Match 3,Regular Season,4,Blizzard World,17:29,17.4833,T1,Bliss,Support,1,32,32,13,6052,13484,4106
+,,,,,,,,T1,Jasm1ne,Tank,2,42,15,11,18867,56,13426
+,,,,,,,,T1,Proud,DPS,3,50,0,10,22300,0,0
+,,,,,,,,T1,skewed,Support,4,33,50,6,8398,20995,0
+,,,,,,,,T1,ZEST,DPS,5,25,3,12,11588,564,1342
+,,,,,,,,Team Falcons,Checkmate,DPS,1,26,6,14,10670,283,2975
+,,,,,,,,Team Falcons,ChiYo,Support,2,26,27,14,6768,13143,4269
+,,,,,,,,Team Falcons,Fielder,Support,3,24,35,13,5930,23547,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,38,9,12,17749,311,15697
+,,,,,,,,Team Falcons,MER1T,DPS,5,33,0,10,20258,1423,0
+Korea Stage,korea_week3_day1_match2,Week3 Day 1 Match 2,Regular Season,1,Oasis,6:26,6.4333,Team Falcons,Checkmate,DPS,1,15,0,2,5482,0,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,6,21,4,1943,4730,443
+,,,,,,,,Team Falcons,Fielder,Support,3,10,13,3,2859,5021,0
+,,,,,,,,Team Falcons,MER1T,DPS,4,19,0,3,5721,34,0
+,,,,,,,,Team Falcons,SOMEONE,Tank,5,24,7,1,5807,0,3746
+Korea Stage,korea_week3_day1_match2,Week3 Day 1 Match 2,Regular Season,2,Numbani,22:38,22.6333,Team Falcons,Checkmate,DPS,1,38,5,12,16188,327,1271
+,,,,,,,,Team Falcons,ChiYo,Support,2,32,28,10,6719,16823,2722
+,,,,,,,,Team Falcons,Fielder,Support,3,23,43,10,8171,22530,0
+,,,,,,,,Team Falcons,MER1T,DPS,4,46,0,11,26091,1843,0
+,,,,,,,,Team Falcons,SOMEONE,Tank,5,40,25,9,15825,2175,19981
+Korea Stage,korea_week3_day1_match2,Week3 Day 1 Match 2,Regular Season,3,Aatlis,10:56,10.9333,Team Falcons,Checkmate,DPS,1,23,0,7,5345,272,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,29,19,5,4944,6655,1304
+,,,,,,,,Team Falcons,Fielder,Support,3,14,27,4,3818,8510,0
+,,,,,,,,Team Falcons,MER1T,DPS,4,34,0,5,11645,385,0
+,,,,,,,,Team Falcons,SOMEONE,Tank,5,32,14,4,7548,783,9189
+Korea Stage,korea_week3_day1_match3,Week3 Day 1 Match 3,Regular Season,1,Oasis,11:27,11.45,Crazy Raccoon,CH0R0NG,Support,1,13,13,5,4568,7816,2150
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,18,2,5,9927,397,365
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,17,2,5,10508,2418,11422
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,15,0,4,15130,845,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,16,18,3,3906,15419,0
+,,,,,,,,T1,Bliss,Support,1,8,16,4,2786,11135,6917
+,,,,,,,,T1,Jasm1ne,Tank,2,16,7,6,10844,158,7561
+,,,,,,,,T1,Proud,DPS,3,15,0,6,13870,661,0
+,,,,,,,,T1,skewed,Support,4,12,15,2,3880,16721,0
+,,,,,,,,T1,ZEST,DPS,5,9,1,9,7795,445,760
+Korea Stage,korea_week3_day1_match3,Week3 Day 1 Match 3,Regular Season,2,Havana,13:11,13.1833,Crazy Raccoon,CH0R0NG,Support,1,23,36,8,5174,11003,5120
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,37,8,7,11013,270,449
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,34,23,7,11769,8,10503
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,38,0,5,14433,1423,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,31,33,5,5224,17406,0
+,,,,,,,,T1,Bliss,Support,1,15,18,11,3623,7978,3648
+,,,,,,,,T1,Jasm1ne,Tank,2,17,8,14,11436,0,11261
+,,,,,,,,T1,Proud,DPS,3,20,0,9,16716,561,0
+,,,,,,,,T1,skewed,Support,4,18,17,10,4328,15275,1329
+,,,,,,,,T1,ZEST,DPS,5,24,5,10,10799,310,897
+Korea Stage,korea_week3_day1_match3,Week3 Day 1 Match 3,Regular Season,3,Suravasa,16:54,16.9,Crazy Raccoon,CH0R0NG,Support,1,24,19,7,5589,8582,895
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,20,1,13,11381,437,770
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,17,3,13,12328,2150,8934
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,26,3,12,13604,1041,158
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,17,19,9,4207,18741,0
+,,,,,,,,T1,Bliss,Support,1,22,14,10,10103,6832,641
+,,,,,,,,T1,DONGHAK,Tank,2,34,8,5,13353,3022,5351
+,,,,,,,,T1,Proud,DPS,3,38,0,8,19176,1640,0
+,,,,,,,,T1,skewed,Support,4,21,22,11,6925,11986,769
+,,,,,,,,T1,ZEST,DPS,5,26,8,12,9319,442,327
+Korea Stage,korea_week3_day1_match3,Week3 Day 1 Match 3,Regular Season,4,Blizzard World,11:51,11.85,Crazy Raccoon,CH0R0NG,Support,1,2,4,9,4362,7190,1233
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,9,0,7,6589,222,303
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,7,4,7,6006,1695,13973
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,10,0,7,11031,452,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,6,9,6,3885,15909,0
+,,,,,,,,T1,Bliss,Support,1,18,23,3,8010,5507,871
+,,,,,,,,T1,DONGHAK,Tank,2,22,11,3,7474,1010,11350
+,,,,,,,,T1,Proud,DPS,3,26,0,4,14885,817,0
+,,,,,,,,T1,skewed,Support,4,10,23,1,4871,14111,0
+,,,,,,,,T1,ZEST,DPS,5,24,1,3,7923,45,312
+Korea Stage,korea_week3_day1_match3,Week3 Day 1 Match 3,Regular Season,5,Aatlis,12:50,12.8333,Crazy Raccoon,CH0R0NG,Support,1,13,20,11,5975,9746,2187
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,17,0,9,10344,458,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,20,7,9,14640,245,10355
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,15,0,12,12211,727,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,7,16,12,4634,12740,0
+,,,,,,,,T1,Bliss,Support,1,32,33,4,5605,10645,4104
+,,,,,,,,T1,DONGHAK,Tank,2,39,15,4,13681,2935,8675
+,,,,,,,,T1,Proud,DPS,3,30,0,10,14217,811,0
+,,,,,,,,T1,skewed,Support,4,20,32,7,5648,14093,0
+,,,,,,,,T1,ZEST,DPS,5,35,0,3,9346,111,0
+Korea Stage,korea_week3_day2_match2,Week3 Day 2 Match 2,Regular Season,1,Oasis,8:53,8.8833,ZETA DIVISION,knife,DPS,1,9,0,3,7111,459,0
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,11,3,3,8069,2026,7774
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,8,1,5,7662,75,234
+,,,,,,,,ZETA DIVISION,Shu,Support,4,5,7,6,5770,6172,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,9,7,7,3537,6631,0
+Korea Stage,korea_week3_day2_match2,Week3 Day 2 Match 2,Regular Season,2,Blizzard World,12:50,12.8333,ZETA DIVISION,knife,DPS,1,21,0,7,10423,0,0
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,38,11,4,14507,3141,16222
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,31,0,3,10588,72,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,14,17,9,5639,12938,1291
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,19,19,8,7501,10220,0
+Korea Stage,korea_week3_day2_match2,Week3 Day 2 Match 2,Regular Season,3,Runasapi,12:57,12.95,ZETA DIVISION,Bernar,Tank,1,28,9,10,13403,108,9056
+,,,,,,,,ZETA DIVISION,knife,DPS,2,27,0,10,15260,1080,0
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,28,0,7,9786,88,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,20,31,10,5921,13427,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,14,17,10,4101,8319,2783
+Korea Stage,korea_week3_day2_match2,Week3 Day 2 Match 2,Regular Season,4,Watchpoint: Gibraltar,12:56,12.9333,ZETA DIVISION,knife,DPS,1,18,3,6,10042,1106,1632
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,21,12,4,9234,2586,7944
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,16,2,9,9658,265,1014
+,,,,,,,,ZETA DIVISION,Shu,Support,4,6,15,6,5707,10316,749
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,21,4,4,15202,10277,0
+Korea Stage,korea_week3_day2_match2,Week3 Day 2 Match 2,Regular Season,5,Busan,7:22,7.3667,ZETA DIVISION,Bernar,Tank,1,19,10,7,6273,881,6889
+,,,,,,,,ZETA DIVISION,knife,DPS,2,24,0,4,7737,265,0
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,25,0,1,8216,100,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,18,23,2,4576,8087,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,17,21,3,2824,5814,1443
+Korea Stage,korea_week3_day2_match3,Week3 Day 2 Match 3,Regular Season,1,Lijiang Tower,7:26,7.4333,T1,Bliss,Support,1,12,10,0,2540,5583,870
+,,,,,,,,T1,DONGHAK,Tank,2,11,5,3,6405,184,4956
+,,,,,,,,T1,Proud,DPS,3,20,0,2,9591,543,0
+,,,,,,,,T1,skewed,Support,4,8,15,0,3361,11379,0
+,,,,,,,,T1,ZEST,DPS,5,13,1,1,7754,22,72
+Korea Stage,korea_week3_day2_match3,Week3 Day 2 Match 3,Regular Season,2,Havana,5:12,5.2,T1,Bliss,Support,1,9,8,2,1354,3057,651
+,,,,,,,,T1,DONGHAK,Tank,2,9,6,1,4034,0,5038
+,,,,,,,,T1,Proud,DPS,3,14,0,1,6176,334,0
+,,,,,,,,T1,skewed,Support,4,7,11,1,1405,6911,0
+,,,,,,,,T1,ZEST,DPS,5,11,1,2,4318,54,331
+Korea Stage,korea_week3_day2_match3,Week3 Day 2 Match 3,Regular Season,3,Blizzard World,9:53,9.8833,T1,Bliss,Support,1,20,10,2,3564,4914,0
+,,,,,,,,T1,DONGHAK,Tank,2,18,3,4,7865,2472,5883
+,,,,,,,,T1,Proud,DPS,3,31,0,3,10522,802,0
+,,,,,,,,T1,skewed,Support,4,15,14,2,3895,7876,228
+,,,,,,,,T1,ZEST,DPS,5,27,0,2,8066,75,0
+Korea Stage,korea_week3_day3_match1,Week3 Day 3 Match 1,Regular Season,1,Lijiang Tower,15:09,15.15,Team Falcons,Checkmate,DPS,1,20,1,12,9468,300,1311
+,,,,,,,,Team Falcons,ChiYo,Support,2,28,22,7,7583,11495,3545
+,,,,,,,,Team Falcons,Fielder,Support,3,22,38,12,6362,17958,0
+,,,,,,,,Team Falcons,MER1T,DPS,4,32,0,12,14912,1268,0
+,,,,,,,,Team Falcons,SOMEONE,Tank,5,34,13,8,12662,0,12276
+Korea Stage,korea_week3_day3_match1,Week3 Day 3 Match 1,Regular Season,2,Suravasa,10:22,10.3667,Team Falcons,Checkmate,DPS,1,18,1,6,7275,763,1311
+,,,,,,,,Team Falcons,ChiYo,Support,2,21,14,5,4324,8512,3069
+,,,,,,,,Team Falcons,Fielder,Support,3,10,22,6,2789,11749,0
+,,,,,,,,Team Falcons,MER1T,DPS,4,22,0,8,11838,746,0
+,,,,,,,,Team Falcons,SOMEONE,Tank,5,21,13,5,7971,0,7638
+Korea Stage,korea_week3_day3_match1,Week3 Day 3 Match 1,Regular Season,3,Watchpoint: Gibraltar,12:48,12.8,Team Falcons,Checkmate,DPS,1,40,0,3,9231,83,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,26,35,7,6269,12752,4771
+,,,,,,,,Team Falcons,Fielder,Support,3,11,39,5,3982,12580,0
+,,,,,,,,Team Falcons,MER1T,DPS,4,30,4,5,15103,165,215
+,,,,,,,,Team Falcons,SOMEONE,Tank,5,36,25,2,10789,3867,14673
+Korea Stage,korea_week3_day3_match2,Week3 Day 3 Match 2,Regular Season,1,Lijiang Tower,7:00,7.0,Crazy Raccoon,CH0R0NG,Support,1,23,8,0,3778,4760,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,21,0,0,5987,9,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,17,7,2,9597,1480,5057
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,19,0,2,9316,591,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,10,11,4,2280,7741,101
+Korea Stage,korea_week3_day3_match2,Week3 Day 3 Match 2,Regular Season,2,Numbani,12:48,12.8,Crazy Raccoon,CH0R0NG,Support,1,25,19,8,5086,7173,3741
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,20,4,10,8470,203,329
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,28,18,9,12773,0,10500
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,24,0,9,10202,1514,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,22,27,6,5001,12214,0
+Korea Stage,korea_week3_day3_match2,Week3 Day 3 Match 2,Regular Season,3,Aatlis,12:30,12.5,Crazy Raccoon,CH0R0NG,Support,1,25,38,9,6024,10589,2449
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,35,3,7,15261,565,73
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,41,11,7,12788,2107,9356
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,40,0,3,10025,76,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,27,24,6,5026,10979,0
+Korea Stage,korea_week3_day3_match3,Week3 Day 3 Match 3,Regular Season,1,Oasis,5:42,5.7,ZETA DIVISION,knife,DPS,1,20,2,2,5629,0,170
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,17,8,2,7583,1029,1981
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,20,0,1,5090,51,621
+,,,,,,,,ZETA DIVISION,Shu,Support,4,16,20,3,1896,6773,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,13,20,2,2279,4895,2742
+Korea Stage,korea_week3_day3_match3,Week3 Day 3 Match 3,Regular Season,2,Runasapi,2:38,2.6333,ZETA DIVISION,Bernar,Tank,1,11,2,0,2894,0,1437
+,,,,,,,,ZETA DIVISION,knife,DPS,2,12,0,0,3366,137,0
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,9,1,0,2520,0,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,5,7,0,335,2627,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,8,2,0,3314,2061,0
+Korea Stage,korea_week3_day3_match3,Week3 Day 3 Match 3,Regular Season,3,Havana,12:48,12.8,ZETA DIVISION,Bernar,Tank,1,26,17,6,14344,102,9157
+,,,,,,,,ZETA DIVISION,knife,DPS,2,22,0,9,10917,380,794
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,25,3,4,12604,0,660
+,,,,,,,,ZETA DIVISION,Shu,Support,4,16,16,4,5059,10756,831
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,23,25,2,3187,10468,0
+Korea Stage,korea_week4_day1_match2,Week4 Day 1 Match 2,Regular Season,1,Busan,8:38,8.6333,T1,Bliss,Support,1,3,7,7,3757,4210,533
+,,,,,,,,T1,DONGHAK,Tank,2,11,6,2,5696,2317,7843
+,,,,,,,,T1,Proud,DPS,3,14,0,8,8751,697,0
+,,,,,,,,T1,skewed,Support,4,6,10,5,2239,9364,466
+,,,,,,,,T1,ZEST,DPS,5,10,0,3,4423,195,0
+,,,,,,,,ZETA DIVISION,knife,DPS,1,11,0,5,7485,817,0
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,14,2,4,6480,1467,7634
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,14,0,2,5440,119,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,6,8,5,3987,5997,185
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,9,2,3,7074,5119,0
+Korea Stage,korea_week4_day1_match2,Week4 Day 1 Match 2,Regular Season,2,Suravasa,11:17,11.2833,T1,Bliss,Support,1,18,17,2,3967,7275,2046
+,,,,,,,,T1,DONGHAK,Tank,2,23,6,3,8708,1892,6401
+,,,,,,,,T1,Proud,DPS,3,21,0,3,15006,998,0
+,,,,,,,,T1,skewed,Support,4,16,26,4,6058,8969,0
+,,,,,,,,T1,ZEST,DPS,5,25,0,4,7883,0,0
+,,,,,,,,ZETA DIVISION,knife,DPS,1,12,2,8,9130,0,187
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,9,0,7,8029,2169,11784
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,10,0,4,10176,88,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,8,7,7,5370,10664,1015
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,7,11,8,4015,8625,7023
+Korea Stage,korea_week4_day1_match2,Week4 Day 1 Match 2,Regular Season,3,Havana,15:17,15.2833,T1,Bliss,Support,1,7,13,11,3973,10846,1223
+,,,,,,,,T1,DONGHAK,Tank,2,24,5,8,11829,2375,13151
+,,,,,,,,T1,Proud,DPS,3,19,0,16,9581,0,0
+,,,,,,,,T1,skewed,Support,4,7,16,11,3336,17538,382
+,,,,,,,,T1,ZEST,DPS,5,22,3,9,11371,324,4488
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,32,6,2,14478,1828,21472
+,,,,,,,,ZETA DIVISION,knife,DPS,2,27,4,10,14556,1018,265
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,29,4,7,11034,829,4400
+,,,,,,,,ZETA DIVISION,Shu,Support,4,12,18,11,6092,8503,847
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,19,10,12,10583,6794,0
+Korea Stage,korea_week4_day1_match2,Week4 Day 1 Match 2,Regular Season,4,Blizzard World,12:18,12.3,T1,Bliss,Support,1,11,11,7,4199,8290,2043
+,,,,,,,,T1,DONGHAK,Tank,2,12,8,8,10326,2175,10011
+,,,,,,,,T1,Proud,DPS,3,12,0,9,15108,735,0
+,,,,,,,,T1,skewed,Support,4,13,14,6,6054,15014,0
+,,,,,,,,T1,ZEST,DPS,5,14,0,8,10294,89,0
+,,,,,,,,ZETA DIVISION,knife,DPS,1,22,5,7,13646,1310,25
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,26,9,5,10402,2323,7901
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,26,2,3,10907,212,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,18,27,3,7116,14150,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,21,11,4,12158,8009,0
+Korea Stage,korea_week4_day1_match3,Week4 Day 1 Match 3,Regular Season,1,Oasis,7:04,7.0667,Crazy Raccoon,CH0R0NG,Support,1,16,18,2,2827,3212,832
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,23,9,1,10226,0,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,24,5,0,8289,117,7148
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,14,0,2,3595,33,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,16,15,0,3924,6813,0
+Korea Stage,korea_week4_day1_match3,Week4 Day 1 Match 3,Regular Season,2,Suravasa,9:55,9.9167,Crazy Raccoon,CH0R0NG,Support,1,18,26,1,1635,5737,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,29,2,3,5912,332,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,28,13,4,8398,1078,5202
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,31,3,2,12788,0,978
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,19,16,2,3881,3435,311
+Korea Stage,korea_week4_day1_match3,Week4 Day 1 Match 3,Regular Season,3,Rialto,11:09,11.15,Crazy Raccoon,CH0R0NG,Support,1,13,14,2,3734,8351,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,2,23,13,3,9487,1723,9203
+,,,,,,,,Crazy Raccoon,LIP,DPS,3,17,1,5,10557,0,132
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,22,3,3,10095,0,103
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,12,10,5,4024,7664,809
+Korea Stage,korea_week4_day2_match1,Week4 Day 2 Match 1,Regular Season,1,Oasis,12:19,12.3167,T1,Bliss,Support,1,16,18,6,3970,8325,1947
+,,,,,,,,T1,DONGHAK,Tank,2,28,5,7,11208,2320,11063
+,,,,,,,,T1,Proud,DPS,3,25,0,8,15152,886,0
+,,,,,,,,T1,skewed,Support,4,15,25,5,6147,12927,0
+,,,,,,,,T1,ZEST,DPS,5,25,0,2,8723,135,0
+Korea Stage,korea_week4_day2_match1,Week4 Day 2 Match 1,Regular Season,2,Watchpoint Gibraltar,16:27,16.45,T1,Bliss,Support,1,20,22,9,5252,9857,1241
+,,,,,,,,T1,DONGHAK,Tank,2,33,9,7,12838,3286,10921
+,,,,,,,,T1,Proud,DPS,3,26,0,7,16761,1319,0
+,,,,,,,,T1,skewed,Support,4,22,30,4,6769,15789,0
+,,,,,,,,T1,ZEST,DPS,5,29,0,3,10085,54,0
+Korea Stage,korea_week4_day2_match1,Week4 Day 2 Match 1,Regular Season,3,Esperanca,10:27,10.45,T1,Bliss,Support,1,15,10,6,2478,5883,1177
+,,,,,,,,T1,DONGHAK,Tank,2,21,4,5,7541,1954,6900
+,,,,,,,,T1,Proud,DPS,3,16,0,6,10504,832,0
+,,,,,,,,T1,skewed,Support,4,15,20,6,4689,10755,0
+,,,,,,,,T1,ZEST,DPS,5,23,0,3,6645,21,0
+Korea Stage,korea_week4_day2_match2,Week4 Day 2 Match 2,Regular Season,1,Lijiang Tower,7:39,7.65,ZETA DIVISION,Bernar,Tank,1,15,6,5,7881,226,3962
+,,,,,,,,ZETA DIVISION,knife,DPS,2,14,2,5,6096,0,80
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,18,0,1,6697,0,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,10,8,2,4549,4371,401
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,13,12,1,1878,6958,0
+Korea Stage,korea_week4_day2_match2,Week4 Day 2 Match 2,Regular Season,2,Watchpoint Gibraltar,13:27,13.45,ZETA DIVISION,Bernar,Tank,1,24,5,7,14316,3108,16177
+,,,,,,,,ZETA DIVISION,knife,DPS,2,27,0,9,10774,34,143
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,23,2,7,8288,36,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,17,20,5,8608,9917,1435
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,23,7,9,11292,7985,0
+Korea Stage,korea_week4_day2_match2,Week4 Day 2 Match 2,Regular Season,3,Blizzard World,11:38,11.6333,ZETA DIVISION,knife,DPS,1,23,0,6,11448,596,0
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,27,12,4,8387,2526,11861
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,21,1,6,9470,158,1075
+,,,,,,,,ZETA DIVISION,Shu,Support,4,11,18,5,4339,8452,284
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,24,16,5,7881,10611,0
+Korea Stage,korea_week4_day2_match3,Week4 Day 2 Match 3,Regular Season,1,Busan,11:42,11.7,Crazy Raccoon,CH0R0NG,Support,1,15,20,3,4763,6987,728
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,25,4,3,8218,246,1034
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,21,7,3,10193,1406,10598
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,27,1,6,13681,76,319
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,13,17,5,4729,9606,90
+,,,,,,,,Team Falcons,Checkmate,DPS,1,13,0,7,7398,91,1484
+,,,,,,,,Team Falcons,ChiYo,Support,2,6,9,6,4480,7434,2145
+,,,,,,,,Team Falcons,Fielder,Support,3,5,12,5,4069,16657,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,14,2,9,9338,0,12101
+,,,,,,,,Team Falcons,MER1T,DPS,5,10,0,7,11831,385,447
+Korea Stage,korea_week4_day2_match3,Week4 Day 2 Match 3,Regular Season,2,Esperanca,10:30,10.5,Crazy Raccoon,CH0R0NG,Support,1,11,22,6,4006,7589,3406
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,15,6,6,7547,0,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,18,1,3,8660,727,7159
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,19,0,5,11013,644,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,16,13,5,3893,7963,95
+,,,,,,,,Team Falcons,Checkmate,DPS,1,17,0,6,7097,28,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,12,9,7,3883,7664,150
+,,,,,,,,Team Falcons,Fielder,Support,3,8,12,7,3775,6567,2111
+,,,,,,,,Team Falcons,Hanbin,Tank,4,17,6,7,6686,2313,10484
+,,,,,,,,Team Falcons,MER1T,DPS,5,14,1,7,10247,545,183
+Korea Stage,korea_week4_day2_match3,Week4 Day 2 Match 3,Regular Season,3,Rialto,8:42,8.7,Crazy Raccoon,CH0R0NG,Support,1,8,16,3,4498,7878,2589
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,11,2,3,6634,0,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,8,3,3,5336,1923,18842
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,14,0,4,10854,263,409
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,6,9,4,5143,10651,0
+,,,,,,,,Team Falcons,Checkmate,DPS,1,11,5,6,8021,0,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,6,13,3,4919,8831,3219
+,,,,,,,,Team Falcons,Fielder,Support,3,1,10,3,3169,11113,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,9,4,3,5650,1523,14890
+,,,,,,,,Team Falcons,MER1T,DPS,5,13,0,4,9260,648,0
+Korea Stage,korea_week4_day3_match2,Week4 Day 3 Match 2,Regular Season,1,Lijiang Tower,14:14,14.2333,Team Falcons,Checkmate,DPS,1,29,8,9,14256,930,6527
+,,,,,,,,Team Falcons,ChiYo,Support,2,22,17,6,7868,12274,3454
+,,,,,,,,Team Falcons,Fielder,Support,3,19,33,9,5586,23000,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,29,4,7,14838,523,22125
+,,,,,,,,Team Falcons,MER1T,DPS,5,32,7,11,16350,0,993
+Korea Stage,korea_week4_day3_match2,Week4 Day 3 Match 2,Regular Season,2,Runasapi,9:44,9.7333,Team Falcons,Checkmate,DPS,1,16,6,5,7804,360,6036
+,,,,,,,,Team Falcons,ChiYo,Support,2,17,18,3,4648,6662,1848
+,,,,,,,,Team Falcons,Fielder,Support,3,13,17,6,4606,9394,334
+,,,,,,,,Team Falcons,Hanbin,Tank,4,25,1,3,9009,0,13886
+,,,,,,,,Team Falcons,MER1T,DPS,5,21,0,6,11065,387,0
+Korea Stage,korea_week4_day3_match2,Week4 Day 3 Match 2,Regular Season,3,Watchpoint Gibraltar,6:25,6.4167,Team Falcons,Checkmate,DPS,1,1,0,3,3882,150,675
+,,,,,,,,Team Falcons,ChiYo,Support,2,2,0,5,2214,5312,2814
+,,,,,,,,Team Falcons,Fielder,Support,3,1,1,3,1924,6507,124
+,,,,,,,,Team Falcons,Hanbin,Tank,4,1,1,4,3668,1010,12160
+,,,,,,,,Team Falcons,MER1T,DPS,5,2,0,4,6785,437,5
+Korea Stage,korea_week4_day3_match2,Week4 Day 3 Match 2,Regular Season,4,Numbani,8:50,8.8333,Team Falcons,Checkmate,DPS,1,20,8,4,6621,97,4203
+,,,,,,,,Team Falcons,ChiYo,Support,2,11,9,5,3416,4479,1633
+,,,,,,,,Team Falcons,Fielder,Support,3,7,17,4,3036,11378,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,15,4,5,5947,654,9414
+,,,,,,,,Team Falcons,MER1T,DPS,5,17,0,4,10232,681,0
+Korea Stage,korea_week4_day3_match2,Week4 Day 3 Match 2,Regular Season,5,Esperanca,10:10,10.1667,Team Falcons,Checkmate,DPS,1,22,5,6,9134,471,4922
+,,,,,,,,Team Falcons,ChiYo,Support,2,12,13,8,4613,8622,3108
+,,,,,,,,Team Falcons,Fielder,Support,3,11,23,4,3206,16060,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,23,4,5,10090,296,22384
+,,,,,,,,Team Falcons,MER1T,DPS,5,20,0,5,8254,0,0
+Korea Stage,korea_week1_day2_match3,ZAN Esports vs Crazy Raccoon,Regular Season,1,Lijiang Tower,11:33,11.55,Crazy Raccoon,CH0R0NG,Support,1,16,19,7,6729,13647,2446
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,16,6,6,11204,546,3897
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,21,15,4,7961,4324,20694
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,16,2,6,7531,356,985
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,14,18,8,3921,12466,0
+Korea Stage,korea_week1_day2_match3,ZAN Esports vs Crazy Raccoon,Regular Season,2,Havana,12:43,12.7167,Crazy Raccoon,CH0R0NG,Support,1,21,21,5,5664,12136,1768
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,31,7,2,12661,588,5138
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,37,18,2,11973,4356,20878
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,33,0,4,13560,0,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,17,28,6,4719,12028,0
+Korea Stage,korea_week1_day2_match3,ZAN Esports vs Crazy Raccoon,Regular Season,3,Esperanca,12:16,12.2667,Crazy Raccoon,CH0R0NG,Support,1,18,15,9,6137,11247,3593
+,,,,,,,,Crazy Raccoon,LIP,DPS,2,16,2,10,12977,0,226
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,19,10,7,11317,1156,15437
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,13,1,6,8006,366,590
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,12,15,9,4732,12855,206
+Korea Stage,korea_week1_day2_match3,ZAN Esports vs Crazy Raccoon,Regular Season,4,Midtown,14:45,14.75,Crazy Raccoon,CH0R0NG,Support,1,22,27,7,5077,12575,2711
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,32,0,4,9972,71,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,34,12,6,15007,0,12165
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,34,4,8,15526,89,474
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,18,24,9,4789,16478,2277
+Korea Stage,korea_week1_day3_match3,ZETA DIVISION vs Team Falcons,Regular Season,1,Lijiang Tower,12:05,12.0833,Team Falcons,Checkmate,DPS,1,21,1,11,11876,629,2444
+,,,,,,,,Team Falcons,ChiYo,Support,2,13,15,8,6972,12566,3562
+,,,,,,,,Team Falcons,Fielder,Support,3,10,21,9,7577,12233,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,26,16,7,9883,3874,18749
+,,,,,,,,Team Falcons,MER1T,DPS,5,23,0,9,11397,503,112
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,32,28,6,11095,3733,23270
+,,,,,,,,ZETA DIVISION,knife,DPS,2,23,0,6,9669,186,339
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,28,4,6,15907,1162,1432
+,,,,,,,,ZETA DIVISION,shu,Support,4,21,22,8,10126,10340,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,19,24,8,6984,12802,3227
+Korea Stage,korea_week1_day3_match3,ZETA DIVISION vs Team Falcons,Regular Season,2,Esperanca,10:05,10.0833,Team Falcons,Checkmate,DPS,1,31,2,4,13335,992,1398
+,,,,,,,,Team Falcons,ChiYo,Support,2,22,23,4,5805,11042,3536
+,,,,,,,,Team Falcons,Fielder,Support,3,17,28,5,4939,9111,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,37,23,2,7589,2673,15102
+,,,,,,,,Team Falcons,MER1T,DPS,5,26,9,6,10831,642,7939
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,16,9,9,7321,1761,10910
+,,,,,,,,ZETA DIVISION,knife,DPS,2,10,4,10,9356,466,7839
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,9,2,9,8901,216,497
+,,,,,,,,ZETA DIVISION,shu,Support,4,12,11,8,6966,7562,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,6,6,10,5449,9979,3577
+Korea Stage,korea_week1_day3_match3,ZETA DIVISION vs Team Falcons,Regular Season,3,Rialto,18:01,18.0167,Team Falcons,Checkmate,DPS,1,26,2,15,12123,341,2626
+,,,,,,,,Team Falcons,ChiYo,Support,2,20,31,14,7029,16975,5268
+,,,,,,,,Team Falcons,Fielder,Support,3,14,29,14,6592,22107,851
+,,,,,,,,Team Falcons,Hanbin,Tank,4,34,8,11,16854,0,17015
+,,,,,,,,Team Falcons,MER1T,DPS,5,30,0,14,15268,273,0
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,45,9,10,18877,897,24159
+,,,,,,,,ZETA DIVISION,knife,DPS,2,36,3,8,16211,478,0
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,40,6,9,13229,71,460
+,,,,,,,,ZETA DIVISION,shu,Support,4,27,34,9,7237,19711,1181
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,37,22,12,14420,13100,0
+Korea Stage,korea_week1_day3_match3,ZETA DIVISION vs Team Falcons,Regular Season,4,Numbani,14:55,14.9167,Team Falcons,Checkmate,DPS,1,35,10,13,13228,457,2433
+,,,,,,,,Team Falcons,ChiYo,Support,2,39,36,9,10017,14269,3778
+,,,,,,,,Team Falcons,Fielder,Support,3,33,47,9,9035,19548,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,53,33,7,13069,3877,15662
+,,,,,,,,Team Falcons,MER1T,DPS,5,41,6,11,16683,991,10638
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,33,19,11,16235,1256,11811
+,,,,,,,,ZETA DIVISION,knife,DPS,2,26,9,13,14475,1194,7244
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,32,5,13,17245,1187,2143
+,,,,,,,,ZETA DIVISION,shu,Support,4,21,27,14,9137,14369,2324
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,18,42,15,8298,13705,9532
+Korea Stage,korea_week1_day3_match3,ZETA DIVISION vs Team Falcons,Regular Season,5,Blizzard World,12:14,12.2333,Team Falcons,Checkmate,DPS,1,20,2,9,10167,238,5123
+,,,,,,,,Team Falcons,ChiYo,Support,2,12,19,12,5043,9986,2390
+,,,,,,,,Team Falcons,Fielder,Support,3,9,20,12,3427,11918,496
+,,,,,,,,Team Falcons,Hanbin,Tank,4,25,14,8,6478,2780,15913
+,,,,,,,,Team Falcons,MER1T,DPS,5,23,1,11,13129,0,359
+,,,,,,,,ZETA DIVISION,knife,DPS,1,36,7,6,11238,439,3131
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,32,8,7,14002,2143,13333
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,28,0,7,10746,71,2337
+,,,,,,,,ZETA DIVISION,shu,Support,4,13,20,6,5804,8938,737
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,15,28,8,6250,8826,4592
+Korea Stage,korea_seeding_decider_match1,Seeding Decider Match 1,Seeding Decider,1,Lijiang Tower,11:59,11.9833,ZETA DIVISION,knife,DPS,1,19,2,6,15846,534,1978
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,21,3,3,8500,1444,5149
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,18,5,7,9600,1287,2222
+,,,,,,,,ZETA DIVISION,Shu,Support,4,16,14,4,8470,6738,817
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,12,15,1,3412,8767,0
+Korea Stage,korea_seeding_decider_match1,Seeding Decider Match 1,Seeding Decider,2,Runasapi,12:12,12.2,ZETA DIVISION,Bernar,Tank,1,11,5,8,12049,3475,25121
+,,,,,,,,ZETA DIVISION,knife,DPS,2,15,1,10,12274,456,0
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,14,1,7,10569,71,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,6,8,8,4265,12995,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,16,8,8,9952,10558,4516
+Korea Stage,korea_seeding_decider_match1,Seeding Decider Match 1,Seeding Decider,3,Blizzard World,17:52,17.8667,ZETA DIVISION,knife,DPS,1,18,1,14,12385,475,190
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,42,6,9,17562,2824,16778
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,37,0,7,11629,137,46
+,,,,,,,,ZETA DIVISION,Shu,Support,4,17,30,7,6940,16802,1270
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,24,16,12,15153,13625,0
+Korea Stage,korea_seeding_decider_match1,Seeding Decider Match 1,Seeding Decider,4,Havana,10:27,10.45,ZETA DIVISION,Bernar,Tank,1,36,15,3,12429,745,6315
+,,,,,,,,ZETA DIVISION,knife,DPS,2,30,2,7,11176,295,1429
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,32,0,1,10533,86,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,24,21,7,4453,7844,119
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,31,25,2,3111,10692,0
+Korea Stage,korea_seeding_decider_match2,Seeding Decider Match 2,Seeding Decider,1,Lijiang Tower,9:45,9.75,Crazy Raccoon,CH0R0NG,Support,1,12,15,6,3423,6463,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,21,0,4,10829,151,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,17,4,5,9795,0,5440
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,14,3,9,11029,54,2315
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,13,17,5,4464,7435,0
+,,,,,,,,Team Falcons,Checkmate,DPS,1,17,0,6,6506,137,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,14,14,5,2678,8689,0
+,,,,,,,,Team Falcons,Fielder,Support,3,13,15,6,3931,9531,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,18,9,6,6672,1943,4019
+,,,,,,,,Team Falcons,MER1T,DPS,5,13,1,7,10509,143,2031
+Korea Stage,korea_seeding_decider_match2,Seeding Decider Match 2,Seeding Decider,2,Runasapi,10:00,10.0,Crazy Raccoon,CH0R0NG,Support,1,10,13,5,2752,6899,1902
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,16,6,2,11690,0,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,17,7,1,8906,0,7407
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,19,0,3,14439,734,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,9,24,2,3041,14772,0
+,,,,,,,,Team Falcons,Checkmate,DPS,1,5,2,7,5956,0,3907
+,,,,,,,,Team Falcons,ChiYo,Support,2,6,7,5,1789,11064,0
+,,,,,,,,Team Falcons,Fielder,Support,3,1,9,6,1938,14266,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,11,5,5,7717,550,18603
+,,,,,,,,Team Falcons,MER1T,DPS,5,11,0,6,13043,615,0
+Korea Stage,korea_seeding_decider_match2,Seeding Decider Match 2,Seeding Decider,3,Blizzard World,15:10,15.1667,Crazy Raccoon,CH0R0NG,Support,1,27,33,2,3996,10526,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,28,4,6,16287,980,3945
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,37,24,6,13885,2268,14778
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,38,4,6,24458,0,1908
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,19,34,6,8788,16375,0
+,,,,,,,,Team Falcons,Checkmate,DPS,1,13,5,11,11496,453,4274
+,,,,,,,,Team Falcons,ChiYo,Support,2,11,16,10,3142,12503,2058
+,,,,,,,,Team Falcons,Fielder,Support,3,10,17,7,6837,22596,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,17,5,7,9887,4368,34327
+,,,,,,,,Team Falcons,MER1T,DPS,5,19,2,15,17192,310,1897
+Korea Stage,korea_seeding_decider_match3,Seeding Decider Match 3,Seeding Decider,1,Lijiang Tower,9:11,9.1833,Team Falcons,Checkmate,DPS,1,17,8,7,8088,664,1927
+,,,,,,,,Team Falcons,ChiYo,Support,2,9,13,10,3241,6873,1994
+,,,,,,,,Team Falcons,Fielder,Support,3,6,18,8,2697,12365,0
+,,,,,,,,Team Falcons,MER1T,DPS,4,13,1,10,7656,0,394
+,,,,,,,,Team Falcons,SOMEONE,Tank,5,17,7,8,5557,1647,14767
+,,,,,,,,ZETA DIVISION,knife,DPS,1,26,2,5,10318,789,1059
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,26,12,6,9430,795,4159
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,26,13,3,11805,0,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,9,15,6,4350,4258,817
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,20,19,2,5042,7526,0
+Korea Stage,korea_seeding_decider_match3,Seeding Decider Match 3,Seeding Decider,2,Runasapi,8:48,8.8,Team Falcons,Checkmate,DPS,1,12,1,9,7829,0,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,10,11,5,3227,11169,0
+,,,,,,,,Team Falcons,Fielder,Support,3,6,7,7,2114,7561,629
+,,,,,,,,Team Falcons,MER1T,DPS,4,13,0,5,9862,742,0
+,,,,,,,,Team Falcons,SOMEONE,Tank,5,14,3,5,8242,0,8778
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,20,5,5,7826,550,11230
+,,,,,,,,ZETA DIVISION,knife,DPS,2,23,0,4,9437,457,0
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,17,5,5,9433,0,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,7,18,4,2969,10769,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,12,19,5,2866,5717,2117
+Korea Stage,korea_seeding_decider_match3,Seeding Decider Match 3,Seeding Decider,3,Numbani,17:07,17.1167,Team Falcons,Checkmate,DPS,1,16,2,9,11308,1367,1713
+,,,,,,,,Team Falcons,ChiYo,Support,2,17,21,5,4204,14567,0
+,,,,,,,,Team Falcons,Fielder,Support,3,11,17,11,5774,15500,2574
+,,,,,,,,Team Falcons,Hanbin,Tank,4,26,9,6,13118,5401,31071
+,,,,,,,,Team Falcons,MER1T,DPS,5,26,3,10,22016,576,2837
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,28,17,6,15472,3686,28125
+,,,,,,,,ZETA DIVISION,knife,DPS,2,14,1,14,18711,223,3339
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,25,1,7,12856,583,96
+,,,,,,,,ZETA DIVISION,Shu,Support,4,18,14,10,10389,12144,3001
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,11,15,6,4808,13291,0
+Korea Stage,korea_seeding_decider_match3,Seeding Decider Match 3,Seeding Decider,4,Watchpoint: Gibraltar,16:34,16.5667,Team Falcons,Checkmate,DPS,1,38,0,11,17421,1375,1200
+,,,,,,,,Team Falcons,ChiYo,Support,2,22,29,10,3178,17675,0
+,,,,,,,,Team Falcons,Fielder,Support,3,15,32,15,5360,20059,22
+,,,,,,,,Team Falcons,Hanbin,Tank,4,37,22,11,17082,3901,9513
+,,,,,,,,Team Falcons,MER1T,DPS,5,37,5,10,22338,886,3146
+,,,,,,,,ZETA DIVISION,knife,DPS,1,36,3,14,27476,672,3207
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,29,9,4,12345,2971,8239
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,35,2,10,19067,645,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,22,21,15,12670,10572,209
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,30,17,11,7014,12114,0
+Korea Stage,korea_seeding_decider_match4,Seeding Decider Match 4,Seeding Decider,1,Lijiang Tower,5:27,5.45,Crazy Raccoon,CH0R0NG,Support,1,10,11,1,1675,4160,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,16,0,0,5156,36,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,12,6,0,6060,132,3688
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,19,0,0,6505,0,658
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,11,16,1,2646,5452,0
+Korea Stage,korea_seeding_decider_match4,Seeding Decider Match 4,Seeding Decider,2,Runasapi,10:25,10.4167,Crazy Raccoon,CH0R0NG,Support,1,12,15,3,3370,7523,1621
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,18,3,4,9820,0,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,19,12,5,10231,0,9557
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,25,0,4,13553,759,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,12,21,4,3610,16514,0
+Korea Stage,korea_seeding_decider_match4,Seeding Decider Match 4,Seeding Decider,3,Blizzard World,14:28,14.4667,Crazy Raccoon,CH0R0NG,Support,1,28,31,4,6020,8078,1891
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,38,0,5,11638,115,0
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,33,15,3,16079,494,16024
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,35,1,5,19444,1064,1007
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,16,34,5,4839,19417,0
+Korea Stage,korea_seeding_decider_match5,Seeding Decider Match 5,Seeding Decider,1,Lijiang Tower,8:50,8.8333,Crazy Raccoon,CH0R0NG,Support,1,12,8,5,3872,5873,558
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,12,0,8,7321,60,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,15,6,5,7690,1474,10302
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,10,0,9,8622,362,0
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,6,12,8,5204,8245,0
+,,,,,,,,ZETA DIVISION,knife,DPS,1,16,6,7,6769,293,247
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,19,10,3,7890,1363,5404
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,24,1,0,7509,10,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,5,22,4,3260,7341,0
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,20,4,5,9304,5890,0
+Korea Stage,korea_seeding_decider_match5,Seeding Decider Match 5,Seeding Decider,2,Havana,11:24,11.4,Crazy Raccoon,CH0R0NG,Support,1,7,6,8,2368,9763,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,12,0,5,7425,1399,2181
+,,,,,,,,Crazy Raccoon,MAX,Tank,3,14,5,6,7197,2182,16228
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,19,1,7,14908,290,1651
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,9,14,5,5641,8328,638
+,,,,,,,,ZETA DIVISION,Bernar,Tank,1,18,9,3,10843,2793,21103
+,,,,,,,,ZETA DIVISION,knife,DPS,2,16,0,7,12809,72,1181
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,17,0,4,8566,68,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,11,15,5,5211,9587,983
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,14,13,4,2631,9691,0
+Korea Stage,korea_seeding_decider_match5,Seeding Decider Match 5,Seeding Decider,3,Suravasa,9:38,9.6333,Crazy Raccoon,CH0R0NG,Support,1,5,10,5,2004,7381,0
+,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,10,0,8,7157,119,0
+,,,,,,,,Crazy Raccoon,JunBin,Tank,3,7,2,7,6574,1698,4636
+,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,8,2,11,9624,193,1411
+,,,,,,,,Crazy Raccoon,vigilante,Support,5,6,5,11,5036,3209,251
+,,,,,,,,ZETA DIVISION,knife,DPS,1,23,2,5,13534,156,1136
+,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,21,3,2,7248,1773,4015
+,,,,,,,,ZETA DIVISION,Proper,DPS,3,29,0,2,9889,95,0
+,,,,,,,,ZETA DIVISION,Shu,Support,4,17,9,7,5787,3590,244
+,,,,,,,,ZETA DIVISION,Viol2t,Support,5,21,21,2,3237,7115,0
+Korea Stage,korea_seeding_decider_match6,Seeding Decider Match 6,Seeding Decider,1,Lijiang Tower,9:57,9.95,Team Falcons,Checkmate,DPS,1,25,9,3,14423,0,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,16,19,2,6523,8327,2997
+,,,,,,,,Team Falcons,Fielder,Support,3,13,23,3,5295,14514,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,20,8,3,7163,3093,23279
+,,,,,,,,Team Falcons,MER1T,DPS,5,16,0,6,11907,775,0
+Korea Stage,korea_seeding_decider_match6,Seeding Decider Match 6,Seeding Decider,2,Runasapi,10:25,10.4167,Team Falcons,Checkmate,DPS,1,29,0,2,7163,43,0
+,,,,,,,,Team Falcons,ChiYo,Support,2,16,18,2,1892,7352,0
+,,,,,,,,Team Falcons,Fielder,Support,3,16,27,4,2436,14812,0
+,,,,,,,,Team Falcons,MER1T,DPS,4,24,3,6,14241,720,1685
+,,,,,,,,Team Falcons,SOMEONE,Tank,5,25,11,3,9660,0,8134
+Korea Stage,korea_seeding_decider_match6,Seeding Decider Match 6,Seeding Decider,3,Blizzard World,14:51,14.85,Team Falcons,Checkmate,DPS,1,30,5,8,10111,404,3622
+,,,,,,,,Team Falcons,ChiYo,Support,2,26,24,8,6935,10227,2355
+,,,,,,,,Team Falcons,Fielder,Support,3,13,34,9,5133,19352,0
+,,,,,,,,Team Falcons,Hanbin,Tank,4,31,9,8,15533,467,28422
+,,,,,,,,Team Falcons,MER1T,DPS,5,37,0,8,17861,0,0

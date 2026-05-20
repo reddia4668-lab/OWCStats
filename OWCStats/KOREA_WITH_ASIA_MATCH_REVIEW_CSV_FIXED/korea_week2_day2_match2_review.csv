@@ -1,0 +1,31 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_week2_day2_match2,Week2 Day 2 Match 2,Regular Season,1,,Oasis,9:02,9.0333,T1,Bliss,Support,1,20,22,0,3159,5987,717
+,,,,,,,,,T1,Jasm1ne,Tank,2,25,6,1,7959,0,6084
+,,,,,,,,,T1,Proud,DPS,3,30,0,5,8045,0,0
+,,,,,,,,,T1,skewed,Support,4,17,30,2,3941,9217,0
+,,,,,,,,,T1,ZEST,DPS,5,20,2,2,5620,559,278
+,,,,,,,,,Poker Face,CARU,Support,6,2,7,6,1779,6812,0
+,,,,,,,,,Poker Face,D4RT,DPS,7,5,0,7,4770,232,1071
+,,,,,,,,,Poker Face,Gur3um,Tank,8,8,2,9,5509,910,6486
+,,,,,,,,,Poker Face,M1NUT2,DPS,9,7,0,7,6806,0,0
+,,,,,,,,,Poker Face,TenTen,Support,10,4,4,9,2345,4207,1129
+Korea Stage,korea_week2_day2_match2,Week2 Day 2 Match 2,Regular Season,2,,Numbani,13:49,13.8167,Poker Face,CARU,Support,1,6,13,9,3626,13319,0
+,,,,,,,,,Poker Face,D4RT,DPS,2,12,2,10,8619,546,1358
+,,,,,,,,,Poker Face,Gur3um,Tank,3,12,4,9,9412,372,10790
+,,,,,,,,,Poker Face,M1NUT2,DPS,4,8,0,10,13094,703,0
+,,,,,,,,,Poker Face,TenTen,Support,5,9,11,2,4239,10684,1354
+,,,,,,,,,T1,Bliss,Support,6,15,16,2,4374,9058,2020
+,,,,,,,,,T1,Jasm1ne,Tank,7,21,4,5,11675,0,10204
+,,,,,,,,,T1,Proud,DPS,8,27,0,5,15684,502,0
+,,,,,,,,,T1,skewed,Support,9,13,25,3,5378,15677,0
+,,,,,,,,,T1,ZEST,DPS,10,23,2,5,9272,485,915
+Korea Stage,korea_week2_day2_match2,Week2 Day 2 Match 2,Regular Season,3,,Esperanca,6:45,6.75,Poker Face,CARU,Support,1,0,3,5,1968,4652,0
+,,,,,,,,,Poker Face,D4RT,DPS,2,3,0,6,3559,0,243
+,,,,,,,,,Poker Face,Gur3um,Tank,3,3,1,7,4599,1228,10656
+,,,,,,,,,Poker Face,M1NUT2,DPS,4,3,0,6,4934,118,4243
+,,,,,,,,,Poker Face,TenTen,Support,5,0,2,5,3133,4883,1365
+,,,,,,,,,T1,Bliss,Support,6,15,11,0,2977,5092,1137
+,,,,,,,,,T1,Jasm1ne,Tank,7,19,16,1,4871,1512,9078
+,,,,,,,,,T1,Proud,DPS,8,20,0,2,7601,0,0
+,,,,,,,,,T1,skewed,Support,9,13,17,0,4011,7171,0
+,,,,,,,,,T1,ZEST,DPS,10,17,3,1,6105,238,2958

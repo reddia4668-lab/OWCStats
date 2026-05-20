@@ -1,0 +1,61 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_playoff_semifinal_match_1,Playoff Semifinal Match 1,Playoff,1,Playoff Semifinal Match 1 Game 1.png,Lijiang Tower,6:25,6.4167,T1,Bliss,Support,1,2,3,5,1032,5564,0
+,,,,,,,,,T1,DONGHAK,Tank,2,5,3,4,5127,1904,11595
+,,,,,,,,,T1,Proud,DPS,3,4,0,8,9617,17,1049
+,,,,,,,,,T1,skewed,Support,4,2,5,7,3817,5470,0
+,,,,,,,,,T1,ZEST,DPS,5,5,0,6,4596,0,0
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,19,0,1,10682,519,1319
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,21,6,1,4908,706,2938
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,15,0,2,4935,0,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,8,18,1,3560,5840,0
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,8,14,3,1744,5920,0
+Korea Stage,korea_playoff_semifinal_match_1,Playoff Semifinal Match 1,Playoff,2,Playoff Semifinal Match 1 Game 2.png,Runasapi,11:20,11.3333,T1,Bliss,Support,1,14,21,5,4560,7026,1923
+,,,,,,,,,T1,DONGHAK,Tank,2,27,15,4,8951,4471,19281
+,,,,,,,,,T1,Proud,DPS,3,20,0,7,8976,0,0
+,,,,,,,,,T1,skewed,Support,4,12,21,4,4331,13129,0
+,,,,,,,,,T1,ZEST,DPS,5,28,6,8,9660,0,0
+,,,,,,,,,ZETA DIVISION,Bernar,Tank,6,17,6,8,8225,2430,18367
+,,,,,,,,,ZETA DIVISION,knife,DPS,7,16,0,10,8880,0,0
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,15,3,6,10851,0,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,3,15,10,4217,7848,0
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,10,12,6,6151,9022,372
+Korea Stage,korea_playoff_semifinal_match_1,Playoff Semifinal Match 1,Playoff,3,Playoff Semifinal Match 1 Game 3.png,Watchpoint: Gibraltar,13:15,13.25,T1,Bliss,Support,1,11,14,9,4689,10543,4050
+,,,,,,,,,T1,DONGHAK,Tank,2,20,5,5,12601,2992,13710
+,,,,,,,,,T1,Proud,DPS,3,13,0,8,13863,1440,0
+,,,,,,,,,T1,skewed,Support,4,19,20,6,6070,18688,513
+,,,,,,,,,T1,ZEST,DPS,5,16,0,7,7295,56,0
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,11,0,10,9538,860,75
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,17,7,6,12618,3234,14888
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,20,2,1,11064,432,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,8,12,7,5610,11255,1313
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,18,7,7,13713,8819,0
+Korea Stage,korea_playoff_semifinal_match_1,Playoff Semifinal Match 1,Playoff,4,Playoff Semifinal Match 1 Game 4.png,Numbani,10:28,10.4667,T1,Bliss,Support,1,5,9,7,1205,9067,0
+,,,,,,,,,T1,DONGHAK,Tank,2,10,4,6,7671,2070,5675
+,,,,,,,,,T1,Proud,DPS,3,11,2,8,10700,122,1386
+,,,,,,,,,T1,skewed,Support,4,2,5,7,5165,5667,846
+,,,,,,,,,T1,ZEST,DPS,5,7,0,7,7188,289,0
+,,,,,,,,,ZETA DIVISION,Bernar,Tank,6,25,10,1,8381,1862,13078
+,,,,,,,,,ZETA DIVISION,knife,DPS,7,18,2,5,13605,248,1314
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,19,0,2,10008,31,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,11,10,5,7624,7085,1107
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,16,17,4,3122,8983,0
+Korea Stage,korea_playoff_semifinal_match_1,Playoff Semifinal Match 1,Playoff,5,Playoff Semifinal Match 1 Game 5.png,Aatlis,17:40,17.6667,T1,Bliss,Support,1,24,29,9,6992,11125,1602
+,,,,,,,,,T1,DONGHAK,Tank,2,33,15,13,13742,658,11772
+,,,,,,,,,T1,Proud,DPS,3,37,3,16,19915,361,1029
+,,,,,,,,,T1,skewed,Support,4,22,31,10,7534,20183,0
+,,,,,,,,,T1,ZEST,DPS,5,29,1,13,14340,750,382
+,,,,,,,,,ZETA DIVISION,Bernar,Tank,6,35,22,12,13702,378,13798
+,,,,,,,,,ZETA DIVISION,knife,DPS,7,32,6,17,21093,0,1944
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,40,4,7,17933,2900,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,19,34,13,7577,16939,1888
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,24,16,13,5739,13339,0
+Korea Stage,korea_playoff_semifinal_match_1,Playoff Semifinal Match 1,Playoff,6,Playoff Semifinal Match 1 Game 6.png,Blizzard World,8:28,8.4667,T1,Bliss,Support,1,1,4,6,839,6128,0
+,,,,,,,,,T1,DONGHAK,Tank,2,7,4,7,5467,509,4109
+,,,,,,,,,T1,Proud,DPS,3,4,0,8,11981,0,811
+,,,,,,,,,T1,skewed,Support,4,4,3,5,6385,5883,581
+,,,,,,,,,T1,ZEST,DPS,5,5,0,7,6639,87,100
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,22,2,2,12225,0,1263
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,18,1,1,4242,1387,3750
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,16,0,2,7578,111,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,11,12,4,5575,6644,1298
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,11,13,1,1271,7339,0

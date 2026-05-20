@@ -1,0 +1,31 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Asia Stage,asia_playoff_lower_bracket_semifinal,Playoff Lower Bracket Semifinal,Playoff,1,Lower Bracket Semifinal Game 1.png,Busan,6:34,6.5667,VARREL,KSG,Tank,1,6,2,6,6018,1095,5521
+,,,,,,,,,VARREL,Nico,DPS,2,5,0,6,6381,744,682
+,,,,,,,,,VARREL,Qloud,Support,3,2,3,6,2221,5109,410
+,,,,,,,,,VARREL,Sley,Support,4,4,2,6,3945,4047,0
+,,,,,,,,,VARREL,TOPDRAGON,DPS,5,3,0,7,3509,67,1079
+,,,,,,,,,T1,Bliss,Support,6,14,14,0,2469,3681,502
+,,,,,,,,,T1,DONGHAK,Tank,7,21,11,1,6467,1908,8079
+,,,,,,,,,T1,Proud,DPS,8,18,0,1,9144,525,0
+,,,,,,,,,T1,skewed,Support,9,13,20,1,3000,10194,0
+,,,,,,,,,T1,ZEST,DPS,10,15,3,5,3719,62,296
+Asia Stage,asia_playoff_lower_bracket_semifinal,Playoff Lower Bracket Semifinal,Playoff,2,Lower Bracket Semifinal Game 2.png,Esperanca,10:49,10.8167,VARREL,KSG,Tank,1,8,5,9,9786,692,11472
+,,,,,,,,,VARREL,Nico,DPS,2,9,2,10,7783,323,1049
+,,,,,,,,,VARREL,Qloud,Support,3,7,7,11,2944,4941,489
+,,,,,,,,,VARREL,Sley,Support,4,6,9,8,1979,7671,0
+,,,,,,,,,VARREL,TOPDRAGON,DPS,5,12,0,7,6897,587,100
+,,,,,,,,,T1,Bliss,Support,6,22,22,0,2287,6102,0
+,,,,,,,,,T1,DONGHAK,Tank,7,25,14,5,8531,1132,5123
+,,,,,,,,,T1,Proud,DPS,8,32,1,3,13564,311,647
+,,,,,,,,,T1,skewed,Support,9,16,23,4,4457,6897,325
+,,,,,,,,,T1,ZEST,DPS,10,21,0,4,6392,63,0
+Asia Stage,asia_playoff_lower_bracket_semifinal,Playoff Lower Bracket Semifinal,Playoff,3,Lower Bracket Semifinal Game 3.png,Rialto,12:17,12.2833,VARREL,KSG,Tank,1,13,7,7,9708,3022,22671
+,,,,,,,,,VARREL,Nico,DPS,2,13,1,14,12051,245,2049
+,,,,,,,,,VARREL,Qloud,Support,3,2,7,13,4283,7463,839
+,,,,,,,,,VARREL,Sley,Support,4,7,7,7,3389,9546,0
+,,,,,,,,,VARREL,TOPDRAGON,DPS,5,11,0,12,11740,1997,0
+,,,,,,,,,T1,Bliss,Support,6,14,17,4,3002,7965,0
+,,,,,,,,,T1,DONGHAK,Tank,7,22,12,4,10972,3286,17513
+,,,,,,,,,T1,Proud,DPS,8,31,2,6,15346,435,1362
+,,,,,,,,,T1,skewed,Support,9,12,15,6,5809,9769,879
+,,,,,,,,,T1,ZEST,DPS,10,30,0,4,14524,2807,0

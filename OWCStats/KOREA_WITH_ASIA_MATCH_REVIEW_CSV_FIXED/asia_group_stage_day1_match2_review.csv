@@ -1,0 +1,21 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Asia Stage,asia_group_stage_day1_match2,Group Stage Day 1 Match 2,Group Stage,1,Group Stage Day 1 Match 2 Game 1.png,Oasis,8:45,8.75,Team Falcons,Checkmate,DPS,1,9,0,5,7512,185,0
+,,,,,,,,,Team Falcons,ChiYo,Support,2,7,4,4,2209,6389,0
+,,,,,,,,,Team Falcons,Fielder,Support,3,7,10,6,5356,9049,62
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,11,4,6,12002,2952,9462
+,,,,,,,,,Team Falcons,MER1T,DPS,5,12,1,5,12502,561,1185
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,8,10,3,3428,7756,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,14,0,3,7176,161,0
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,8,9,4,3,7360,6057,2302
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,18,3,3,13670,423,1121
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,7,17,3,4768,15810,0
+Asia Stage,asia_group_stage_day1_match2,Group Stage Day 1 Match 2,Group Stage,2,Group Stage Day 1 Match 2 Game 2.png,Watchpoint: Gibraltar,15:58,15.9667,Team Falcons,Checkmate,DPS,1,31,0,13,18069,3797,0
+,,,,,,,,,Team Falcons,ChiYo,Support,2,23,24,9,4373,15180,0
+,,,,,,,,,Team Falcons,Fielder,Support,3,21,36,9,9731,19982,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,33,23,9,14597,5501,39026
+,,,,,,,,,Team Falcons,MER1T,DPS,5,32,6,14,24626,991,2833
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,31,23,8,6049,12572,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,31,0,11,17960,2101,469
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,8,32,18,8,19857,2368,8171
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,40,7,11,22129,597,2500
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,22,45,9,8008,22070,0

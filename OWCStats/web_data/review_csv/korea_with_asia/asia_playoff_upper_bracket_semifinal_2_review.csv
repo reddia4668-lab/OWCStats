@@ -1,0 +1,51 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Asia Stage,asia_playoff_upper_bracket_semifinal_2,Playoff Upper Bracket Semifinal 2,Playoff,1,Upper Bracket Semifinal 2 Game 1.png,Lijiang Tower,11:06,11.1,T1,Bliss,Support,1,22,22,5,2566,8900,0
+,,,,,,,,,T1,DONGHAK,Tank,2,27,14,7,11920,2650,5899
+,,,,,,,,,T1,Proud,DPS,3,34,3,7,14930,250,1574
+,,,,,,,,,T1,skewed,Support,4,20,22,5,7547,8574,1498
+,,,,,,,,,T1,ZEST,DPS,5,21,0,5,10368,1208,0
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,15,13,9,3111,8638,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,13,0,9,11701,958,0
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,8,14,6,7,10651,1736,4336
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,20,2,9,16224,206,2038
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,6,9,9,5513,7934,772
+Asia Stage,asia_playoff_upper_bracket_semifinal_2,Playoff Upper Bracket Semifinal 2,Playoff,2,Upper Bracket Semifinal 2 Game 2.png,Runasapi,10:33,10.55,Crazy Raccoon,CH0R0NG,Support,1,10,12,0,2433,9772,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,22,0,5,11089,2197,0
+,,,,,,,,,Crazy Raccoon,MAX,Tank,3,21,9,3,9898,2369,19033
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,16,4,3,15195,720,1658
+,,,,,,,,,Crazy Raccoon,vigilante,Support,5,9,11,6,4812,8184,523
+,,,,,,,,,T1,Bliss,Support,6,2,4,3,1491,11678,0
+,,,,,,,,,T1,DONGHAK,Tank,7,9,4,8,8716,2841,11718
+,,,,,,,,,T1,Proud,DPS,8,10,1,5,13819,387,1758
+,,,,,,,,,T1,skewed,Support,9,5,7,8,3650,9503,631
+,,,,,,,,,T1,ZEST,DPS,10,10,0,6,7144,1488,0
+Asia Stage,asia_playoff_upper_bracket_semifinal_2,Playoff Upper Bracket Semifinal 2,Playoff,3,Upper Bracket Semifinal 2 Game 3.png,Watchpoint: Gibraltar,18:44,18.7333,Crazy Raccoon,CH0R0NG,Support,1,48,40,9,6886,16828,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,46,0,12,21032,2988,0
+,,,,,,,,,Crazy Raccoon,MAX,Tank,3,49,37,10,29784,4617,10515
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,53,11,10,25354,582,3255
+,,,,,,,,,Crazy Raccoon,vigilante,Support,5,32,53,11,8970,26362,0
+,,,,,,,,,T1,Bliss,Support,6,29,26,13,5507,14000,0
+,,,,,,,,,T1,DONGHAK,Tank,7,35,23,13,27052,6290,15781
+,,,,,,,,,T1,Proud,DPS,8,29,1,17,26371,349,3469
+,,,,,,,,,T1,skewed,Support,9,26,37,14,9469,25094,0
+,,,,,,,,,T1,ZEST,DPS,10,40,0,14,21093,3465,0
+Asia Stage,asia_playoff_upper_bracket_semifinal_2,Playoff Upper Bracket Semifinal 2,Playoff,4,Upper Bracket Semifinal 2 Game 4.png,Blizzard World,13:28,13.4667,Crazy Raccoon,CH0R0NG,Support,1,14,8,9,5011,9873,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,26,0,11,11866,185,276
+,,,,,,,,,Crazy Raccoon,MAX,Tank,3,21,7,12,17370,2107,8622
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,15,2,16,12783,128,2000
+,,,,,,,,,Crazy Raccoon,vigilante,Support,5,9,15,12,6097,16877,0
+,,,,,,,,,T1,Bliss,Support,6,26,29,7,3148,10294,0
+,,,,,,,,,T1,DONGHAK,Tank,7,41,29,6,17970,3571,7913
+,,,,,,,,,T1,Proud,DPS,8,42,1,7,20926,372,1678
+,,,,,,,,,T1,skewed,Support,9,24,35,7,7116,15946,0
+,,,,,,,,,T1,ZEST,DPS,10,33,0,5,13273,99,647
+Asia Stage,asia_playoff_upper_bracket_semifinal_2,Playoff Upper Bracket Semifinal 2,Playoff,5,Upper Bracket Semifinal 2 Game 5.png,Havana,11:30,11.5,T1,Bliss,Support,1,3,11,5,3691,6356,1471
+,,,,,,,,,T1,DONGHAK,Tank,2,13,3,7,8113,27,18385
+,,,,,,,,,T1,Proud,DPS,3,15,0,8,10997,0,0
+,,,,,,,,,T1,skewed,Support,4,4,10,5,4495,13948,0
+,,,,,,,,,T1,ZEST,DPS,5,13,3,9,9077,75,4
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,20,19,5,4032,7619,1661
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,20,7,4,10027,0,0
+,,,,,,,,,Crazy Raccoon,MAX,Tank,8,22,3,3,9204,394,14187
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,23,0,5,10122,0,0
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,8,25,4,3016,15416,0

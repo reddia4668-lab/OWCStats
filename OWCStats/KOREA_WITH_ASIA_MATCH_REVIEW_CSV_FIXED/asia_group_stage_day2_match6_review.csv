@@ -1,0 +1,31 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Asia Stage,asia_group_stage_day2_match6,Group Stage Day 2 Match 6,Group Stage,1,Group Stage Day 2 Match 6 Game 1.png,Busan,10:23,10.3833,VARREL,KSG,Tank,1,23,10,5,9725,2438,9001
+,,,,,,,,,VARREL,Nico,DPS,2,20,1,5,11437,926,1430
+,,,,,,,,,VARREL,Qloud,Support,3,8,9,8,4738,5926,918
+,,,,,,,,,VARREL,Sley,Support,4,10,11,1,1717,8300,0
+,,,,,,,,,VARREL,TOPDRAGON,DPS,5,18,0,6,8486,333,0
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,5,6,5,2914,7454,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,11,0,6,7361,301,0
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,8,10,3,4,9141,2614,10768
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,16,2,10,10710,996,1411
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,7,5,6,4802,6294,994
+Asia Stage,asia_group_stage_day2_match6,Group Stage Day 2 Match 6,Group Stage,2,Group Stage Day 2 Match 6 Game 2.png,Runasapi,10:27,10.45,Crazy Raccoon,CH0R0NG,Support,1,19,13,3,1703,8647,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,24,0,1,8153,84,0
+,,,,,,,,,Crazy Raccoon,MAX,Tank,3,28,15,4,9365,0,6728
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,22,4,6,11358,442,1458
+,,,,,,,,,Crazy Raccoon,vigilante,Support,5,13,14,4,2963,7290,963
+,,,,,,,,,VARREL,KSG,Tank,6,11,7,8,6682,0,5294
+,,,,,,,,,VARREL,Nico,DPS,7,10,1,9,9487,787,1552
+,,,,,,,,,VARREL,Qloud,Support,8,5,10,9,2834,8428,670
+,,,,,,,,,VARREL,Sley,Support,9,13,4,8,5671,5933,0
+,,,,,,,,,VARREL,TOPDRAGON,DPS,10,6,0,6,6028,256,0
+Asia Stage,asia_group_stage_day2_match6,Group Stage Day 2 Match 6,Group Stage,3,Group Stage Day 2 Match 6 Game 3.png,Watchpoint: Gibraltar,6:05,6.0833,VARREL,KSG,Tank,1,16,10,0,5946,1673,10227
+,,,,,,,,,VARREL,Nico,DPS,2,13,1,1,8174,0,492
+,,,,,,,,,VARREL,Qloud,Support,3,7,6,3,2160,4418,91
+,,,,,,,,,VARREL,Sley,Support,4,7,3,1,1466,5623,0
+,,,,,,,,,VARREL,TOPDRAGON,DPS,5,14,0,0,6487,1050,0
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,3,4,5,2668,5048,1116
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,3,1,4,4869,240,1352
+,,,,,,,,,Crazy Raccoon,MAX,Tank,8,4,2,4,3396,970,10331
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,4,0,5,5316,538,39
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,0,2,4,1724,5092,0

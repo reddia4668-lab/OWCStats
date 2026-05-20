@@ -1,0 +1,41 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_playoff_quarterfinal_match_2,Playoff Quarterfinal Match 2,Playoff,1,Playoff Quarterfinal Match 2 Game 1.png,Oasis,14:08,14.1333,ONSIDE GAMING,Attack,Tank,1,15,4,8,11376,4616,28746
+,,,,,,,,,ONSIDE GAMING,IRONY,Support,2,8,17,8,5597,14015,0
+,,,,,,,,,ONSIDE GAMING,Kilo,DPS,3,11,0,11,13338,814,0
+,,,,,,,,,ONSIDE GAMING,OPENER,Support,4,8,15,8,5748,10251,1639
+,,,,,,,,,ONSIDE GAMING,SP1NT,DPS,5,13,4,10,12851,0,0
+,,,,,,,,,T1,Bliss,Support,6,8,17,5,3649,8790,1314
+,,,,,,,,,T1,DONGHAK,Tank,7,29,20,6,10728,5559,27501
+,,,,,,,,,T1,Proud,DPS,8,30,0,5,18612,689,0
+,,,,,,,,,T1,skewed,Support,9,8,25,3,5969,18179,0
+,,,,,,,,,T1,ZEST,DPS,10,26,4,7,13378,0,0
+Korea Stage,korea_playoff_quarterfinal_match_2,Playoff Quarterfinal Match 2,Playoff,2,Playoff Quarterfinal Match 2 Game 2.png,Havana,18:57,18.95,ONSIDE GAMING,Attack,Tank,1,28,7,11,23344,153,17639
+,,,,,,,,,ONSIDE GAMING,IRONY,Support,2,18,36,12,8132,29243,0
+,,,,,,,,,ONSIDE GAMING,Kilo,DPS,3,29,0,16,22108,1708,0
+,,,,,,,,,ONSIDE GAMING,OPENER,Support,4,17,23,13,5109,12662,3617
+,,,,,,,,,ONSIDE GAMING,SP1NT,DPS,5,30,1,14,15632,1527,3502
+,,,,,,,,,T1,Bliss,Support,6,36,33,11,6760,15628,3809
+,,,,,,,,,T1,DONGHAK,Tank,7,38,13,7,21022,255,17013
+,,,,,,,,,T1,Proud,DPS,8,47,0,11,26103,1723,2
+,,,,,,,,,T1,skewed,Support,9,22,43,6,8318,31854,0
+,,,,,,,,,T1,ZEST,DPS,10,36,2,11,13333,320,522
+Korea Stage,korea_playoff_quarterfinal_match_2,Playoff Quarterfinal Match 2,Playoff,3,Playoff Quarterfinal Match 2 Game 3.png,Numbani,16:11,16.1833,T1,Bliss,Support,1,18,24,4,3107,12552,0
+,,,,,,,,,T1,DONGHAK,Tank,2,31,6,5,11764,2694,11729
+,,,,,,,,,T1,Proud,DPS,3,30,2,8,21979,596,2546
+,,,,,,,,,T1,skewed,Support,4,11,12,5,8914,11140,2439
+,,,,,,,,,T1,ZEST,DPS,5,29,0,3,13625,190,0
+,,,,,,,,,ONSIDE GAMING,Attack,Tank,6,14,7,8,10974,3854,21042
+,,,,,,,,,ONSIDE GAMING,IRONY,Support,7,7,8,11,5105,12456,831
+,,,,,,,,,ONSIDE GAMING,Kilo,DPS,8,15,3,13,21282,1017,2437
+,,,,,,,,,ONSIDE GAMING,OPENER,Support,9,8,11,7,2352,14353,0
+,,,,,,,,,ONSIDE GAMING,SP1NT,DPS,10,18,0,8,17024,117,0
+Korea Stage,korea_playoff_quarterfinal_match_2,Playoff Quarterfinal Match 2,Playoff,4,Playoff Quarterfinal Match 2 Game 4.png,Esperanca,10:07,10.1167,ONSIDE GAMING,Attack,Tank,1,10,8,5,6494,2180,11049
+,,,,,,,,,ONSIDE GAMING,IRONY,Support,2,3,5,8,4569,5363,697
+,,,,,,,,,ONSIDE GAMING,Kilo,DPS,3,10,1,6,12948,756,1444
+,,,,,,,,,ONSIDE GAMING,OPENER,Support,4,7,11,5,1599,7258,0
+,,,,,,,,,ONSIDE GAMING,SP1NT,DPS,5,9,0,7,8660,23,0
+,,,,,,,,,T1,Bliss,Support,6,6,15,5,811,6941,0
+,,,,,,,,,T1,DONGHAK,Tank,7,20,4,1,6271,2016,4191
+,,,,,,,,,T1,Proud,DPS,8,16,1,7,12440,401,1610
+,,,,,,,,,T1,skewed,Support,9,10,12,3,5265,6351,998
+,,,,,,,,,T1,ZEST,DPS,10,20,0,2,7406,44,0

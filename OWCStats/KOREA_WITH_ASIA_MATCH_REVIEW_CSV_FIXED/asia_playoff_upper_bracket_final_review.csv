@@ -1,0 +1,41 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Asia Stage,asia_playoff_upper_bracket_final,Playoff Upper Bracket Final,Playoff,1,Upper Bracket Final Game 1.png,Lijiang Tower,8:30,8.5,ZETA DIVISION,knife,DPS,1,20,2,7,10565,173,1440
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,25,13,5,11685,1712,4129
+,,,,,,,,,ZETA DIVISION,Proper,DPS,3,25,0,5,10297,1665,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,4,15,19,7,4868,5344,505
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,5,15,18,4,1894,7717,0
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,9,8,8,1938,6949,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,16,0,8,8530,1448,0
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,8,17,12,9,10184,2173,5579
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,17,2,6,12020,343,1741
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,8,14,7,3205,8376,1300
+Asia Stage,asia_playoff_upper_bracket_final,Playoff Upper Bracket Final,Playoff,2,Upper Bracket Final Game 2.png,Midtown,14:01,14.0167,ZETA DIVISION,Bernar,Tank,1,18,8,6,13254,2982,21390
+,,,,,,,,,ZETA DIVISION,knife,DPS,2,16,1,9,12009,1222,689
+,,,,,,,,,ZETA DIVISION,Proper,DPS,3,12,0,6,9259,893,3209
+,,,,,,,,,ZETA DIVISION,Shu,Support,4,6,10,9,6120,12552,937
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,5,7,3,10,7435,10523,180
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,13,13,9,8535,8773,1352
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,22,4,6,10905,97,901
+,,,,,,,,,Crazy Raccoon,MAX,Tank,8,21,10,4,11094,3802,18602
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,24,2,6,13834,359,0
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,9,23,2,4777,18325,655
+Asia Stage,asia_playoff_upper_bracket_final,Playoff Upper Bracket Final,Playoff,3,Upper Bracket Final Game 3.png,Suravasa,11:31,11.5167,Crazy Raccoon,CH0R0NG,Support,1,13,13,10,4370,8497,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,12,0,13,8308,1362,0
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,3,17,11,7,15811,2596,7115
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,16,6,13,12476,244,1953
+,,,,,,,,,Crazy Raccoon,vigilante,Support,5,12,19,8,4436,17759,0
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,24,4,8,14614,381,1286
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,36,22,4,17731,2836,12675
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,33,0,7,14162,2324,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,27,30,6,6498,8295,1757
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,30,21,2,4134,10547,0
+Asia Stage,asia_playoff_upper_bracket_final,Playoff Upper Bracket Final,Playoff,4,Upper Bracket Final Game 4.png,Havana,5:30,5.5,ZETA DIVISION,Bernar,Tank,1,9,2,1,5821,0,8234
+,,,,,,,,,ZETA DIVISION,knife,DPS,2,8,0,2,4654,296,0
+,,,,,,,,,ZETA DIVISION,Proper,DPS,3,15,0,0,4329,0,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,4,9,10,1,2122,4008,290
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,5,8,3,2,4598,4298,0
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,2,1,6,1968,4504,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,3,0,4,2605,105,0
+,,,,,,,,,Crazy Raccoon,MAX,Tank,8,4,2,4,4586,0,8986
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,4,0,5,4060,178,0
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,1,2,2,1360,6198,416

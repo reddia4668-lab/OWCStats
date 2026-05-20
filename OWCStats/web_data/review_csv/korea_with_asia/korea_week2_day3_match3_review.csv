@@ -1,0 +1,41 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_week2_day3_match3,Week2 Day 3 Match 3,Regular Season,1,,Busan,7:41,7.6833,Team Falcons,Checkmate,DPS,1,10,1,9,5455,185,858
+,,,,,,,,,Team Falcons,ChiYo,Support,2,11,9,6,3229,4609,1067
+,,,,,,,,,Team Falcons,Fielder,Support,3,6,13,7,3585,8218,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,10,1,5,6134,1110,8492
+,,,,,,,,,Team Falcons,MER1T,DPS,5,14,0,7,5948,0,0
+,,,,,,,,,T1,Bliss,Support,6,14,16,1,3196,5956,1436
+,,,,,,,,,T1,Jasm1ne,Tank,7,16,5,4,8508,0,6703
+,,,,,,,,,T1,Proud,DPS,8,21,0,4,5832,0,0
+,,,,,,,,,T1,skewed,Support,9,12,26,3,4082,9320,0
+,,,,,,,,,T1,ZEST,DPS,10,18,1,5,5966,250,808
+Korea Stage,korea_week2_day3_match3,Week2 Day 3 Match 3,Regular Season,2,,Esperanca,11:56,11.9333,Team Falcons,Checkmate,DPS,1,20,9,9,8981,795,4413
+,,,,,,,,,Team Falcons,ChiYo,Support,2,17,14,7,5062,9378,3655
+,,,,,,,,,Team Falcons,Fielder,Support,3,9,23,8,3953,13143,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,15,5,7,5241,3093,24849
+,,,,,,,,,Team Falcons,MER1T,DPS,5,16,1,9,12146,0,698
+,,,,,,,,,T1,Bliss,Support,6,20,20,5,4269,8879,1779
+,,,,,,,,,T1,Jasm1ne,Tank,7,27,12,4,13138,0,8313
+,,,,,,,,,T1,Proud,DPS,8,30,0,6,13137,0,0
+,,,,,,,,,T1,skewed,Support,9,17,24,5,6100,12237,0
+,,,,,,,,,T1,ZEST,DPS,10,19,1,9,9409,0,1812
+Korea Stage,korea_week2_day3_match3,Week2 Day 3 Match 3,Regular Season,3,,Havana,12:14,12.2333,Team Falcons,Checkmate,DPS,1,14,2,11,6049,41,1600
+,,,,,,,,,Team Falcons,ChiYo,Support,2,19,17,7,4777,11027,3227
+,,,,,,,,,Team Falcons,Fielder,Support,3,17,25,7,3580,15642,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,30,5,7,10665,0,10094
+,,,,,,,,,Team Falcons,MER1T,DPS,5,29,0,6,15233,1101,79
+,,,,,,,,,T1,Bliss,Support,6,20,17,7,3729,7619,1645
+,,,,,,,,,T1,Jasm1ne,Tank,7,23,10,8,11100,0,11209
+,,,,,,,,,T1,Proud,DPS,8,27,0,8,16868,870,0
+,,,,,,,,,T1,skewed,Support,9,13,27,8,4390,13963,0
+,,,,,,,,,T1,ZEST,DPS,10,26,5,9,9580,174,1606
+Korea Stage,korea_week2_day3_match3,Week2 Day 3 Match 3,Regular Season,4,,Blizzard World,17:29,17.4833,Team Falcons,Checkmate,DPS,1,26,6,14,10670,283,2975
+,,,,,,,,,Team Falcons,ChiYo,Support,2,26,27,14,6768,13143,4269
+,,,,,,,,,Team Falcons,Fielder,Support,3,24,35,13,5930,23547,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,38,9,12,17749,311,15697
+,,,,,,,,,Team Falcons,MER1T,DPS,5,33,0,10,20258,1423,0
+,,,,,,,,,T1,Bliss,Support,6,32,32,13,6052,13484,4106
+,,,,,,,,,T1,Jasm1ne,Tank,7,42,15,11,18867,56,13426
+,,,,,,,,,T1,Proud,DPS,8,50,0,10,22300,0,0
+,,,,,,,,,T1,skewed,Support,9,33,50,6,8398,20995,0
+,,,,,,,,,T1,ZEST,DPS,10,25,3,12,11588,564,1342

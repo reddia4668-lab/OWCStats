@@ -1,0 +1,51 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Asia Stage,asia_playoff_upper_bracket_semifinal_1,Playoff Upper Bracket Semifinal 1,Playoff,1,Upper Bracket Semifinal 1 Game 1.png,Lijiang Tower,8:00,8.0,VARREL,KSG,Tank,1,19,7,3,6242,1130,8579
+,,,,,,,,,VARREL,Nico,DPS,2,22,5,5,9382,134,1511
+,,,,,,,,,VARREL,Qloud,Support,3,11,13,3,4108,5225,1302
+,,,,,,,,,VARREL,Sley,Support,4,16,14,2,1760,8647,0
+,,,,,,,,,VARREL,TOPDRAGON,DPS,5,18,0,3,6402,944,0
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,12,1,7,10248,0,1094
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,7,1,6,6286,671,7077
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,9,1,6,6108,1205,1132
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,6,6,6,4786,3383,902
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,4,7,7,1702,5003,0
+Asia Stage,asia_playoff_upper_bracket_semifinal_1,Playoff Upper Bracket Semifinal 1,Playoff,2,Upper Bracket Semifinal 1 Game 2.png,Blizzard World,10:10,10.1667,VARREL,KSG,Tank,1,7,2,9,9280,690,5534
+,,,,,,,,,VARREL,Nico,DPS,2,4,0,9,9609,0,1263
+,,,,,,,,,VARREL,Qloud,Support,3,1,5,9,5276,4949,870
+,,,,,,,,,VARREL,Sley,Support,4,5,6,7,2415,9327,0
+,,,,,,,,,VARREL,TOPDRAGON,DPS,5,6,0,9,8211,1027,0
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,32,3,4,13627,118,1381
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,28,7,0,6385,2121,4207
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,22,0,0,8648,42,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,18,17,6,5618,5316,591
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,19,26,1,2407,8211,0
+Asia Stage,asia_playoff_upper_bracket_semifinal_1,Playoff Upper Bracket Semifinal 1,Playoff,3,Upper Bracket Semifinal 1 Game 3.png,Esperanca,10:23,10.3833,VARREL,KSG,Tank,1,19,7,3,5540,2684,11830
+,,,,,,,,,VARREL,Nico,DPS,2,22,2,4,11845,407,1496
+,,,,,,,,,VARREL,Qloud,Support,3,10,14,7,4608,7089,1264
+,,,,,,,,,VARREL,Sley,Support,4,14,17,2,2646,9170,0
+,,,,,,,,,VARREL,TOPDRAGON,DPS,5,16,2,4,10901,0,1480
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,9,1,10,11204,351,1490
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,8,3,7,6916,694,10135
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,9,0,4,7710,0,2069
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,6,12,7,6399,6531,659
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,8,7,6,2063,7374,0
+Asia Stage,asia_playoff_upper_bracket_semifinal_1,Playoff Upper Bracket Semifinal 1,Playoff,4,Upper Bracket Semifinal 1 Game 4.png,Havana,15:41,15.6833,VARREL,KSG,Tank,1,31,13,6,13378,4686,29443
+,,,,,,,,,VARREL,Nico,DPS,2,25,2,10,18442,748,1659
+,,,,,,,,,VARREL,Qloud,Support,3,10,22,10,8244,11123,1128
+,,,,,,,,,VARREL,Sley,Support,4,17,16,9,4563,14405,0
+,,,,,,,,,VARREL,TOPDRAGON,DPS,5,29,0,10,13469,2554,0
+,,,,,,,,,ZETA DIVISION,Bernar,Tank,6,29,10,7,15472,4854,26021
+,,,,,,,,,ZETA DIVISION,knife,DPS,7,26,2,12,16236,379,1789
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,24,0,6,13646,1349,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,16,25,11,8491,12558,2102
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,19,18,12,4753,12106,0
+Asia Stage,asia_playoff_upper_bracket_semifinal_1,Playoff Upper Bracket Semifinal 1,Playoff,5,Upper Bracket Semifinal 1 Game 5.png,Busan,11:44,11.7333,VARREL,KSG,Tank,1,14,5,5,7947,1628,9485
+,,,,,,,,,VARREL,Nico,DPS,2,17,0,9,12093,542,310
+,,,,,,,,,VARREL,Qloud,Support,3,9,10,8,2956,11175,604
+,,,,,,,,,VARREL,Sley,Support,4,10,5,8,6909,9475,21
+,,,,,,,,,VARREL,TOPDRAGON,DPS,5,11,5,9,8986,873,1688
+,,,,,,,,,ZETA DIVISION,Bernar,Tank,6,25,11,6,9571,2787,9877
+,,,,,,,,,ZETA DIVISION,knife,DPS,7,18,1,6,10626,1240,2819
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,21,0,3,11097,1034,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,7,10,4,4988,10086,598
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,12,1,8,10206,6317,0

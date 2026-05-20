@@ -1,7 +1,7 @@
 # Player Stats QA Report
 
-- Generated: `2026-04-29 14:59:09`
-- Scanned review files: `87`
+- Generated: `2026-05-11 15:59:09`
+- Scanned review files: `93`
 - Critical findings: `117`
 - Warning findings: `51`
 - Info findings: `204`

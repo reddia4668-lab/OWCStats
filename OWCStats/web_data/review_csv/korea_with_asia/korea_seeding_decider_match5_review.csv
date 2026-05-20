@@ -1,0 +1,31 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_seeding_decider_match5,Seeding Decider Match 5,Seeding Decider,1,,Lijiang Tower,8:50,8.8333,Crazy Raccoon,CH0R0NG,Support,1,12,8,5,3872,5873,558
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,12,0,8,7321,60,0
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,3,15,6,5,7690,1474,10302
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,10,0,9,8622,362,0
+,,,,,,,,,Crazy Raccoon,vigilante,Support,5,6,12,8,5204,8245,0
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,16,6,7,6769,293,247
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,19,10,3,7890,1363,5404
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,24,1,0,7509,10,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,5,22,4,3260,7341,0
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,20,4,5,9304,5890,0
+Korea Stage,korea_seeding_decider_match5,Seeding Decider Match 5,Seeding Decider,2,,Havana,11:24,11.4,ZETA DIVISION,Bernar,Tank,1,18,9,3,10843,2793,21103
+,,,,,,,,,ZETA DIVISION,knife,DPS,2,16,0,7,12809,72,1181
+,,,,,,,,,ZETA DIVISION,Proper,DPS,3,17,0,4,8566,68,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,4,11,15,5,5211,9587,983
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,5,14,13,4,2631,9691,0
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,7,6,8,2368,9763,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,12,0,5,7425,1399,2181
+,,,,,,,,,Crazy Raccoon,MAX,Tank,8,14,5,6,7197,2182,16228
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,19,1,7,14908,290,1651
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,9,14,5,5641,8328,638
+Korea Stage,korea_seeding_decider_match5,Seeding Decider Match 5,Seeding Decider,3,,Suravasa,9:38,9.6333,Crazy Raccoon,CH0R0NG,Support,1,5,10,5,2004,7381,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,10,0,8,7157,119,0
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,3,7,2,7,6574,1698,4636
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,8,2,11,9624,193,1411
+,,,,,,,,,Crazy Raccoon,vigilante,Support,5,6,5,11,5036,3209,251
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,23,2,5,13534,156,1136
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,21,3,2,7248,1773,4015
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,29,0,2,9889,95,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,17,9,7,5787,3590,244
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,21,21,2,3237,7115,0

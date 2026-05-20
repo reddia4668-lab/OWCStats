@@ -1,0 +1,31 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_seeding_decider_match6,Seeding Decider Match 6,Seeding Decider,1,,Lijiang Tower,9:57,9.95,Team Falcons,Checkmate,DPS,1,25,9,3,14423,0,0
+,,,,,,,,,Team Falcons,ChiYo,Support,2,16,19,2,6523,8327,2997
+,,,,,,,,,Team Falcons,Fielder,Support,3,13,23,3,5295,14514,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,20,8,3,7163,3093,23279
+,,,,,,,,,Team Falcons,MER1T,DPS,5,16,0,6,11907,775,0
+,,,,,,,,,ONSIDE GAMING,Attack,Tank,6,17,7,5,10652,4156,25163
+,,,,,,,,,ONSIDE GAMING,IRONY,Support,7,4,12,6,5191,12810,0
+,,,,,,,,,ONSIDE GAMING,Kilo,DPS,8,12,0,9,11400,728,0
+,,,,,,,,,ONSIDE GAMING,OPENER,Support,9,4,7,9,4189,8759,1878
+,,,,,,,,,ONSIDE GAMING,SP1NT,DPS,10,9,5,9,9031,0,0
+Korea Stage,korea_seeding_decider_match6,Seeding Decider Match 6,Seeding Decider,2,,Runasapi,10:25,10.4167,ONSIDE GAMING,Attack,Tank,1,8,2,8,6911,0,6278
+,,,,,,,,,ONSIDE GAMING,IRONY,Support,2,11,11,8,3443,11514,0
+,,,,,,,,,ONSIDE GAMING,Kilo,DPS,3,8,0,9,11767,381,2000
+,,,,,,,,,ONSIDE GAMING,OPENER,Support,4,9,8,8,2530,6349,0
+,,,,,,,,,ONSIDE GAMING,SP1NT,DPS,5,12,0,7,8716,94,382
+,,,,,,,,,Team Falcons,Checkmate,DPS,6,29,0,2,7163,43,0
+,,,,,,,,,Team Falcons,ChiYo,Support,7,16,18,2,1892,7352,0
+,,,,,,,,,Team Falcons,Fielder,Support,8,16,27,4,2436,14812,0
+,,,,,,,,,Team Falcons,MER1T,DPS,9,24,3,6,14241,720,1685
+,,,,,,,,,Team Falcons,SOMEONE,Tank,10,25,11,3,9660,0,8134
+Korea Stage,korea_seeding_decider_match6,Seeding Decider Match 6,Seeding Decider,3,,Blizzard World,14:51,14.85,Team Falcons,Checkmate,DPS,1,30,5,8,10111,404,3622
+,,,,,,,,,Team Falcons,ChiYo,Support,2,26,24,8,6935,10227,2355
+,,,,,,,,,Team Falcons,Fielder,Support,3,13,34,9,5133,19352,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,31,9,8,15533,467,28422
+,,,,,,,,,Team Falcons,MER1T,DPS,5,37,0,8,17861,0,0
+,,,,,,,,,ONSIDE GAMING,Attack,Tank,6,24,17,10,16465,0,12662
+,,,,,,,,,ONSIDE GAMING,IRONY,Support,7,16,22,8,6497,21437,0
+,,,,,,,,,ONSIDE GAMING,Kilo,DPS,8,26,0,10,14096,122,0
+,,,,,,,,,ONSIDE GAMING,OPENER,Support,9,9,16,13,5077,11663,2893
+,,,,,,,,,ONSIDE GAMING,SP1NT,DPS,10,19,6,10,11600,452,1441

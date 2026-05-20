@@ -1,0 +1,41 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_week4_day1_match2,Week4 Day 1 Match 2,Regular Season,1,,Busan,8:38,8.6333,T1,Bliss,Support,1,3,7,7,3757,4210,533
+,,,,,,,,,T1,DONGHAK,Tank,2,11,6,2,5696,2317,7843
+,,,,,,,,,T1,Proud,DPS,3,14,0,8,8751,697,0
+,,,,,,,,,T1,skewed,Support,4,6,10,5,2239,9364,466
+,,,,,,,,,T1,ZEST,DPS,5,10,0,3,4423,195,0
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,11,0,5,7485,817,0
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,14,2,4,6480,1467,7634
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,14,0,2,5440,119,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,6,8,5,3987,5997,185
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,9,2,3,7074,5119,0
+Korea Stage,korea_week4_day1_match2,Week4 Day 1 Match 2,Regular Season,2,,Suravasa,11:17,11.2833,T1,Bliss,Support,1,18,17,2,3967,7275,2046
+,,,,,,,,,T1,DONGHAK,Tank,2,23,6,3,8708,1892,6401
+,,,,,,,,,T1,Proud,DPS,3,21,0,3,15006,998,0
+,,,,,,,,,T1,skewed,Support,4,16,26,4,6058,8969,0
+,,,,,,,,,T1,ZEST,DPS,5,25,0,4,7883,0,0
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,12,2,8,9130,0,187
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,9,0,7,8029,2169,11784
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,10,0,4,10176,88,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,8,7,7,5370,10664,1015
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,7,11,8,4015,8625,7023
+Korea Stage,korea_week4_day1_match2,Week4 Day 1 Match 2,Regular Season,3,,Havana,15:17,15.2833,T1,Bliss,Support,1,7,13,11,3973,10846,1223
+,,,,,,,,,T1,DONGHAK,Tank,2,24,5,8,11829,2375,13151
+,,,,,,,,,T1,Proud,DPS,3,19,0,16,9581,0,0
+,,,,,,,,,T1,skewed,Support,4,7,16,11,3336,17538,382
+,,,,,,,,,T1,ZEST,DPS,5,22,3,9,11371,324,4488
+,,,,,,,,,ZETA DIVISION,Bernar,Tank,6,32,6,2,14478,1828,21472
+,,,,,,,,,ZETA DIVISION,knife,DPS,7,27,4,10,14556,1018,265
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,29,4,7,11034,829,4400
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,12,18,11,6092,8503,847
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,19,10,12,10583,6794,0
+Korea Stage,korea_week4_day1_match2,Week4 Day 1 Match 2,Regular Season,4,,Blizzard World,12:18,12.3,T1,Bliss,Support,1,11,11,7,4199,8290,2043
+,,,,,,,,,T1,DONGHAK,Tank,2,12,8,8,10326,2175,10011
+,,,,,,,,,T1,Proud,DPS,3,12,0,9,15108,735,0
+,,,,,,,,,T1,skewed,Support,4,13,14,6,6054,15014,0
+,,,,,,,,,T1,ZEST,DPS,5,14,0,8,10294,89,0
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,22,5,7,13646,1310,25
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,26,9,5,10402,2323,7901
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,26,2,3,10907,212,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,18,27,3,7116,14150,0
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,21,11,4,12158,8009,0

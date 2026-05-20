@@ -1,0 +1,31 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_week1_day2_match2,Week1 Day 2 Match 2,Regular Season,1,,Oasis,6:57,6.95,Cheeseburger,Argon,DPS,1,3,0,8,6044,48,564
+,,,,,,,,,Cheeseburger,Faith,Support,2,5,3,6,3186,4992,811
+,,,,,,,,,Cheeseburger,SeungAn,Tank,3,4,3,4,4812,2137,11934
+,,,,,,,,,Cheeseburger,WoochaN,Support,4,4,4,4,3614,4494,0
+,,,,,,,,,Cheeseburger,Zesin,DPS,5,4,0,4,5051,0,0
+,,,,,,,,,Team Falcons,Checkmate,DPS,6,9,1,3,5201,123,1298
+,,,,,,,,,Team Falcons,ChiYo,Support,7,8,11,0,3862,6658,1360
+,,,,,,,,,Team Falcons,Fielder,Support,8,8,16,2,2775,6817,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,9,18,9,0,6154,2528,10050
+,,,,,,,,,Team Falcons,MER1T,DPS,10,14,0,4,5207,0,0
+Korea Stage,korea_week1_day2_match2,Week1 Day 2 Match 2,Regular Season,2,,Watchpoint: Gibraltar,9:04,9.0667,Cheeseburger,Argon,DPS,1,5,0,8,5551,95,550
+,,,,,,,,,Cheeseburger,Faith,Support,2,3,1,6,3018,6385,1705
+,,,,,,,,,Cheeseburger,FARMER,Tank,3,6,2,10,10501,2310,14004
+,,,,,,,,,Cheeseburger,WoochaN,Support,4,2,5,8,5032,7953,0
+,,,,,,,,,Cheeseburger,Zesin,DPS,5,2,0,9,6603,161,0
+,,,,,,,,,Team Falcons,Checkmate,DPS,6,18,3,2,8857,150,1479
+,,,,,,,,,Team Falcons,ChiYo,Support,7,12,20,2,4393,8811,2580
+,,,,,,,,,Team Falcons,Fielder,Support,8,16,25,0,4878,12649,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,9,23,4,0,9769,1952,12198
+,,,,,,,,,Team Falcons,MER1T,DPS,10,20,3,3,9178,0,127
+Korea Stage,korea_week1_day2_match2,Week1 Day 2 Match 2,Regular Season,3,,Suravasa,6:35,6.5833,Cheeseburger,Argon,DPS,1,1,0,8,4415,0,412
+,,,,,,,,,Cheeseburger,Faith,Support,2,0,0,5,1728,2333,670
+,,,,,,,,,Cheeseburger,SeungAn,Tank,3,1,0,4,2337,1373,6072
+,,,,,,,,,Cheeseburger,WoochaN,Support,4,1,0,4,4178,5318,0
+,,,,,,,,,Cheeseburger,Zesin,DPS,5,0,0,6,3819,0,0
+,,,,,,,,,Team Falcons,Checkmate,DPS,6,16,2,0,6489,103,877
+,,,,,,,,,Team Falcons,ChiYo,Support,7,10,14,0,3316,4853,536
+,,,,,,,,,Team Falcons,Fielder,Support,8,12,18,0,3346,7602,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,9,19,6,0,3520,1272,9265
+,,,,,,,,,Team Falcons,MER1T,DPS,10,13,4,1,4959,145,2425

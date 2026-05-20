@@ -1,0 +1,41 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_seeding_decider_match3,Seeding Decider Match 3,Seeding Decider,1,,Lijiang Tower,9:11,9.1833,Team Falcons,Checkmate,DPS,1,17,8,7,8088,664,1927
+,,,,,,,,,Team Falcons,ChiYo,Support,2,9,13,10,3241,6873,1994
+,,,,,,,,,Team Falcons,Fielder,Support,3,6,18,8,2697,12365,0
+,,,,,,,,,Team Falcons,MER1T,DPS,4,13,1,10,7656,0,394
+,,,,,,,,,Team Falcons,SOMEONE,Tank,5,17,7,8,5557,1647,14767
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,26,2,5,10318,789,1059
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,26,12,6,9430,795,4159
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,26,13,3,11805,0,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,9,15,6,4350,4258,817
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,20,19,2,5042,7526,0
+Korea Stage,korea_seeding_decider_match3,Seeding Decider Match 3,Seeding Decider,2,,Runasapi,8:48,8.8,Team Falcons,Checkmate,DPS,1,12,1,9,7829,0,0
+,,,,,,,,,Team Falcons,ChiYo,Support,2,10,11,5,3227,11169,0
+,,,,,,,,,Team Falcons,Fielder,Support,3,6,7,7,2114,7561,629
+,,,,,,,,,Team Falcons,MER1T,DPS,4,13,0,5,9862,742,0
+,,,,,,,,,Team Falcons,SOMEONE,Tank,5,14,3,5,8242,0,8778
+,,,,,,,,,ZETA DIVISION,Bernar,Tank,6,20,5,5,7826,550,11230
+,,,,,,,,,ZETA DIVISION,knife,DPS,7,23,0,4,9437,457,0
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,17,5,5,9433,0,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,7,18,4,2969,10769,0
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,12,19,5,2866,5717,2117
+Korea Stage,korea_seeding_decider_match3,Seeding Decider Match 3,Seeding Decider,3,,Numbani,17:07,17.1167,ZETA DIVISION,Bernar,Tank,1,28,17,6,15472,3686,28125
+,,,,,,,,,ZETA DIVISION,knife,DPS,2,14,1,14,18711,223,3339
+,,,,,,,,,ZETA DIVISION,Proper,DPS,3,25,1,7,12856,583,96
+,,,,,,,,,ZETA DIVISION,Shu,Support,4,18,14,10,10389,12144,3001
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,5,11,15,6,4808,13291,0
+,,,,,,,,,Team Falcons,Checkmate,DPS,6,16,2,9,11308,1367,1713
+,,,,,,,,,Team Falcons,ChiYo,Support,7,17,21,5,4204,14567,0
+,,,,,,,,,Team Falcons,Fielder,Support,8,11,17,11,5774,15500,2574
+,,,,,,,,,Team Falcons,Hanbin,Tank,9,26,9,6,13118,5401,31071
+,,,,,,,,,Team Falcons,MER1T,DPS,10,26,3,10,22016,576,2837
+Korea Stage,korea_seeding_decider_match3,Seeding Decider Match 3,Seeding Decider,4,,Watchpoint: Gibraltar,16:34,16.5667,Team Falcons,Checkmate,DPS,1,38,0,11,17421,1375,1200
+,,,,,,,,,Team Falcons,ChiYo,Support,2,22,29,10,3178,17675,0
+,,,,,,,,,Team Falcons,Fielder,Support,3,15,32,15,5360,20059,22
+,,,,,,,,,Team Falcons,Hanbin,Tank,4,37,22,11,17082,3901,9513
+,,,,,,,,,Team Falcons,MER1T,DPS,5,37,5,10,22338,886,3146
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,36,3,14,27476,672,3207
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,29,9,4,12345,2971,8239
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,35,2,10,19067,645,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,22,21,15,12670,10572,209
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,30,17,11,7014,12114,0

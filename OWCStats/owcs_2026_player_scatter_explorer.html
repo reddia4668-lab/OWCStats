@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OWCS 2026 Player Scatter Explorer</title>
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --panel: #ffffff;
+      --panel-2: #f8fafc;
+      --panel-3: #eef2f7;
+      --line: #d7dee8;
+      --line-strong: #aebdcc;
+      --text: #142033;
+      --muted: #66758a;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+      --good: #15803d;
+      --shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(180deg, #f9fbfe 0%, #eef3f8 100%);
+      color: var(--text);
+    }
+    .page {
+      width: min(1500px, calc(100vw - 28px));
+      margin: 0 auto;
+      padding: 22px 0 36px;
+    }
+    .hero, .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+    .hero {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 22px;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: 30px;
+      line-height: 1.1;
+    }
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(3, 104px);
+      gap: 8px;
+      flex: none;
+    }
+    .summary-card {
+      padding: 9px 10px;
+      border: 1px solid var(--line);
+      background: var(--panel-2);
+      border-radius: 8px;
+      text-align: right;
+    }
+    .summary-card b { display: block; font-size: 19px; }
+    .summary-card span { display: block; color: var(--muted); font-size: 11px; margin-top: 2px; }
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 340px;
+      gap: 16px;
+      align-items: start;
+    }
+    .panel { padding: 16px; }
+    .main-stack, .stack { display: grid; gap: 16px; }
+    .axis-panel { position: sticky; top: 16px; }
+    .panel h2 {
+      margin: 0 0 12px;
+      font-size: 17px;
+    }
+    .subhead {
+      margin: 0 0 8px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    button {
+      border: 1px solid var(--line);
+      background: var(--panel-2);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 10px 11px;
+      cursor: pointer;
+      transition: .15s ease;
+      font: inherit;
+    }
+    button:hover {
+      border-color: var(--line-strong);
+      background: #ffffff;
+    }
+    button.active {
+      background: var(--accent-soft);
+      border-color: #93c5fd;
+      color: #153b82;
+      box-shadow: inset 0 0 0 1px rgba(37,99,235,.08);
+    }
+    .role-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 15px;
+    }
+    .toggle-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .region-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .chart-frame {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+      overflow: hidden;
+    }
+    .chart-copy {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+    .chart-copy h2 {
+      margin: 0 0 5px;
+      font-size: 21px;
+    }
+    .chart-copy p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.45;
+      max-width: 780px;
+    }
+    svg {
+      width: 100%;
+      height: 650px;
+      display: block;
+      border-radius: 8px;
+      background: #f8fbff;
+    }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px 12px;
+      margin-top: 12px;
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .legend-item .swatch {
+      width: 11px;
+      height: 11px;
+      border-radius: 999px;
+      flex: none;
+    }
+    .team-actions {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .team-actions button {
+      flex: 1;
+      font-size: 13px;
+      padding: 9px 10px;
+    }
+    .team-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 8px;
+    }
+    .team-chip {
+      display: grid;
+      grid-template-columns: 13px 1fr auto;
+      align-items: center;
+      gap: 9px;
+      text-align: left;
+      min-height: 48px;
+    }
+    .team-dot {
+      width: 13px;
+      height: 13px;
+      border-radius: 999px;
+      box-shadow: 0 0 0 2px rgba(255,255,255,.8);
+    }
+    .team-meta {
+      color: var(--muted);
+      font-size: 11px;
+      font-variant-numeric: tabular-nums;
+    }
+    .team-name {
+      display: block;
+      overflow-wrap: anywhere;
+      font-weight: 600;
+    }
+    .range-stack {
+      display: grid;
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .range-card {
+      border: 1px solid var(--line);
+      background: var(--panel-2);
+      border-radius: 8px;
+      padding: 10px;
+    }
+    .range-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+    .range-head button {
+      padding: 5px 8px;
+      font-size: 12px;
+      border-radius: 7px;
+      text-transform: none;
+    }
+    .dual-range {
+      position: relative;
+      height: 34px;
+      margin-top: 7px;
+    }
+    .range-track,
+    .range-fill {
+      position: absolute;
+      top: 15px;
+      height: 4px;
+      border-radius: 999px;
+    }
+    .range-track {
+      left: 0;
+      right: 0;
+      background: #d7dee8;
+    }
+    .range-fill {
+      background: var(--accent);
+    }
+    .dual-range input[type="range"] {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      margin: 0;
+      background: transparent;
+      pointer-events: none;
+      appearance: none;
+      -webkit-appearance: none;
+    }
+    .dual-range input[type="range"]::-webkit-slider-runnable-track {
+      height: 4px;
+      background: transparent;
+    }
+    .dual-range input[type="range"]::-webkit-slider-thumb {
+      width: 17px;
+      height: 17px;
+      margin-top: -6px;
+      border: 3px solid #ffffff;
+      border-radius: 999px;
+      background: var(--accent);
+      box-shadow: 0 2px 7px rgba(15,23,42,.28);
+      cursor: grab;
+      pointer-events: auto;
+      appearance: none;
+      -webkit-appearance: none;
+    }
+    .dual-range input[type="range"]::-moz-range-track {
+      height: 4px;
+      background: transparent;
+    }
+    .dual-range input[type="range"]::-moz-range-thumb {
+      width: 13px;
+      height: 13px;
+      border: 3px solid #ffffff;
+      border-radius: 999px;
+      background: var(--accent);
+      box-shadow: 0 2px 7px rgba(15,23,42,.28);
+      cursor: grab;
+      pointer-events: auto;
+    }
+    .range-values {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .range-values label {
+      display: grid;
+      gap: 4px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .range-values input {
+      width: 100%;
+      min-width: 0;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: #ffffff;
+      color: var(--text);
+      padding: 7px 8px;
+      font: inherit;
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+    .empty-note {
+      margin-top: 10px;
+      min-height: 19px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 1120px) {
+      .layout { grid-template-columns: 1fr; }
+      .axis-panel { position: static; }
+    }
+    @media (max-width: 740px) {
+      .page { width: min(100vw - 18px, 1500px); padding: 12px 0 24px; }
+      .hero { display: grid; }
+      .summary { grid-template-columns: repeat(3, 1fr); }
+      .region-grid, .role-grid, .toggle-grid, .team-list { grid-template-columns: 1fr; }
+      svg { height: 520px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <section class="hero">
+      <div>
+        <h1 id="pageTitle">OWCS 2026 Player Scatter Explorer</h1>
+        <p>KR, NA, EMEA player stats. NA/EMEA use the cleaned re-OCR dataset.</p>
+      </div>
+      <div id="summaryCards" class="summary"></div>
+    </section>
+
+    <div class="layout">
+      <main class="main-stack">
+        <section class="panel">
+          <div class="chart-frame">
+            <div class="chart-copy">
+              <div>
+                <h2 id="chartTitle"></h2>
+                <p id="chartSubtitle"></p>
+              </div>
+            </div>
+            <svg id="chart" viewBox="0 0 1200 650" aria-label="Player scatter chart"></svg>
+            <div id="legend" class="legend"></div>
+            <div id="emptyNote" class="empty-note"></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Team Filter</h2>
+          <div class="team-actions">
+            <button id="showAllTeams" type="button">Show All</button>
+            <button id="clearTeams" type="button">Clear</button>
+          </div>
+          <div id="teamButtons" class="team-list"></div>
+        </section>
+      </main>
+
+      <aside class="stack axis-panel">
+        <section class="panel">
+          <h2>Region</h2>
+          <div id="regionButtons" class="region-grid"></div>
+          <h2>Role</h2>
+          <div id="roleButtons" class="role-grid"></div>
+          <h2>Axis Selection</h2>
+          <p class="subhead">X Axis</p>
+          <div id="xMetricButtons" class="toggle-grid"></div>
+          <p class="subhead" style="margin-top:15px;">Y Axis</p>
+          <div id="yMetricButtons" class="toggle-grid"></div>
+          <h2 style="margin-top:16px;">Axis Range</h2>
+          <div id="axisRangeControls" class="range-stack"></div>
+        </section>
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    const TEAM_COLORS = {"Cheeseburger":"#f59e0b","Crazy Raccoon":"#d946ef","New Era":"#22c55e","ONSIDE GAMING":"#38bdf8","Poker Face":"#f97316","T1":"#ef4444","Team Falcons":"#10b981","ZAN Esports":"#a855f7","ZETA DIVISION":"#60a5fa","Dallas Fuel":"#2563eb","Disguised":"#f43f5e","Extinction":"#84cc16","LuneX Gaming":"#eab308","Spacestation Gaming":"#fb923c","Team Liquid":"#0ea5e9","Al Qadsiah":"#16a34a","Anyone's Legend":"#facc15","Geekay Esports":"#8b5cf6","Team Peps":"#ec4899","Twisted Minds":"#14b8a6","Virtus.pro":"#f97316"};
+    const REGION_LABELS = {"KR":"Korea","NA":"NA","EMEA":"EMEA"};
+    const METRICS = [{"key":"dmg_per_10","label":"DMG/10","title":"Damage per 10 min."},{"key":"heal_per_10","label":"H/10","title":"Healing per 10 min."},{"key":"elim_per_10","label":"E/10","title":"Eliminations per 10 min."},{"key":"assist_per_10","label":"A/10","title":"Assists per 10 min."},{"key":"death_per_10","label":"D/10","title":"Deaths per 10 min."},{"key":"ed_ratio","label":"E/D","title":"Eliminations per death"},{"key":"mit_per_10","label":"MIT/10","title":"Mitigation per 10 min."}];
+    const ROLE_ORDER = ["Support","DPS","Tank"];
+    const DEFAULT_METRIC_PAIR = {"Support":{"x":"dmg_per_10","y":"heal_per_10"},"DPS":{"x":"dmg_per_10","y":"ed_ratio"},"Tank":{"x":"dmg_per_10","y":"mit_per_10"}};
+    const ROLE_ROWS = {"Support":[{"region":"EMEA","team":"Al Qadsiah","team_key":"EMEA::Al Qadsiah","player":"Galaa","role":"Support","appearances":24,"minutes":273.67,"elims":253,"assists":309,"deaths":153,"damage":99183,"healing":224604,"mitigation":21991,"elim_per_10":9.24,"assist_per_10":11.29,"death_per_10":5.59,"dmg_per_10":3624.23,"heal_per_10":8207.21,"mit_per_10":803.57,"ed_ratio":1.65},{"region":"EMEA","team":"Al Qadsiah","team_key":"EMEA::Al Qadsiah","player":"SirMajed","role":"Support","appearances":24,"minutes":273.67,"elims":291,"assists":360,"deaths":156,"damage":99904,"healing":246984,"mitigation":25564,"elim_per_10":10.63,"assist_per_10":13.15,"death_per_10":5.7,"dmg_per_10":3650.57,"heal_per_10":9024.99,"mit_per_10":934.13,"ed_ratio":1.87},{"region":"EMEA","team":"Anyone's Legend","team_key":"EMEA::Anyone's Legend","player":"crispy","role":"Support","appearances":18,"minutes":189.72,"elims":243,"assists":169,"deaths":88,"damage":106738,"healing":124048,"mitigation":16704,"elim_per_10":12.81,"assist_per_10":8.91,"death_per_10":4.64,"dmg_per_10":5626.18,"heal_per_10":6538.59,"mit_per_10":880.47,"ed_ratio":2.76},{"region":"EMEA","team":"Anyone's Legend","team_key":"EMEA::Anyone's Legend","player":"Khenail","role":"Support","appearances":18,"minutes":189.72,"elims":206,"assists":272,"deaths":100,"damage":105247,"healing":163413,"mitigation":52891,"elim_per_10":10.86,"assist_per_10":14.34,"death_per_10":5.27,"dmg_per_10":5547.59,"heal_per_10":8613.53,"mit_per_10":2787.9,"ed_ratio":2.06},{"region":"EMEA","team":"Geekay Esports","team_key":"EMEA::Geekay Esports","player":"FiNN","role":"Support","appearances":31,"minutes":345.58,"elims":404,"assists":542,"deaths":188,"damage":141059,"healing":328461,"mitigation":22597,"elim_per_10":11.69,"assist_per_10":15.68,"death_per_10":5.44,"dmg_per_10":4081.77,"heal_per_10":9504.54,"mit_per_10":653.88,"ed_ratio":2.15},{"region":"EMEA","team":"Geekay Esports","team_key":"EMEA::Geekay Esports","player":"Haku","role":"Support","appearances":31,"minutes":345.58,"elims":381,"assists":391,"deaths":191,"damage":140290,"healing":238163,"mitigation":54007,"elim_per_10":11.02,"assist_per_10":11.31,"death_per_10":5.53,"dmg_per_10":4059.51,"heal_per_10":6891.62,"mit_per_10":1562.78,"ed_ratio":1.99},{"region":"EMEA","team":"Team Peps","team_key":"EMEA::Team Peps","player":"FDGoD","role":"Support","appearances":18,"minutes":195.7,"elims":186,"assists":269,"deaths":112,"damage":70146,"healing":173599,"mitigation":50349,"elim_per_10":9.5,"assist_per_10":13.75,"death_per_10":5.72,"dmg_per_10":3584.36,"heal_per_10":8870.67,"mit_per_10":2572.76,"ed_ratio":1.66},{"region":"EMEA","team":"Team Peps","team_key":"EMEA::Team Peps","player":"Xerion","role":"Support","appearances":18,"minutes":195.7,"elims":226,"assists":215,"deaths":106,"damage":97295,"healing":191247,"mitigation":686,"elim_per_10":11.55,"assist_per_10":10.99,"death_per_10":5.42,"dmg_per_10":4971.64,"heal_per_10":9772.46,"mit_per_10":35.05,"ed_ratio":2.13},{"region":"EMEA","team":"Twisted Minds","team_key":"EMEA::Twisted Minds","player":"FunnyAstro","role":"Support","appearances":25,"minutes":275.12,"elims":367,"assists":396,"deaths":128,"damage":102185,"healing":224112,"mitigation":56961,"elim_per_10":13.34,"assist_per_10":14.39,"death_per_10":4.65,"dmg_per_10":3714.24,"heal_per_10":8146.07,"mit_per_10":2070.43,"ed_ratio":2.87},{"region":"EMEA","team":"Twisted Minds","team_key":"EMEA::Twisted Minds","player":"Simple","role":"Support","appearances":25,"minutes":275.12,"elims":348,"assists":420,"deaths":147,"damage":166783,"healing":232503,"mitigation":37671,"elim_per_10":12.65,"assist_per_10":15.27,"death_per_10":5.34,"dmg_per_10":6062.26,"heal_per_10":8451.07,"mit_per_10":1369.27,"ed_ratio":2.37},{"region":"EMEA","team":"Virtus.pro","team_key":"EMEA::Virtus.pro","player":"FiXa","role":"Support","appearances":32,"minutes":352.75,"elims":419,"assists":503,"deaths":178,"damage":131004,"healing":248244,"mitigation":86337,"elim_per_10":11.88,"assist_per_10":14.26,"death_per_10":5.05,"dmg_per_10":3713.79,"heal_per_10":7037.39,"mit_per_10":2447.54,"ed_ratio":2.35},{"region":"EMEA","team":"Virtus.pro","team_key":"EMEA::Virtus.pro","player":"Landon","role":"Support","appearances":32,"minutes":352.75,"elims":370,"assists":494,"deaths":211,"damage":134544,"healing":389023,"mitigation":6970,"elim_per_10":10.49,"assist_per_10":14.0,"death_per_10":5.98,"dmg_per_10":3814.15,"heal_per_10":11028.29,"mit_per_10":197.59,"ed_ratio":1.75},{"region":"KR","team":"Cheeseburger","team_key":"KR::Cheeseburger","player":"Faith","role":"Support","appearances":32,"minutes":319.85,"elims":255,"assists":284,"deaths":138,"damage":94649,"healing":220393,"mitigation":68077,"elim_per_10":7.97,"assist_per_10":8.88,"death_per_10":4.31,"dmg_per_10":2959.17,"heal_per_10":6890.51,"mit_per_10":2128.4,"ed_ratio":1.85},{"region":"KR","team":"Cheeseburger","team_key":"KR::Cheeseburger","player":"WoochaN","role":"Support","appearances":32,"minutes":319.85,"elims":260,"assists":302,"deaths":158,"damage":150773,"healing":266410,"mitigation":14895,"elim_per_10":8.13,"assist_per_10":9.44,"death_per_10":4.94,"dmg_per_10":4713.87,"heal_per_10":8329.22,"mit_per_10":465.69,"ed_ratio":1.65},{"region":"KR","team":"Crazy Raccoon","team_key":"KR::Crazy Raccoon","player":"CH0R0NG","role":"Support","appearances":49,"minutes":572.62,"elims":749,"assists":838,"deaths":263,"damage":220440,"healing":430224,"mitigation":76334,"elim_per_10":13.08,"assist_per_10":14.63,"death_per_10":4.59,"dmg_per_10":3849.7,"heal_per_10":7513.3,"mit_per_10":1333.07,"ed_ratio":2.85},{"region":"KR","team":"Crazy Raccoon","team_key":"KR::Crazy Raccoon","player":"vigilante","role":"Support","appearances":49,"minutes":572.62,"elims":656,"assists":869,"deaths":271,"damage":236169,"healing":579737,"mitigation":16059,"elim_per_10":11.46,"assist_per_10":15.18,"death_per_10":4.73,"dmg_per_10":4124.38,"heal_per_10":10124.35,"mit_per_10":280.45,"ed_ratio":2.42},{"region":"KR","team":"New Era","team_key":"KR::New Era","player":"MCD","role":"Support","appearances":18,"minutes":165.32,"elims":74,"assists":112,"deaths":107,"damage":78354,"healing":138934,"mitigation":14188,"elim_per_10":4.48,"assist_per_10":6.77,"death_per_10":6.47,"dmg_per_10":4739.63,"heal_per_10":8404.11,"mit_per_10":858.23,"ed_ratio":0.69},{"region":"KR","team":"New Era","team_key":"KR::New Era","player":"Secret","role":"Support","appearances":24,"minutes":213.48,"elims":80,"assists":154,"deaths":152,"damage":67242,"healing":185534,"mitigation":38675,"elim_per_10":3.75,"assist_per_10":7.21,"death_per_10":7.12,"dmg_per_10":3149.75,"heal_per_10":8690.79,"mit_per_10":1811.62,"ed_ratio":0.53},{"region":"KR","team":"New Era","team_key":"KR::New Era","player":"Yate","role":"Support","appearances":6,"minutes":48.17,"elims":27,"assists":40,"deaths":30,"damage":10193,"healing":44901,"mitigation":6335,"elim_per_10":5.61,"assist_per_10":8.3,"death_per_10":6.23,"dmg_per_10":2116.19,"heal_per_10":9322.0,"mit_per_10":1315.22,"ed_ratio":0.9},{"region":"KR","team":"ONSIDE GAMING","team_key":"KR::ONSIDE GAMING","player":"IRONY","role":"Support","appearances":48,"minutes":545.7,"elims":434,"assists":773,"deaths":283,"damage":221517,"healing":603584,"mitigation":9317,"elim_per_10":7.95,"assist_per_10":14.17,"death_per_10":5.19,"dmg_per_10":4059.32,"heal_per_10":11060.73,"mit_per_10":170.73,"ed_ratio":1.53},{"region":"KR","team":"ONSIDE GAMING","team_key":"KR::ONSIDE GAMING","player":"OPENER","role":"Support","appearances":48,"minutes":545.7,"elims":484,"assists":680,"deaths":298,"damage":181220,"healing":429365,"mitigation":108375,"elim_per_10":8.87,"assist_per_10":12.46,"death_per_10":5.46,"dmg_per_10":3320.87,"heal_per_10":7868.15,"mit_per_10":1985.98,"ed_ratio":1.62},{"region":"KR","team":"Poker Face","team_key":"KR::Poker Face","player":"CARU","role":"Support","appearances":29,"minutes":309.7,"elims":192,"assists":358,"deaths":193,"damage":87794,"healing":282653,"mitigation":7494,"elim_per_10":6.2,"assist_per_10":11.56,"death_per_10":6.23,"dmg_per_10":2834.81,"heal_per_10":9126.67,"mit_per_10":241.98,"ed_ratio":0.99},{"region":"KR","team":"Poker Face","team_key":"KR::Poker Face","player":"Sp1nel","role":"Support","appearances":3,"minutes":30.12,"elims":25,"assists":40,"deaths":26,"damage":10350,"healing":20876,"mitigation":10177,"elim_per_10":8.3,"assist_per_10":13.28,"death_per_10":8.63,"dmg_per_10":3436.63,"heal_per_10":6931.7,"mit_per_10":3379.19,"ed_ratio":0.96},{"region":"KR","team":"Poker Face","team_key":"KR::Poker Face","player":"TenTen","role":"Support","appearances":26,"minutes":279.58,"elims":232,"assists":270,"deaths":158,"damage":103092,"healing":191201,"mitigation":23293,"elim_per_10":8.3,"assist_per_10":9.66,"death_per_10":5.65,"dmg_per_10":3687.34,"heal_per_10":6838.78,"mit_per_10":833.13,"ed_ratio":1.47},{"region":"KR","team":"T1","team_key":"KR::T1","player":"Bliss","role":"Support","appearances":48,"minutes":544.22,"elims":666,"assists":762,"deaths":220,"damage":176790,"healing":374914,"mitigation":78570,"elim_per_10":12.24,"assist_per_10":14.0,"death_per_10":4.04,"dmg_per_10":3248.52,"heal_per_10":6889.06,"mit_per_10":1443.73,"ed_ratio":3.03},{"region":"KR","team":"T1","team_key":"KR::T1","player":"skewed","role":"Support","appearances":48,"minutes":544.22,"elims":592,"assists":891,"deaths":221,"damage":246561,"healing":581605,"mitigation":13169,"elim_per_10":10.88,"assist_per_10":16.37,"death_per_10":4.06,"dmg_per_10":4530.57,"heal_per_10":10687.01,"mit_per_10":241.98,"ed_ratio":2.68},{"region":"KR","team":"Team Falcons","team_key":"KR::Team Falcons","player":"ChiYo","role":"Support","appearances":53,"minutes":607.25,"elims":778,"assists":849,"deaths":310,"damage":232183,"healing":510557,"mitigation":92709,"elim_per_10":12.81,"assist_per_10":13.98,"death_per_10":5.1,"dmg_per_10":3823.52,"heal_per_10":8407.69,"mit_per_10":1526.7,"ed_ratio":2.51},{"region":"KR","team":"Team Falcons","team_key":"KR::Team Falcons","player":"Fielder","role":"Support","appearances":53,"minutes":607.25,"elims":611,"assists":1090,"deaths":329,"damage":238316,"healing":693882,"mitigation":15483,"elim_per_10":10.06,"assist_per_10":17.95,"death_per_10":5.42,"dmg_per_10":3924.51,"heal_per_10":11426.63,"mit_per_10":254.97,"ed_ratio":1.86},{"region":"KR","team":"ZAN Esports","team_key":"KR::ZAN Esports","player":"Havira","role":"Support","appearances":1,"minutes":15.35,"elims":8,"assists":18,"deaths":7,"damage":2972,"healing":14538,"mitigation":662,"elim_per_10":5.21,"assist_per_10":11.73,"death_per_10":4.56,"dmg_per_10":1936.16,"heal_per_10":9471.01,"mit_per_10":431.27,"ed_ratio":1.14},{"region":"KR","team":"ZAN Esports","team_key":"KR::ZAN Esports","player":"KIVIS","role":"Support","appearances":37,"minutes":398.85,"elims":428,"assists":544,"deaths":212,"damage":195231,"healing":357817,"mitigation":6994,"elim_per_10":10.73,"assist_per_10":13.64,"death_per_10":5.32,"dmg_per_10":4894.85,"heal_per_10":8971.22,"mit_per_10":175.35,"ed_ratio":2.02},{"region":"KR","team":"ZAN Esports","team_key":"KR::ZAN Esports","player":"YangJun","role":"Support","appearances":36,"minutes":383.5,"elims":386,"assists":450,"deaths":194,"damage":121976,"healing":285013,"mitigation":56156,"elim_per_10":10.07,"assist_per_10":11.73,"death_per_10":5.06,"dmg_per_10":3180.6,"heal_per_10":7431.89,"mit_per_10":1464.3,"ed_ratio":1.99},{"region":"KR","team":"ZETA DIVISION","team_key":"KR::ZETA DIVISION","player":"Shu","role":"Support","appearances":52,"minutes":605.67,"elims":686,"assists":909,"deaths":339,"damage":305059,"healing":492677,"mitigation":33612,"elim_per_10":11.33,"assist_per_10":15.01,"death_per_10":5.6,"dmg_per_10":5036.75,"heal_per_10":8134.46,"mit_per_10":554.96,"ed_ratio":2.02},{"region":"KR","team":"ZETA DIVISION","team_key":"KR::ZETA DIVISION","player":"Viol2t","role":"Support","appearances":52,"minutes":605.67,"elims":926,"assists":805,"deaths":300,"damage":328328,"healing":476004,"mitigation":56393,"elim_per_10":15.29,"assist_per_10":13.29,"death_per_10":4.95,"dmg_per_10":5420.94,"heal_per_10":7859.18,"mit_per_10":931.09,"ed_ratio":3.09},{"region":"NA","team":"Dallas Fuel","team_key":"NA::Dallas Fuel","player":"Cjay","role":"Support","appearances":31,"minutes":367.02,"elims":346,"assists":460,"deaths":155,"damage":161192,"healing":291051,"mitigation":41772,"elim_per_10":9.43,"assist_per_10":12.53,"death_per_10":4.22,"dmg_per_10":4391.95,"heal_per_10":7930.18,"mit_per_10":1138.15,"ed_ratio":2.23},{"region":"NA","team":"Dallas Fuel","team_key":"NA::Dallas Fuel","player":"Lukemino","role":"Support","appearances":31,"minutes":367.02,"elims":344,"assists":457,"deaths":170,"damage":177298,"healing":256809,"mitigation":55683,"elim_per_10":9.37,"assist_per_10":12.45,"death_per_10":4.63,"dmg_per_10":4830.79,"heal_per_10":6997.2,"mit_per_10":1517.18,"ed_ratio":2.02},{"region":"NA","team":"Disguised","team_key":"NA::Disguised","player":"Lep","role":"Support","appearances":19,"minutes":243.88,"elims":210,"assists":286,"deaths":134,"damage":84374,"healing":161383,"mitigation":58677,"elim_per_10":8.61,"assist_per_10":11.73,"death_per_10":5.49,"dmg_per_10":3459.6,"heal_per_10":6617.22,"mit_per_10":2405.94,"ed_ratio":1.57},{"region":"NA","team":"Disguised","team_key":"NA::Disguised","player":"Scyle","role":"Support","appearances":19,"minutes":243.88,"elims":181,"assists":293,"deaths":126,"damage":97908,"healing":254381,"mitigation":4461,"elim_per_10":7.42,"assist_per_10":12.01,"death_per_10":5.17,"dmg_per_10":4014.54,"heal_per_10":10430.44,"mit_per_10":182.92,"ed_ratio":1.44},{"region":"NA","team":"Extinction","team_key":"NA::Extinction","player":"Grapes","role":"Support","appearances":15,"minutes":162.1,"elims":159,"assists":160,"deaths":82,"damage":66660,"healing":118369,"mitigation":18885,"elim_per_10":9.81,"assist_per_10":9.87,"death_per_10":5.06,"dmg_per_10":4112.28,"heal_per_10":7302.23,"mit_per_10":1165.02,"ed_ratio":1.94},{"region":"NA","team":"Extinction","team_key":"NA::Extinction","player":"scuffed","role":"Support","appearances":15,"minutes":162.1,"elims":145,"assists":192,"deaths":76,"damage":69039,"healing":145705,"mitigation":4697,"elim_per_10":8.95,"assist_per_10":11.84,"death_per_10":4.69,"dmg_per_10":4259.04,"heal_per_10":8988.59,"mit_per_10":289.76,"ed_ratio":1.91},{"region":"NA","team":"LuneX Gaming","team_key":"NA::LuneX Gaming","player":"NenWhy","role":"Support","appearances":24,"minutes":262.32,"elims":241,"assists":272,"deaths":142,"damage":107100,"healing":177869,"mitigation":69612,"elim_per_10":9.19,"assist_per_10":10.37,"death_per_10":5.41,"dmg_per_10":4082.85,"heal_per_10":6780.7,"mit_per_10":2653.74,"ed_ratio":1.7},{"region":"NA","team":"LuneX Gaming","team_key":"NA::LuneX Gaming","player":"zzz","role":"Support","appearances":24,"minutes":262.32,"elims":208,"assists":277,"deaths":157,"damage":116091,"healing":282319,"mitigation":7828,"elim_per_10":7.93,"assist_per_10":10.56,"death_per_10":5.99,"dmg_per_10":4425.6,"heal_per_10":10762.52,"mit_per_10":298.42,"ed_ratio":1.32},{"region":"NA","team":"Spacestation Gaming","team_key":"NA::Spacestation Gaming","player":"Admiral","role":"Support","appearances":34,"minutes":384.7,"elims":397,"assists":535,"deaths":178,"damage":137132,"healing":326100,"mitigation":84257,"elim_per_10":10.32,"assist_per_10":13.91,"death_per_10":4.63,"dmg_per_10":3564.65,"heal_per_10":8476.74,"mit_per_10":2190.2,"ed_ratio":2.23},{"region":"NA","team":"Spacestation Gaming","team_key":"NA::Spacestation Gaming","player":"UltraViolet","role":"Support","appearances":34,"minutes":384.7,"elims":437,"assists":506,"deaths":174,"damage":174444,"healing":358554,"mitigation":16220,"elim_per_10":11.36,"assist_per_10":13.15,"death_per_10":4.52,"dmg_per_10":4534.55,"heal_per_10":9320.36,"mit_per_10":421.63,"ed_ratio":2.51},{"region":"NA","team":"Team Liquid","team_key":"NA::Team Liquid","player":"Escanor","role":"Support","appearances":29,"minutes":359.42,"elims":378,"assists":477,"deaths":184,"damage":149422,"healing":290369,"mitigation":68842,"elim_per_10":10.52,"assist_per_10":13.27,"death_per_10":5.12,"dmg_per_10":4157.35,"heal_per_10":8078.9,"mit_per_10":1915.38,"ed_ratio":2.05},{"region":"NA","team":"Team Liquid","team_key":"NA::Team Liquid","player":"Vega","role":"Support","appearances":29,"minutes":359.42,"elims":425,"assists":439,"deaths":179,"damage":172918,"healing":230962,"mitigation":79678,"elim_per_10":11.82,"assist_per_10":12.21,"death_per_10":4.98,"dmg_per_10":4811.07,"heal_per_10":6426.02,"mit_per_10":2216.87,"ed_ratio":2.37}],"DPS":[{"region":"EMEA","team":"Al Qadsiah","team_key":"EMEA::Al Qadsiah","player":"Ade","role":"DPS","appearances":24,"minutes":273.67,"elims":408,"assists":19,"deaths":169,"damage":297060,"healing":20211,"mitigation":17969,"elim_per_10":14.91,"assist_per_10":0.69,"death_per_10":6.18,"dmg_per_10":10854.81,"heal_per_10":738.53,"mit_per_10":656.6,"ed_ratio":2.41},{"region":"EMEA","team":"Al Qadsiah","team_key":"EMEA::Al Qadsiah","player":"Taejong","role":"DPS","appearances":24,"minutes":273.67,"elims":347,"assists":53,"deaths":167,"damage":190623,"healing":17659,"mitigation":16104,"elim_per_10":12.68,"assist_per_10":1.94,"death_per_10":6.1,"dmg_per_10":6965.52,"heal_per_10":645.27,"mit_per_10":588.45,"ed_ratio":2.08},{"region":"EMEA","team":"Anyone's Legend","team_key":"EMEA::Anyone's Legend","player":"Kai","role":"DPS","appearances":18,"minutes":189.72,"elims":312,"assists":57,"deaths":94,"damage":191799,"healing":76403,"mitigation":0,"elim_per_10":16.45,"assist_per_10":3.0,"death_per_10":4.95,"dmg_per_10":10109.76,"heal_per_10":4027.22,"mit_per_10":0.0,"ed_ratio":3.32},{"region":"EMEA","team":"Anyone's Legend","team_key":"EMEA::Anyone's Legend","player":"WMaimone","role":"DPS","appearances":18,"minutes":189.72,"elims":302,"assists":53,"deaths":77,"damage":138112,"healing":7613,"mitigation":48358,"elim_per_10":15.92,"assist_per_10":2.79,"death_per_10":4.06,"dmg_per_10":7279.91,"heal_per_10":401.28,"mit_per_10":2548.96,"ed_ratio":3.92},{"region":"EMEA","team":"Geekay Esports","team_key":"EMEA::Geekay Esports","player":"AlphaYi","role":"DPS","appearances":31,"minutes":345.58,"elims":580,"assists":83,"deaths":194,"damage":265757,"healing":38001,"mitigation":36375,"elim_per_10":16.78,"assist_per_10":2.4,"death_per_10":5.61,"dmg_per_10":7690.1,"heal_per_10":1099.62,"mit_per_10":1052.57,"ed_ratio":2.99},{"region":"EMEA","team":"Geekay Esports","team_key":"EMEA::Geekay Esports","player":"LBBD7","role":"DPS","appearances":31,"minutes":345.58,"elims":582,"assists":128,"deaths":198,"damage":338620,"healing":81763,"mitigation":1196,"elim_per_10":16.84,"assist_per_10":3.7,"death_per_10":5.73,"dmg_per_10":9798.51,"heal_per_10":2365.94,"mit_per_10":34.61,"ed_ratio":2.94},{"region":"EMEA","team":"Team Peps","team_key":"EMEA::Team Peps","player":"Dip","role":"DPS","appearances":18,"minutes":195.7,"elims":259,"assists":24,"deaths":118,"damage":126122,"healing":2916,"mitigation":13983,"elim_per_10":13.23,"assist_per_10":1.23,"death_per_10":6.03,"dmg_per_10":6444.66,"heal_per_10":149.0,"mit_per_10":714.51,"ed_ratio":2.19},{"region":"EMEA","team":"Team Peps","team_key":"EMEA::Team Peps","player":"Zorrow","role":"DPS","appearances":18,"minutes":195.7,"elims":310,"assists":12,"deaths":116,"damage":215378,"healing":9648,"mitigation":13607,"elim_per_10":15.84,"assist_per_10":0.61,"death_per_10":5.93,"dmg_per_10":11005.52,"heal_per_10":493.0,"mit_per_10":695.3,"ed_ratio":2.67},{"region":"EMEA","team":"Twisted Minds","team_key":"EMEA::Twisted Minds","player":"JaeWoo","role":"DPS","appearances":25,"minutes":275.12,"elims":517,"assists":74,"deaths":114,"damage":223287,"healing":26270,"mitigation":25292,"elim_per_10":18.79,"assist_per_10":2.69,"death_per_10":4.14,"dmg_per_10":8116.08,"heal_per_10":954.87,"mit_per_10":919.32,"ed_ratio":4.54},{"region":"EMEA","team":"Twisted Minds","team_key":"EMEA::Twisted Minds","player":"Quartz","role":"DPS","appearances":25,"minutes":275.12,"elims":533,"assists":70,"deaths":135,"damage":292519,"healing":56226,"mitigation":30926,"elim_per_10":19.37,"assist_per_10":2.54,"death_per_10":4.91,"dmg_per_10":10632.54,"heal_per_10":2043.71,"mit_per_10":1124.1,"ed_ratio":3.95},{"region":"EMEA","team":"Virtus.pro","team_key":"EMEA::Virtus.pro","player":"kevster","role":"DPS","appearances":32,"minutes":352.75,"elims":625,"assists":51,"deaths":184,"damage":380822,"healing":56497,"mitigation":4636,"elim_per_10":17.72,"assist_per_10":1.45,"death_per_10":5.22,"dmg_per_10":10795.8,"heal_per_10":1601.62,"mit_per_10":131.42,"ed_ratio":3.4},{"region":"EMEA","team":"Virtus.pro","team_key":"EMEA::Virtus.pro","player":"Seicoe","role":"DPS","appearances":32,"minutes":352.75,"elims":555,"assists":73,"deaths":174,"damage":251106,"healing":8822,"mitigation":48218,"elim_per_10":15.73,"assist_per_10":2.07,"death_per_10":4.93,"dmg_per_10":7118.53,"heal_per_10":250.09,"mit_per_10":1366.92,"ed_ratio":3.19},{"region":"KR","team":"Cheeseburger","team_key":"KR::Cheeseburger","player":"Argon","role":"DPS","appearances":31,"minutes":304.7,"elims":351,"assists":15,"deaths":173,"damage":218690,"healing":4463,"mitigation":7260,"elim_per_10":11.52,"assist_per_10":0.49,"death_per_10":5.68,"dmg_per_10":7177.22,"heal_per_10":146.47,"mit_per_10":238.27,"ed_ratio":2.03},{"region":"KR","team":"Cheeseburger","team_key":"KR::Cheeseburger","player":"Jamelgong","role":"DPS","appearances":3,"minutes":35.22,"elims":39,"assists":4,"deaths":24,"damage":25170,"healing":1696,"mitigation":4667,"elim_per_10":11.07,"assist_per_10":1.14,"death_per_10":6.81,"dmg_per_10":7147.18,"heal_per_10":481.59,"mit_per_10":1325.22,"ed_ratio":1.62},{"region":"KR","team":"Cheeseburger","team_key":"KR::Cheeseburger","player":"Zesin","role":"DPS","appearances":30,"minutes":299.78,"elims":309,"assists":28,"deaths":205,"damage":266130,"healing":9937,"mitigation":11249,"elim_per_10":10.31,"assist_per_10":0.93,"death_per_10":6.84,"dmg_per_10":8877.41,"heal_per_10":331.47,"mit_per_10":375.24,"ed_ratio":1.51},{"region":"KR","team":"Crazy Raccoon","team_key":"KR::Crazy Raccoon","player":"HeeSang","role":"DPS","appearances":45,"minutes":522.67,"elims":886,"assists":91,"deaths":251,"damage":430880,"healing":15980,"mitigation":40793,"elim_per_10":16.95,"assist_per_10":1.74,"death_per_10":4.8,"dmg_per_10":8243.88,"heal_per_10":305.74,"mit_per_10":780.48,"ed_ratio":3.53},{"region":"KR","team":"Crazy Raccoon","team_key":"KR::Crazy Raccoon","player":"LIP","role":"DPS","appearances":5,"minutes":65.1,"elims":95,"assists":3,"deaths":37,"damage":62077,"healing":604,"mitigation":2411,"elim_per_10":14.59,"assist_per_10":0.46,"death_per_10":5.68,"dmg_per_10":9535.62,"heal_per_10":92.78,"mit_per_10":370.35,"ed_ratio":2.57},{"region":"KR","team":"Crazy Raccoon","team_key":"KR::Crazy Raccoon","player":"Stalk3r","role":"DPS","appearances":48,"minutes":557.47,"elims":1022,"assists":60,"deaths":290,"damage":586555,"healing":17787,"mitigation":36808,"elim_per_10":18.33,"assist_per_10":1.08,"death_per_10":5.2,"dmg_per_10":10521.79,"heal_per_10":319.07,"mit_per_10":660.27,"ed_ratio":3.52},{"region":"KR","team":"New Era","team_key":"KR::New Era","player":"D0D0","role":"DPS","appearances":24,"minutes":213.48,"elims":170,"assists":7,"deaths":168,"damage":129238,"healing":3784,"mitigation":19943,"elim_per_10":7.96,"assist_per_10":0.33,"death_per_10":7.87,"dmg_per_10":6053.77,"heal_per_10":177.25,"mit_per_10":934.17,"ed_ratio":1.01},{"region":"KR","team":"New Era","team_key":"KR::New Era","player":"perr","role":"DPS","appearances":24,"minutes":213.48,"elims":162,"assists":4,"deaths":152,"damage":187085,"healing":7190,"mitigation":1439,"elim_per_10":7.59,"assist_per_10":0.19,"death_per_10":7.12,"dmg_per_10":8763.44,"heal_per_10":336.79,"mit_per_10":67.41,"ed_ratio":1.07},{"region":"KR","team":"ONSIDE GAMING","team_key":"KR::ONSIDE GAMING","player":"Kilo","role":"DPS","appearances":48,"minutes":545.7,"elims":793,"assists":18,"deaths":375,"damage":570427,"healing":24499,"mitigation":21979,"elim_per_10":14.53,"assist_per_10":0.33,"death_per_10":6.87,"dmg_per_10":10453.12,"heal_per_10":448.95,"mit_per_10":402.77,"ed_ratio":2.11},{"region":"KR","team":"ONSIDE GAMING","team_key":"KR::ONSIDE GAMING","player":"SP1NT","role":"DPS","appearances":48,"minutes":545.7,"elims":770,"assists":83,"deaths":318,"damage":438914,"healing":13538,"mitigation":37894,"elim_per_10":14.11,"assist_per_10":1.52,"death_per_10":5.83,"dmg_per_10":8043.14,"heal_per_10":248.09,"mit_per_10":694.41,"ed_ratio":2.42},{"region":"KR","team":"Poker Face","team_key":"KR::Poker Face","player":"D4RT","role":"DPS","appearances":29,"minutes":309.7,"elims":419,"assists":36,"deaths":193,"damage":214380,"healing":8171,"mitigation":17397,"elim_per_10":13.53,"assist_per_10":1.16,"death_per_10":6.23,"dmg_per_10":6922.18,"heal_per_10":263.84,"mit_per_10":561.74,"ed_ratio":2.17},{"region":"KR","team":"Poker Face","team_key":"KR::Poker Face","player":"M1NUT2","role":"DPS","appearances":29,"minutes":309.7,"elims":380,"assists":15,"deaths":232,"damage":300456,"healing":12068,"mitigation":16626,"elim_per_10":12.27,"assist_per_10":0.48,"death_per_10":7.49,"dmg_per_10":9701.52,"heal_per_10":389.67,"mit_per_10":536.84,"ed_ratio":1.64},{"region":"KR","team":"T1","team_key":"KR::T1","player":"Proud","role":"DPS","appearances":48,"minutes":544.22,"elims":1021,"assists":16,"deaths":303,"damage":617501,"healing":21159,"mitigation":15786,"elim_per_10":18.76,"assist_per_10":0.29,"death_per_10":5.57,"dmg_per_10":11346.6,"heal_per_10":388.8,"mit_per_10":290.07,"ed_ratio":3.37},{"region":"KR","team":"T1","team_key":"KR::T1","player":"ZEST","role":"DPS","appearances":48,"minutes":544.22,"elims":938,"assists":77,"deaths":248,"damage":408025,"healing":8547,"mitigation":31276,"elim_per_10":17.24,"assist_per_10":1.41,"death_per_10":4.56,"dmg_per_10":7497.47,"heal_per_10":157.05,"mit_per_10":574.7,"ed_ratio":3.78},{"region":"KR","team":"Team Falcons","team_key":"KR::Team Falcons","player":"Checkmate","role":"DPS","appearances":53,"minutes":607.25,"elims":1034,"assists":129,"deaths":352,"damage":493360,"healing":25978,"mitigation":80769,"elim_per_10":17.03,"assist_per_10":2.12,"death_per_10":5.8,"dmg_per_10":8124.5,"heal_per_10":427.8,"mit_per_10":1330.08,"ed_ratio":2.94},{"region":"KR","team":"Team Falcons","team_key":"KR::Team Falcons","player":"MER1T","role":"DPS","appearances":53,"minutes":607.25,"elims":1118,"assists":74,"deaths":358,"damage":697364,"healing":28061,"mitigation":56258,"elim_per_10":18.41,"assist_per_10":1.22,"death_per_10":5.9,"dmg_per_10":11483.97,"heal_per_10":462.1,"mit_per_10":926.44,"ed_ratio":3.12},{"region":"KR","team":"ZAN Esports","team_key":"KR::ZAN Esports","player":"A1IEN","role":"DPS","appearances":31,"minutes":335.75,"elims":554,"assists":12,"deaths":203,"damage":337259,"healing":10301,"mitigation":7962,"elim_per_10":16.5,"assist_per_10":0.36,"death_per_10":6.05,"dmg_per_10":10044.94,"heal_per_10":306.81,"mit_per_10":237.14,"ed_ratio":2.73},{"region":"KR","team":"ZAN Esports","team_key":"KR::ZAN Esports","player":"Becky","role":"DPS","appearances":37,"minutes":398.85,"elims":611,"assists":53,"deaths":237,"damage":293899,"healing":9191,"mitigation":26407,"elim_per_10":15.32,"assist_per_10":1.33,"death_per_10":5.94,"dmg_per_10":7368.66,"heal_per_10":230.44,"mit_per_10":662.08,"ed_ratio":2.58},{"region":"KR","team":"ZAN Esports","team_key":"KR::ZAN Esports","player":"probe","role":"DPS","appearances":6,"minutes":63.1,"elims":105,"assists":0,"deaths":37,"damage":66479,"healing":4215,"mitigation":0,"elim_per_10":16.64,"assist_per_10":0.0,"death_per_10":5.86,"dmg_per_10":10535.5,"heal_per_10":667.99,"mit_per_10":0.0,"ed_ratio":2.84},{"region":"KR","team":"ZETA DIVISION","team_key":"KR::ZETA DIVISION","player":"knife","role":"DPS","appearances":52,"minutes":605.67,"elims":1148,"assists":147,"deaths":363,"damage":588485,"healing":30764,"mitigation":120092,"elim_per_10":18.95,"assist_per_10":2.43,"death_per_10":5.99,"dmg_per_10":9716.32,"heal_per_10":507.94,"mit_per_10":1982.81,"ed_ratio":3.16},{"region":"KR","team":"ZETA DIVISION","team_key":"KR::ZETA DIVISION","player":"Proper","role":"DPS","appearances":52,"minutes":605.67,"elims":1181,"assists":87,"deaths":247,"damage":531905,"healing":16071,"mitigation":25372,"elim_per_10":19.5,"assist_per_10":1.44,"death_per_10":4.08,"dmg_per_10":8782.14,"heal_per_10":265.34,"mit_per_10":418.91,"ed_ratio":4.78},{"region":"NA","team":"Dallas Fuel","team_key":"NA::Dallas Fuel","player":"Kronik","role":"DPS","appearances":31,"minutes":367.02,"elims":616,"assists":31,"deaths":200,"damage":338971,"healing":6909,"mitigation":3676,"elim_per_10":16.78,"assist_per_10":0.84,"death_per_10":5.45,"dmg_per_10":9235.85,"heal_per_10":188.25,"mit_per_10":100.16,"ed_ratio":3.08},{"region":"NA","team":"Dallas Fuel","team_key":"NA::Dallas Fuel","player":"SeonJun","role":"DPS","appearances":31,"minutes":367.02,"elims":538,"assists":50,"deaths":197,"damage":288226,"healing":18523,"mitigation":29440,"elim_per_10":14.66,"assist_per_10":1.36,"death_per_10":5.37,"dmg_per_10":7853.21,"heal_per_10":504.69,"mit_per_10":802.14,"ed_ratio":2.73},{"region":"NA","team":"Disguised","team_key":"NA::Disguised","player":"PGE","role":"DPS","appearances":19,"minutes":243.88,"elims":329,"assists":17,"deaths":165,"damage":222882,"healing":18444,"mitigation":7665,"elim_per_10":13.49,"assist_per_10":0.7,"death_per_10":6.77,"dmg_per_10":9138.88,"heal_per_10":756.26,"mit_per_10":314.29,"ed_ratio":1.99},{"region":"NA","team":"Disguised","team_key":"NA::Disguised","player":"Rokit","role":"DPS","appearances":19,"minutes":243.88,"elims":341,"assists":32,"deaths":163,"damage":159570,"healing":6586,"mitigation":35652,"elim_per_10":13.98,"assist_per_10":1.31,"death_per_10":6.68,"dmg_per_10":6542.88,"heal_per_10":270.05,"mit_per_10":1461.85,"ed_ratio":2.09},{"region":"NA","team":"Extinction","team_key":"NA::Extinction","player":"pdk","role":"DPS","appearances":15,"minutes":162.1,"elims":188,"assists":30,"deaths":100,"damage":164422,"healing":17184,"mitigation":18734,"elim_per_10":11.6,"assist_per_10":1.85,"death_per_10":6.17,"dmg_per_10":10143.25,"heal_per_10":1060.09,"mit_per_10":1155.71,"ed_ratio":1.88},{"region":"NA","team":"Extinction","team_key":"NA::Extinction","player":"Ryan","role":"DPS","appearances":15,"minutes":162.1,"elims":236,"assists":15,"deaths":89,"damage":130602,"healing":1862,"mitigation":3407,"elim_per_10":14.56,"assist_per_10":0.93,"death_per_10":5.49,"dmg_per_10":8056.88,"heal_per_10":114.87,"mit_per_10":210.18,"ed_ratio":2.65},{"region":"NA","team":"LuneX Gaming","team_key":"NA::LuneX Gaming","player":"xomba","role":"DPS","appearances":24,"minutes":262.32,"elims":316,"assists":55,"deaths":151,"damage":181997,"healing":34314,"mitigation":42093,"elim_per_10":12.05,"assist_per_10":2.1,"death_per_10":5.76,"dmg_per_10":6938.06,"heal_per_10":1308.11,"mit_per_10":1604.66,"ed_ratio":2.09},{"region":"NA","team":"LuneX Gaming","team_key":"NA::LuneX Gaming","player":"xten","role":"DPS","appearances":24,"minutes":262.32,"elims":335,"assists":10,"deaths":156,"damage":230730,"healing":11024,"mitigation":3199,"elim_per_10":12.77,"assist_per_10":0.38,"death_per_10":5.95,"dmg_per_10":8795.86,"heal_per_10":420.26,"mit_per_10":121.95,"ed_ratio":2.15},{"region":"NA","team":"Spacestation Gaming","team_key":"NA::Spacestation Gaming","player":"Lethal","role":"DPS","appearances":34,"minutes":384.7,"elims":610,"assists":29,"deaths":223,"damage":425758,"healing":29348,"mitigation":1892,"elim_per_10":15.86,"assist_per_10":0.75,"death_per_10":5.8,"dmg_per_10":11067.28,"heal_per_10":762.88,"mit_per_10":49.18,"ed_ratio":2.74},{"region":"NA","team":"Spacestation Gaming","team_key":"NA::Spacestation Gaming","player":"Sugarfree","role":"DPS","appearances":34,"minutes":384.7,"elims":591,"assists":147,"deaths":187,"damage":262257,"healing":60734,"mitigation":51037,"elim_per_10":15.36,"assist_per_10":3.82,"death_per_10":4.86,"dmg_per_10":6817.18,"heal_per_10":1578.74,"mit_per_10":1326.67,"ed_ratio":3.16},{"region":"NA","team":"Team Liquid","team_key":"NA::Team Liquid","player":"TR33","role":"DPS","appearances":29,"minutes":359.42,"elims":635,"assists":20,"deaths":182,"damage":392079,"healing":18265,"mitigation":2669,"elim_per_10":17.67,"assist_per_10":0.56,"death_per_10":5.06,"dmg_per_10":10908.76,"heal_per_10":508.18,"mit_per_10":74.26,"ed_ratio":3.49},{"region":"NA","team":"Team Liquid","team_key":"NA::Team Liquid","player":"zeruhh","role":"DPS","appearances":29,"minutes":359.42,"elims":565,"assists":137,"deaths":155,"damage":264737,"healing":63240,"mitigation":19562,"elim_per_10":15.72,"assist_per_10":3.81,"death_per_10":4.31,"dmg_per_10":7365.74,"heal_per_10":1759.52,"mit_per_10":544.27,"ed_ratio":3.65}],"Tank":[{"region":"EMEA","team":"Al Qadsiah","team_key":"EMEA::Al Qadsiah","player":"Vestola","role":"Tank","appearances":24,"minutes":273.67,"elims":377,"assists":141,"deaths":166,"damage":266405,"healing":22336,"mitigation":235479,"elim_per_10":13.78,"assist_per_10":5.15,"death_per_10":6.07,"dmg_per_10":9734.65,"heal_per_10":816.18,"mit_per_10":8604.59,"ed_ratio":2.27},{"region":"EMEA","team":"Anyone's Legend","team_key":"EMEA::Anyone's Legend","player":"amdp","role":"Tank","appearances":18,"minutes":189.72,"elims":270,"assists":189,"deaths":102,"damage":149290,"healing":70138,"mitigation":104046,"elim_per_10":14.23,"assist_per_10":9.96,"death_per_10":5.38,"dmg_per_10":7869.11,"heal_per_10":3696.99,"mit_per_10":5484.29,"ed_ratio":2.65},{"region":"EMEA","team":"Geekay Esports","team_key":"EMEA::Geekay Esports","player":"ZIYAD","role":"Tank","appearances":31,"minutes":345.58,"elims":585,"assists":235,"deaths":181,"damage":314360,"healing":17768,"mitigation":283327,"elim_per_10":16.93,"assist_per_10":6.8,"death_per_10":5.24,"dmg_per_10":9096.5,"heal_per_10":514.15,"mit_per_10":8198.52,"ed_ratio":3.23},{"region":"EMEA","team":"Team Peps","team_key":"EMEA::Team Peps","player":"WillyS","role":"Tank","appearances":18,"minutes":195.7,"elims":263,"assists":147,"deaths":103,"damage":166619,"healing":46118,"mitigation":163387,"elim_per_10":13.44,"assist_per_10":7.51,"death_per_10":5.26,"dmg_per_10":8514.0,"heal_per_10":2356.57,"mit_per_10":8348.85,"ed_ratio":2.55},{"region":"EMEA","team":"Twisted Minds","team_key":"EMEA::Twisted Minds","player":"TVNT","role":"Tank","appearances":25,"minutes":275.12,"elims":501,"assists":273,"deaths":128,"damage":221101,"healing":60272,"mitigation":175907,"elim_per_10":18.21,"assist_per_10":9.92,"death_per_10":4.65,"dmg_per_10":8036.63,"heal_per_10":2190.78,"mit_per_10":6393.9,"ed_ratio":3.91},{"region":"EMEA","team":"Virtus.pro","team_key":"EMEA::Virtus.pro","player":"eisgnom","role":"Tank","appearances":32,"minutes":352.75,"elims":594,"assists":226,"deaths":194,"damage":341543,"healing":39912,"mitigation":269070,"elim_per_10":16.84,"assist_per_10":6.41,"death_per_10":5.5,"dmg_per_10":9682.3,"heal_per_10":1131.45,"mit_per_10":7627.78,"ed_ratio":3.06},{"region":"KR","team":"Cheeseburger","team_key":"KR::Cheeseburger","player":"FARMER","role":"Tank","appearances":15,"minutes":150.25,"elims":198,"assists":54,"deaths":103,"damage":132184,"healing":26524,"mitigation":142454,"elim_per_10":13.18,"assist_per_10":3.59,"death_per_10":6.86,"dmg_per_10":8797.6,"heal_per_10":1765.32,"mit_per_10":9481.13,"ed_ratio":1.92},{"region":"KR","team":"Cheeseburger","team_key":"KR::Cheeseburger","player":"SeungAn","role":"Tank","appearances":17,"minutes":169.6,"elims":179,"assists":86,"deaths":83,"damage":127028,"healing":19628,"mitigation":180779,"elim_per_10":10.55,"assist_per_10":5.07,"death_per_10":4.89,"dmg_per_10":7489.86,"heal_per_10":1157.31,"mit_per_10":10659.14,"ed_ratio":2.16},{"region":"KR","team":"Crazy Raccoon","team_key":"KR::Crazy Raccoon","player":"JunBin","role":"Tank","appearances":20,"minutes":214.38,"elims":346,"assists":136,"deaths":94,"damage":192751,"healing":34307,"mitigation":173482,"elim_per_10":16.14,"assist_per_10":6.34,"death_per_10":4.38,"dmg_per_10":8990.95,"heal_per_10":1600.26,"mit_per_10":8092.14,"ed_ratio":3.68},{"region":"KR","team":"Crazy Raccoon","team_key":"KR::Crazy Raccoon","player":"MAX","role":"Tank","appearances":29,"minutes":358.23,"elims":692,"assists":340,"deaths":154,"damage":325823,"healing":46898,"mitigation":427973,"elim_per_10":19.32,"assist_per_10":9.49,"death_per_10":4.3,"dmg_per_10":9095.27,"heal_per_10":1309.15,"mit_per_10":11946.76,"ed_ratio":4.49},{"region":"KR","team":"New Era","team_key":"KR::New Era","player":"MCD","role":"Tank","appearances":6,"minutes":48.17,"elims":47,"assists":25,"deaths":35,"damage":42035,"healing":524,"mitigation":37814,"elim_per_10":9.76,"assist_per_10":5.19,"death_per_10":7.27,"dmg_per_10":8726.98,"heal_per_10":108.79,"mit_per_10":7850.65,"ed_ratio":1.34},{"region":"KR","team":"New Era","team_key":"KR::New Era","player":"SoLA","role":"Tank","appearances":12,"minutes":106.17,"elims":68,"assists":27,"deaths":71,"damage":70440,"healing":21067,"mitigation":153377,"elim_per_10":6.41,"assist_per_10":2.54,"death_per_10":6.69,"dmg_per_10":6634.85,"heal_per_10":1984.33,"mit_per_10":14446.81,"ed_ratio":0.96},{"region":"KR","team":"New Era","team_key":"KR::New Era","player":"Yate","role":"Tank","appearances":6,"minutes":59.15,"elims":34,"assists":8,"deaths":38,"damage":30391,"healing":10408,"mitigation":26487,"elim_per_10":5.75,"assist_per_10":1.35,"death_per_10":6.42,"dmg_per_10":5137.95,"heal_per_10":1759.59,"mit_per_10":4477.94,"ed_ratio":0.89},{"region":"KR","team":"ONSIDE GAMING","team_key":"KR::ONSIDE GAMING","player":"Attack","role":"Tank","appearances":48,"minutes":545.7,"elims":876,"assists":311,"deaths":277,"damage":532829,"healing":96398,"mitigation":646286,"elim_per_10":16.05,"assist_per_10":5.7,"death_per_10":5.08,"dmg_per_10":9764.14,"heal_per_10":1766.5,"mit_per_10":11843.25,"ed_ratio":3.16},{"region":"KR","team":"Poker Face","team_key":"KR::Poker Face","player":"FEARFUL","role":"Tank","appearances":3,"minutes":38.7,"elims":46,"assists":10,"deaths":21,"damage":31396,"healing":8731,"mitigation":44392,"elim_per_10":11.89,"assist_per_10":2.58,"death_per_10":5.43,"dmg_per_10":8112.66,"heal_per_10":2256.07,"mit_per_10":11470.8,"ed_ratio":2.19},{"region":"KR","team":"Poker Face","team_key":"KR::Poker Face","player":"Gur3um","role":"Tank","appearances":26,"minutes":271.0,"elims":368,"assists":144,"deaths":154,"damage":217464,"healing":35564,"mitigation":256790,"elim_per_10":13.58,"assist_per_10":5.31,"death_per_10":5.68,"dmg_per_10":8024.5,"heal_per_10":1312.32,"mit_per_10":9475.65,"ed_ratio":2.39},{"region":"KR","team":"T1","team_key":"KR::T1","player":"DONGHAK","role":"Tank","appearances":29,"minutes":332.88,"elims":600,"assists":211,"deaths":140,"damage":269321,"healing":53407,"mitigation":278529,"elim_per_10":18.02,"assist_per_10":6.34,"death_per_10":4.21,"dmg_per_10":8090.55,"heal_per_10":1604.38,"mit_per_10":8367.16,"ed_ratio":4.29},{"region":"KR","team":"T1","team_key":"KR::T1","player":"Jasm1ne","role":"Tank","appearances":19,"minutes":211.33,"elims":395,"assists":178,"deaths":97,"damage":191019,"healing":23771,"mitigation":242651,"elim_per_10":18.69,"assist_per_10":8.42,"death_per_10":4.59,"dmg_per_10":9038.76,"heal_per_10":1124.81,"mit_per_10":11481.92,"ed_ratio":4.07},{"region":"KR","team":"Team Falcons","team_key":"KR::Team Falcons","player":"Hanbin","role":"Tank","appearances":43,"minutes":485.02,"elims":880,"assists":361,"deaths":222,"damage":379077,"healing":82518,"mitigation":657742,"elim_per_10":18.14,"assist_per_10":7.44,"death_per_10":4.58,"dmg_per_10":7815.75,"heal_per_10":1701.34,"mit_per_10":13561.23,"ed_ratio":3.96},{"region":"KR","team":"Team Falcons","team_key":"KR::Team Falcons","player":"SOMEONE","role":"Tank","appearances":10,"minutes":122.23,"elims":266,"assists":129,"deaths":55,"damage":95336,"healing":10150,"mitigation":120556,"elim_per_10":21.76,"assist_per_10":10.55,"death_per_10":4.5,"dmg_per_10":7799.5,"heal_per_10":830.38,"mit_per_10":9862.77,"ed_ratio":4.84},{"region":"KR","team":"ZAN Esports","team_key":"KR::ZAN Esports","player":"HEISER","role":"Tank","appearances":37,"minutes":398.85,"elims":658,"assists":244,"deaths":235,"damage":347919,"healing":46546,"mitigation":365988,"elim_per_10":16.5,"assist_per_10":6.12,"death_per_10":5.89,"dmg_per_10":8723.05,"heal_per_10":1167.01,"mit_per_10":9176.08,"ed_ratio":2.8},{"region":"KR","team":"ZETA DIVISION","team_key":"KR::ZETA DIVISION","player":"Bernar","role":"Tank","appearances":25,"minutes":302.85,"elims":624,"assists":273,"deaths":153,"damage":291538,"healing":40848,"mitigation":357653,"elim_per_10":20.6,"assist_per_10":9.01,"death_per_10":5.05,"dmg_per_10":9626.48,"heal_per_10":1348.79,"mit_per_10":11809.58,"ed_ratio":4.08},{"region":"KR","team":"ZETA DIVISION","team_key":"KR::ZETA DIVISION","player":"Mealgaru","role":"Tank","appearances":27,"minutes":302.82,"elims":596,"assists":170,"deaths":129,"damage":279493,"healing":45444,"mitigation":186862,"elim_per_10":19.68,"assist_per_10":5.61,"death_per_10":4.26,"dmg_per_10":9229.77,"heal_per_10":1500.71,"mit_per_10":6170.79,"ed_ratio":4.62},{"region":"NA","team":"Dallas Fuel","team_key":"NA::Dallas Fuel","player":"Kellan","role":"Tank","appearances":31,"minutes":367.02,"elims":613,"assists":192,"deaths":121,"damage":324037,"healing":77989,"mitigation":379019,"elim_per_10":16.7,"assist_per_10":5.23,"death_per_10":3.3,"dmg_per_10":8828.94,"heal_per_10":2124.94,"mit_per_10":10327.02,"ed_ratio":5.07},{"region":"NA","team":"Disguised","team_key":"NA::Disguised","player":"Tred","role":"Tank","appearances":19,"minutes":243.88,"elims":343,"assists":153,"deaths":129,"damage":200862,"healing":39300,"mitigation":262661,"elim_per_10":14.06,"assist_per_10":6.27,"death_per_10":5.29,"dmg_per_10":8235.98,"heal_per_10":1611.43,"mit_per_10":10769.94,"ed_ratio":2.66},{"region":"NA","team":"Extinction","team_key":"NA::Extinction","player":"sniper","role":"Tank","appearances":15,"minutes":162.1,"elims":229,"assists":119,"deaths":90,"damage":116917,"healing":56538,"mitigation":197905,"elim_per_10":14.13,"assist_per_10":7.34,"death_per_10":5.55,"dmg_per_10":7212.65,"heal_per_10":3487.85,"mit_per_10":12208.83,"ed_ratio":2.54},{"region":"NA","team":"LuneX Gaming","team_key":"NA::LuneX Gaming","player":"Zeb","role":"Tank","appearances":24,"minutes":262.32,"elims":334,"assists":136,"deaths":145,"damage":217857,"healing":50647,"mitigation":215225,"elim_per_10":12.73,"assist_per_10":5.18,"death_per_10":5.53,"dmg_per_10":8305.11,"heal_per_10":1930.76,"mit_per_10":8204.78,"ed_ratio":2.3},{"region":"NA","team":"Spacestation Gaming","team_key":"NA::Spacestation Gaming","player":"Hawk","role":"Tank","appearances":34,"minutes":384.7,"elims":647,"assists":294,"deaths":168,"damage":342730,"healing":61144,"mitigation":393857,"elim_per_10":16.82,"assist_per_10":7.64,"death_per_10":4.37,"dmg_per_10":8909.02,"heal_per_10":1589.39,"mit_per_10":10238.03,"ed_ratio":3.85},{"region":"NA","team":"Team Liquid","team_key":"NA::Team Liquid","player":"Infekted","role":"Tank","appearances":29,"minutes":359.42,"elims":519,"assists":289,"deaths":170,"damage":313149,"healing":97187,"mitigation":257702,"elim_per_10":14.44,"assist_per_10":8.04,"death_per_10":4.73,"dmg_per_10":8712.7,"heal_per_10":2704.02,"mit_per_10":7170.01,"ed_ratio":3.05}]};
+    const ALL_TEAMS = [{"key":"EMEA::Al Qadsiah","region":"EMEA","team":"Al Qadsiah","color":"#16a34a"},{"key":"EMEA::Anyone's Legend","region":"EMEA","team":"Anyone's Legend","color":"#facc15"},{"key":"EMEA::Geekay Esports","region":"EMEA","team":"Geekay Esports","color":"#8b5cf6"},{"key":"EMEA::Team Peps","region":"EMEA","team":"Team Peps","color":"#ec4899"},{"key":"EMEA::Twisted Minds","region":"EMEA","team":"Twisted Minds","color":"#14b8a6"},{"key":"EMEA::Virtus.pro","region":"EMEA","team":"Virtus.pro","color":"#f97316"},{"key":"KR::Cheeseburger","region":"KR","team":"Cheeseburger","color":"#f59e0b"},{"key":"KR::Crazy Raccoon","region":"KR","team":"Crazy Raccoon","color":"#d946ef"},{"key":"KR::New Era","region":"KR","team":"New Era","color":"#22c55e"},{"key":"KR::ONSIDE GAMING","region":"KR","team":"ONSIDE GAMING","color":"#38bdf8"},{"key":"KR::Poker Face","region":"KR","team":"Poker Face","color":"#f97316"},{"key":"KR::T1","region":"KR","team":"T1","color":"#ef4444"},{"key":"KR::Team Falcons","region":"KR","team":"Team Falcons","color":"#10b981"},{"key":"KR::ZAN Esports","region":"KR","team":"ZAN Esports","color":"#a855f7"},{"key":"KR::ZETA DIVISION","region":"KR","team":"ZETA DIVISION","color":"#60a5fa"},{"key":"NA::Dallas Fuel","region":"NA","team":"Dallas Fuel","color":"#2563eb"},{"key":"NA::Disguised","region":"NA","team":"Disguised","color":"#f43f5e"},{"key":"NA::Extinction","region":"NA","team":"Extinction","color":"#84cc16"},{"key":"NA::LuneX Gaming","region":"NA","team":"LuneX Gaming","color":"#eab308"},{"key":"NA::Spacestation Gaming","region":"NA","team":"Spacestation Gaming","color":"#fb923c"},{"key":"NA::Team Liquid","region":"NA","team":"Team Liquid","color":"#0ea5e9"}];
+    const SUMMARY = {"files":{"KR":51,"NA":21,"EMEA":21},"raw_rows":{"KR":1860,"NA":760,"EMEA":740},"players":{"KR":59,"NA":30,"EMEA":30},"skipped_unread_game_tables":{"KR":0,"NA":0,"EMEA":0},"trusted_regions":["EMEA","KR","NA"],"cleaned_regions":["EMEA","NA"],"data_notes":{"KR":"KR uses the reviewed markdown player-stat tables.","NA":"NA uses EMEA_NA_PLAYER_STATS_CLEANED.csv after row-level re-OCR verification.","EMEA":"EMEA uses EMEA_NA_PLAYER_STATS_CLEANED.csv after row-level re-OCR verification and one manual image review override."},"cleaned_source_rows":{"NA":760,"EMEA":740}};
+
+    const state = {
+      roles: new Set(ROLE_ORDER),
+      xMetric: DEFAULT_METRIC_PAIR.Support.x,
+      yMetric: DEFAULT_METRIC_PAIR.Support.y,
+      regions: new Set(Object.keys(REGION_LABELS)),
+      teams: new Set(ALL_TEAMS.map((team) => team.key)),
+      axisOverrides: { x: null, y: null }
+    };
+
+    const esc = (value) => String(value)
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;");
+
+    let previousChartState = null;
+    let animationFrameId = null;
+    let animationVersion = 0;
+
+    function metricMeta(key) {
+      return METRICS.find((metric) => metric.key === key);
+    }
+
+    function roleRows(role) {
+      return ROLE_ROWS[role] || [];
+    }
+
+    function selectedRoles() {
+      return ROLE_ORDER.filter((role) => state.roles.has(role));
+    }
+
+    function selectedRoleRows() {
+      return selectedRoles().flatMap((role) => roleRows(role));
+    }
+
+    function roleLabel() {
+      const roles = selectedRoles();
+      if (roles.length === ROLE_ORDER.length) return "All Roles";
+      if (!roles.length) return "No Role";
+      return roles.join(" + ");
+    }
+
+    function filteredRows() {
+      return selectedRoleRows().filter((row) => state.regions.has(row.region) && state.teams.has(row.team_key));
+    }
+
+    function formatTick(value) {
+      if (Math.abs(value) >= 1000) return Math.round(value).toLocaleString("en-US");
+      return Number(value.toFixed(1)).toLocaleString("en-US");
+    }
+
+    function snapStep(span) {
+      if (!Number.isFinite(span) || span <= 0) return 1;
+      const power = Math.pow(10, Math.floor(Math.log10(span / 5)));
+      const normalized = span / 5 / power;
+      const multiplier = normalized <= 1 ? 1 : normalized <= 2 ? 2 : normalized <= 5 ? 5 : 10;
+      return multiplier * power;
+    }
+
+    function buildAxis(values) {
+      const safeValues = values.filter((value) => Number.isFinite(value));
+      if (!safeValues.length) safeValues.push(0);
+      let min = Math.min(...safeValues);
+      let max = Math.max(...safeValues);
+      if (min === max) {
+        const pad = min === 0 ? 1 : Math.abs(min) * 0.1;
+        min -= pad;
+        max += pad;
+      }
+      const padding = (max - min) * 0.08;
+      min -= padding;
+      max += padding;
+      const step = snapStep(max - min);
+      min = Math.floor(min / step) * step;
+      max = Math.ceil(max / step) * step;
+      const ticks = [];
+      for (let value = min; value <= max + step * 0.5; value += step) {
+        ticks.push(Number(value.toFixed(6)));
+      }
+      return { min, max, ticks };
+    }
+
+    function axisStep(axis) {
+      const span = Math.abs(axis.max - axis.min);
+      if (!Number.isFinite(span) || span <= 0) return 0.01;
+      return Math.max(span / 200, 0.01);
+    }
+
+    function clamp(value, min, max) {
+      return Math.min(max, Math.max(min, value));
+    }
+
+    function axisWithOverride(autoAxis, override) {
+      if (!override) return autoAxis;
+      const step = axisStep(autoAxis);
+      let min = clamp(Number(override.min), autoAxis.min, autoAxis.max - step);
+      let max = clamp(Number(override.max), autoAxis.min + step, autoAxis.max);
+      if (min >= max) {
+        min = Math.max(autoAxis.min, max - step);
+        max = Math.min(autoAxis.max, min + step);
+      }
+      const ticks = autoAxis.ticks.filter((tick) => tick >= min && tick <= max);
+      if (!ticks.includes(min)) ticks.unshift(Number(min.toFixed(6)));
+      if (!ticks.includes(max)) ticks.push(Number(max.toFixed(6)));
+      return { min, max, ticks };
+    }
+
+    function setAxisOverride(axisName, minValue, maxValue, autoAxis) {
+      const step = axisStep(autoAxis);
+      let min = clamp(Number(minValue), autoAxis.min, autoAxis.max - step);
+      let max = clamp(Number(maxValue), autoAxis.min + step, autoAxis.max);
+      if (min >= max) {
+        if (Number(minValue) > Number(maxValue)) min = Math.max(autoAxis.min, max - step);
+        else max = Math.min(autoAxis.max, min + step);
+      }
+      state.axisOverrides[axisName] = {
+        min: Number(min.toFixed(6)),
+        max: Number(max.toFixed(6))
+      };
+    }
+
+    function renderRangeControl(axisName, autoAxis, activeAxis) {
+      const metric = metricMeta(axisName === "x" ? state.xMetric : state.yMetric);
+      const override = state.axisOverrides[axisName];
+      const currentMin = override ? activeAxis.min : autoAxis.min;
+      const currentMax = override ? activeAxis.max : autoAxis.max;
+      const span = autoAxis.max - autoAxis.min || 1;
+      const leftPct = clamp(((currentMin - autoAxis.min) / span) * 100, 0, 100);
+      const rightPct = clamp(((currentMax - autoAxis.min) / span) * 100, 0, 100);
+      const step = axisStep(autoAxis);
+      return `
+        <div class="range-card" data-axis-card="${axisName}" data-auto-min="${autoAxis.min}" data-auto-max="${autoAxis.max}">
+          <div class="range-head">
+            <span>${axisName.toUpperCase()} · ${metric.label}</span>
+            <button type="button" data-reset-axis="${axisName}">Auto</button>
+          </div>
+          <div class="dual-range">
+            <span class="range-track"></span>
+            <span class="range-fill" style="left:${leftPct}%;width:${Math.max(0, rightPct - leftPct)}%;"></span>
+            <input type="range" min="${autoAxis.min}" max="${autoAxis.max}" step="${step}" value="${currentMin}" data-axis-range="${axisName}" data-bound="min" aria-label="${axisName.toUpperCase()} minimum">
+            <input type="range" min="${autoAxis.min}" max="${autoAxis.max}" step="${step}" value="${currentMax}" data-axis-range="${axisName}" data-bound="max" aria-label="${axisName.toUpperCase()} maximum">
+          </div>
+          <div class="range-values">
+            <label>Min
+              <input type="number" min="${autoAxis.min}" max="${autoAxis.max}" step="${step}" value="${Number(currentMin.toFixed(2))}" data-axis-number="${axisName}" data-bound="min">
+            </label>
+            <label>Max
+              <input type="number" min="${autoAxis.min}" max="${autoAxis.max}" step="${step}" value="${Number(currentMax.toFixed(2))}" data-axis-number="${axisName}" data-bound="max">
+            </label>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderRangeControls(autoAxes, activeAxes) {
+      const container = document.getElementById("axisRangeControls");
+      container.innerHTML = [
+        renderRangeControl("x", autoAxes.x, activeAxes.x),
+        renderRangeControl("y", autoAxes.y, activeAxes.y)
+      ].join("");
+    }
+
+    function scale(value, dataMin, dataMax, pixelMin, pixelMax) {
+      if (dataMax === dataMin) return (pixelMin + pixelMax) / 2;
+      const ratio = (value - dataMin) / (dataMax - dataMin);
+      return pixelMin + ratio * (pixelMax - pixelMin);
+    }
+
+    function teamColor(rowOrTeam) {
+      const team = rowOrTeam.team || rowOrTeam;
+      return TEAM_COLORS[team] || "#6b7280";
+    }
+
+    function renderSummary() {
+      const cards = document.getElementById("summaryCards");
+      cards.innerHTML = Object.keys(REGION_LABELS).map((region) => `
+        <div class="summary-card">
+          <b>${SUMMARY.players[region] || 0}</b>
+          <span>${region} players</span>
+        </div>
+      `).join("");
+    }
+
+    function renderRegionButtons() {
+      const container = document.getElementById("regionButtons");
+      container.innerHTML = Object.keys(REGION_LABELS).map((region) => `
+        <button type="button" class="${state.regions.has(region) ? "active" : ""}" data-region="${region}">
+          ${REGION_LABELS[region]}
+        </button>
+      `).join("");
+    }
+
+    function renderRoleButtons() {
+      const container = document.getElementById("roleButtons");
+      container.innerHTML = ROLE_ORDER.map((role) => `
+        <button type="button" class="${state.roles.has(role) ? "active" : ""}" data-role="${role}">${role}</button>
+      `).join("");
+    }
+
+    function renderMetricButtons(containerId, activeKey, otherKey) {
+      const container = document.getElementById(containerId);
+      container.innerHTML = METRICS.map((metric) => `
+        <button type="button" class="${metric.key === activeKey ? "active" : ""}" data-key="${metric.key}" title="${metric.title}${metric.key === otherKey ? " (click to swap axes)" : ""}">
+          ${metric.label}
+        </button>
+      `).join("");
+    }
+
+    function renderTeamButtons() {
+      const rows = selectedRoleRows();
+      const container = document.getElementById("teamButtons");
+      container.innerHTML = ALL_TEAMS.map((team) => {
+        const count = rows.filter((row) => row.team_key === team.key).length;
+        const visibleByRegion = state.regions.has(team.region);
+        const active = state.teams.has(team.key);
+        const color = team.color || teamColor(team.team);
+        return `
+          <button type="button" class="team-chip ${active ? "active" : ""}" data-team-key="${team.key}" ${visibleByRegion ? "" : "style=\"opacity:.45\""}>
+            <span class="team-dot" style="background:${color};"></span>
+            <span>
+              <span class="team-name">${team.team}</span>
+              <span class="team-meta">${team.region}</span>
+            </span>
+            <span class="team-meta">${count}</span>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderLegend(rows) {
+      const legend = document.getElementById("legend");
+      const present = ALL_TEAMS.filter((team) => rows.some((row) => row.team_key === team.key));
+      legend.innerHTML = present.map((team) => `
+        <span class="legend-item">
+          <span class="swatch" style="background:${team.color || teamColor(team.team)};"></span>
+          <span>${team.region} · ${team.team}</span>
+        </span>
+      `).join("");
+    }
+
+    function drawChart(rows) {
+      const width = 1200;
+      const height = 650;
+      const margin = { top: 28, right: 74, bottom: 84, left: 94 };
+      const plotWidth = width - margin.left - margin.right;
+      const plotHeight = height - margin.top - margin.bottom;
+      const referenceRows = rows.length ? rows : selectedRoleRows().filter((row) => state.regions.has(row.region));
+      const xMeta = metricMeta(state.xMetric);
+      const yMeta = metricMeta(state.yMetric);
+      const autoAxes = {
+        x: buildAxis(referenceRows.map((row) => Number(row[state.xMetric]))),
+        y: buildAxis(referenceRows.map((row) => Number(row[state.yMetric])))
+      };
+      const activeAxes = {
+        x: axisWithOverride(autoAxes.x, state.axisOverrides.x),
+        y: axisWithOverride(autoAxes.y, state.axisOverrides.y)
+      };
+      renderRangeControls(autoAxes, activeAxes);
+      const nextChartState = {
+        axis: activeAxes,
+        pointMap: new Map(),
+        empty: rows.length === 0
+      };
+
+      rows.forEach((row) => {
+        nextChartState.pointMap.set(`${row.region}::${row.team}::${row.player}::${row.role}`, {
+          row,
+          x: scale(Number(row[state.xMetric]), nextChartState.axis.x.min, nextChartState.axis.x.max, margin.left, margin.left + plotWidth),
+          y: scale(Number(row[state.yMetric]), nextChartState.axis.y.min, nextChartState.axis.y.max, margin.top + plotHeight, margin.top)
+        });
+      });
+
+      if (!previousChartState) {
+        previousChartState = { axis: nextChartState.axis, pointMap: new Map(), empty: true };
+      }
+      animationVersion += 1;
+      const currentAnimationVersion = animationVersion;
+      if (animationFrameId) cancelAnimationFrame(animationFrameId);
+
+      const svg = document.getElementById("chart");
+      const startChartState = previousChartState;
+      const allKeys = new Set([...startChartState.pointMap.keys(), ...nextChartState.pointMap.keys()]);
+      const startedAt = performance.now();
+      const duration = 260;
+
+      function drawFrame(frameAxis, framePoints, empty) {
+        const grid = [];
+        frameAxis.x.ticks.forEach((tick) => {
+          const x = scale(tick, frameAxis.x.min, frameAxis.x.max, margin.left, margin.left + plotWidth);
+          grid.push(`<line x1="${x}" y1="${margin.top}" x2="${x}" y2="${margin.top + plotHeight}" stroke="#dbe3ec" />`);
+          grid.push(`<text x="${x}" y="${height - 28}" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#526176">${formatTick(tick)}</text>`);
+        });
+        frameAxis.y.ticks.forEach((tick) => {
+          const y = scale(tick, frameAxis.y.min, frameAxis.y.max, margin.top + plotHeight, margin.top);
+          grid.push(`<line x1="${margin.left}" y1="${y}" x2="${margin.left + plotWidth}" y2="${y}" stroke="#dbe3ec" />`);
+          grid.push(`<text x="${margin.left - 15}" y="${y + 5}" text-anchor="end" font-family="Arial" font-size="13" font-weight="700" fill="#526176">${formatTick(tick)}</text>`);
+        });
+        const points = framePoints.filter((point) => point.opacity > 0.001).map((point) => {
+          const color = teamColor(point.row);
+          const xValue = Number(point.row[state.xMetric]).toFixed(2);
+          const yValue = Number(point.row[state.yMetric]).toFixed(2);
+          const tooltip = `${point.row.region} | ${point.row.role} | ${point.row.team} | ${point.row.player} | ${xMeta.label} ${xValue} | ${yMeta.label} ${yValue}`;
+          return `
+            <g opacity="${point.opacity.toFixed(3)}">
+              <circle cx="${point.x.toFixed(2)}" cy="${point.y.toFixed(2)}" r="8" fill="${color}" fill-opacity="0.9" stroke="#ffffff" stroke-width="2">
+                <title>${esc(tooltip)}</title>
+              </circle>
+              <text x="${(point.x + 11).toFixed(2)}" y="${(point.y - 10).toFixed(2)}" font-family="Arial" font-size="12" fill="#1f2937">${esc(point.row.player)}</text>
+            </g>
+          `;
+        }).join("");
+        const emptyLabel = empty
+          ? `<text x="${margin.left + plotWidth / 2}" y="${margin.top + plotHeight / 2}" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#94a3b8">No players selected</text>`
+          : "";
+        svg.innerHTML = `
+          <rect width="${width}" height="${height}" fill="#f8fbff"></rect>
+          <defs>
+            <clipPath id="plotClip">
+              <rect x="${margin.left}" y="${margin.top}" width="${plotWidth}" height="${plotHeight}"></rect>
+            </clipPath>
+          </defs>
+          <rect x="${margin.left}" y="${margin.top}" width="${plotWidth}" height="${plotHeight}" fill="#ffffff" stroke="#d6dce6"></rect>
+          ${grid.join("")}
+          <text x="${margin.left + plotWidth / 2}" y="${height - 8}" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#1f2937">${xMeta.title}</text>
+          <text x="29" y="${margin.top + plotHeight / 2}" text-anchor="middle" transform="rotate(-90 29 ${margin.top + plotHeight / 2})" font-family="Arial" font-size="18" font-weight="700" fill="#1f2937">${yMeta.title}</text>
+          <g clip-path="url(#plotClip)">${points}</g>
+          ${emptyLabel}
+        `;
+      }
+
+      function step(now) {
+        if (currentAnimationVersion !== animationVersion) return;
+        const t = Math.min(1, (now - startedAt) / duration);
+        const eased = 1 - Math.pow(1 - t, 3);
+        const frameAxis = {
+          x: {
+            min: startChartState.axis.x.min + ((nextChartState.axis.x.min - startChartState.axis.x.min) * eased),
+            max: startChartState.axis.x.max + ((nextChartState.axis.x.max - startChartState.axis.x.max) * eased),
+            ticks: t < 0.5 ? startChartState.axis.x.ticks : nextChartState.axis.x.ticks
+          },
+          y: {
+            min: startChartState.axis.y.min + ((nextChartState.axis.y.min - startChartState.axis.y.min) * eased),
+            max: startChartState.axis.y.max + ((nextChartState.axis.y.max - startChartState.axis.y.max) * eased),
+            ticks: t < 0.5 ? startChartState.axis.y.ticks : nextChartState.axis.y.ticks
+          }
+        };
+        const framePoints = [];
+        allKeys.forEach((key) => {
+          const fromPoint = startChartState.pointMap.get(key);
+          const toPoint = nextChartState.pointMap.get(key);
+          if (!fromPoint && !toPoint) return;
+          const source = fromPoint || toPoint;
+          const startX = fromPoint ? fromPoint.x : toPoint.x;
+          const startY = fromPoint ? fromPoint.y : toPoint.y;
+          const endX = toPoint ? toPoint.x : fromPoint.x;
+          const endY = toPoint ? toPoint.y : fromPoint.y;
+          framePoints.push({
+            row: source.row,
+            x: startX + ((endX - startX) * eased),
+            y: startY + ((endY - startY) * eased),
+            opacity: (fromPoint ? 1 : 0) + (((toPoint ? 1 : 0) - (fromPoint ? 1 : 0)) * eased)
+          });
+        });
+        drawFrame(frameAxis, framePoints, nextChartState.empty);
+        if (t < 1) {
+          animationFrameId = requestAnimationFrame(step);
+        } else {
+          previousChartState = nextChartState;
+          animationFrameId = null;
+        }
+      }
+
+      document.getElementById("chartTitle").textContent = `${roleLabel()} ${xMeta.label} vs ${yMeta.label}`;
+      document.getElementById("chartSubtitle").textContent = rows.length
+        ? `${rows.length} players · ${selectedRoles().length} roles · ${state.regions.size} regions · ${state.teams.size} selected teams`
+        : "The chart frame stays visible while filters are empty.";
+      document.getElementById("emptyNote").textContent = rows.length ? "" : "No selected role/region/team combination has players.";
+      animationFrameId = requestAnimationFrame(step);
+    }
+
+    function render() {
+      renderSummary();
+      renderRegionButtons();
+      renderRoleButtons();
+      renderMetricButtons("xMetricButtons", state.xMetric, state.yMetric);
+      renderMetricButtons("yMetricButtons", state.yMetric, state.xMetric);
+      renderTeamButtons();
+      const rows = filteredRows().sort((a, b) =>
+        a.region !== b.region ? a.region.localeCompare(b.region)
+          : a.team !== b.team ? a.team.localeCompare(b.team)
+          : a.player.localeCompare(b.player)
+      );
+      drawChart(rows);
+      renderLegend(rows);
+    }
+
+    document.getElementById("regionButtons").addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-region]");
+      if (!button) return;
+      const region = button.dataset.region;
+      if (state.regions.has(region)) state.regions.delete(region);
+      else state.regions.add(region);
+      render();
+    });
+
+    document.getElementById("roleButtons").addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-role]");
+      if (!button) return;
+      const role = button.dataset.role;
+      if (state.roles.has(role)) state.roles.delete(role);
+      else state.roles.add(role);
+      render();
+    });
+
+    document.getElementById("xMetricButtons").addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-key]");
+      if (!button) return;
+      const key = button.dataset.key;
+      if (key === state.xMetric) return;
+      if (key === state.yMetric) state.yMetric = state.xMetric;
+      state.xMetric = key;
+      state.axisOverrides.x = null;
+      state.axisOverrides.y = null;
+      render();
+    });
+
+    document.getElementById("yMetricButtons").addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-key]");
+      if (!button) return;
+      const key = button.dataset.key;
+      if (key === state.yMetric) return;
+      if (key === state.xMetric) state.xMetric = state.yMetric;
+      state.yMetric = key;
+      state.axisOverrides.x = null;
+      state.axisOverrides.y = null;
+      render();
+    });
+
+    document.getElementById("axisRangeControls").addEventListener("input", (event) => {
+      const input = event.target.closest("input[data-axis-range], input[data-axis-number]");
+      if (!input) return;
+      const axisName = input.dataset.axisRange || input.dataset.axisNumber;
+      const card = input.closest("[data-axis-card]");
+      if (!card) return;
+      const autoAxis = {
+        min: Number(card.dataset.autoMin),
+        max: Number(card.dataset.autoMax)
+      };
+      const minInput = card.querySelector(`[data-bound="min"][data-axis-range="${axisName}"], [data-bound="min"][data-axis-number="${axisName}"]`);
+      const maxInput = card.querySelector(`[data-bound="max"][data-axis-range="${axisName}"], [data-bound="max"][data-axis-number="${axisName}"]`);
+      const current = state.axisOverrides[axisName] || { min: autoAxis.min, max: autoAxis.max };
+      const nextMin = input.dataset.bound === "min" ? Number(input.value) : Number(minInput?.value ?? current.min);
+      const nextMax = input.dataset.bound === "max" ? Number(input.value) : Number(maxInput?.value ?? current.max);
+      setAxisOverride(axisName, nextMin, nextMax, autoAxis);
+      render();
+    });
+
+    document.getElementById("axisRangeControls").addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-reset-axis]");
+      if (!button) return;
+      state.axisOverrides[button.dataset.resetAxis] = null;
+      render();
+    });
+
+    document.getElementById("teamButtons").addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-team-key]");
+      if (!button) return;
+      const key = button.dataset.teamKey;
+      if (state.teams.has(key)) state.teams.delete(key);
+      else state.teams.add(key);
+      render();
+    });
+
+    document.getElementById("showAllTeams").addEventListener("click", () => {
+      state.teams = new Set(ALL_TEAMS.map((team) => team.key));
+      state.regions = new Set(Object.keys(REGION_LABELS));
+      render();
+    });
+
+    document.getElementById("clearTeams").addEventListener("click", () => {
+      state.teams = new Set();
+      render();
+    });
+
+    render();
+  </script>
+</body>
+</html>

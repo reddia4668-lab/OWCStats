@@ -1,0 +1,31 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_week3_day3_match3,Week3 Day 3 Match 3,Regular Season,1,,Oasis,5:42,5.7,ZETA DIVISION,knife,DPS,1,20,2,2,5629,0,170
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,2,17,8,2,7583,1029,1981
+,,,,,,,,,ZETA DIVISION,Proper,DPS,3,20,0,1,5090,51,621
+,,,,,,,,,ZETA DIVISION,Shu,Support,4,16,20,3,1896,6773,0
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,5,13,20,2,2279,4895,2742
+,,,,,,,,,New Era,D0D0,DPS,6,6,0,8,3919,38,262
+,,,,,,,,,New Era,MCD,Tank,7,9,5,6,6511,125,5261
+,,,,,,,,,New Era,perr,DPS,8,6,0,7,6699,0,0
+,,,,,,,,,New Era,Secret,Support,9,4,8,6,3278,5618,0
+,,,,,,,,,New Era,Yate,Support,10,3,5,6,1600,4367,616
+Korea Stage,korea_week3_day3_match3,Week3 Day 3 Match 3,Regular Season,2,,Runasapi,2:38,2.6333,New Era,D0D0,DPS,1,0,0,3,1780,75,725
+,,,,,,,,,New Era,MCD,Tank,2,0,0,4,1208,102,2005
+,,,,,,,,,New Era,perr,DPS,3,0,0,3,2029,234,0
+,,,,,,,,,New Era,Secret,Support,4,0,0,4,900,2359,238
+,,,,,,,,,New Era,Yate,Support,5,0,0,3,449,3060,0
+,,,,,,,,,ZETA DIVISION,Bernar,Tank,6,11,2,0,2894,0,1437
+,,,,,,,,,ZETA DIVISION,knife,DPS,7,12,0,0,3366,137,0
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,9,1,0,2520,0,0
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,5,7,0,335,2627,0
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,8,2,0,3314,2061,0
+Korea Stage,korea_week3_day3_match3,Week3 Day 3 Match 3,Regular Season,3,,Havana,12:48,12.8,New Era,D0D0,DPS,1,16,0,12,7879,463,2352
+,,,,,,,,,New Era,MCD,Tank,2,14,5,9,10536,0,9384
+,,,,,,,,,New Era,perr,DPS,3,13,0,10,11027,246,0
+,,,,,,,,,New Era,Secret,Support,4,11,12,9,4742,14525,0
+,,,,,,,,,New Era,Yate,Support,5,8,12,7,2724,11062,875
+,,,,,,,,,ZETA DIVISION,Bernar,Tank,6,26,17,6,14344,102,9157
+,,,,,,,,,ZETA DIVISION,knife,DPS,7,22,0,9,10917,380,794
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,25,3,4,12604,0,660
+,,,,,,,,,ZETA DIVISION,Shu,Support,9,16,16,4,5059,10756,831
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,23,25,2,3187,10468,0

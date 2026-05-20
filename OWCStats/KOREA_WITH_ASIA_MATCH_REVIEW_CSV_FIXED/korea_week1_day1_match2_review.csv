@@ -1,0 +1,41 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_week1_day1_match2,Week1 Day 1 Match 2,Regular Season,1,,Busan,11:52,11.8667,Crazy Raccoon,CH0R0NG,Support,1,8,9,5,5792,10452,2175
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,11,1,7,9108,786,4978
+,,,,,,,,,Crazy Raccoon,MAX,Tank,3,17,2,5,8304,1010,16879
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,18,0,4,15573,0,0
+,,,,,,,,,Crazy Raccoon,vigilante,Support,5,9,18,6,5434,12158,0
+,,,,,,,,,ZETA DIVISION,Bernar,Tank,6,16,3,6,12051,1068,8973
+,,,,,,,,,ZETA DIVISION,knife,DPS,7,20,4,4,9349,1122,7914
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,17,0,4,11043,634,175
+,,,,,,,,,ZETA DIVISION,shu,Support,9,11,17,6,4789,16754,417
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,13,24,4,3695,10529,6440
+Korea Stage,korea_week1_day1_match2,Week1 Day 1 Match 2,Regular Season,2,,Suravasa,10:24,10.4,Crazy Raccoon,CH0R0NG,Support,1,7,9,7,4110,8550,2711
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,6,0,3,5833,201,0
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,3,8,3,7,6137,2414,14576
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,12,0,7,7624,388,521
+,,,,,,,,,Crazy Raccoon,vigilante,Support,5,5,7,8,3433,9868,0
+,,,,,,,,,ZETA DIVISION,Bernar,Tank,6,19,10,3,9487,2989,15142
+,,,,,,,,,ZETA DIVISION,knife,DPS,7,21,8,5,9092,325,2452
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,18,1,2,8465,21,0
+,,,,,,,,,ZETA DIVISION,shu,Support,9,11,10,3,4970,5237,548
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,12,6,6,9798,7012,0
+Korea Stage,korea_week1_day1_match2,Week1 Day 1 Match 2,Regular Season,3,,Havana,18:58,18.9667,ZETA DIVISION,Bernar,Tank,1,19,8,13,17903,1466,22376
+,,,,,,,,,ZETA DIVISION,knife,DPS,2,29,6,11,18488,1186,4216
+,,,,,,,,,ZETA DIVISION,Proper,DPS,3,26,3,13,14530,14,5117
+,,,,,,,,,ZETA DIVISION,shu,Support,4,14,29,10,8171,19920,821
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,5,30,18,11,15436,16961,2128
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,31,32,9,9919,20309,4640
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,34,2,11,15919,545,7091
+,,,,,,,,,Crazy Raccoon,MAX,Tank,8,42,21,6,17337,3828,31719
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,42,3,11,19825,84,3077
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,30,41,7,6524,23066,0
+Korea Stage,korea_week1_day1_match2,Week1 Day 1 Match 2,Regular Season,4,,Blizzard World,12:14,12.2333,Crazy Raccoon,CH0R0NG,Support,1,13,13,8,6650,9549,3319
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,14,0,9,9086,148,118
+,,,,,,,,,Crazy Raccoon,MAX,Tank,3,16,14,9,15652,2761,6798
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,19,0,9,12689,0,203
+,,,,,,,,,Crazy Raccoon,vigilante,Support,5,11,19,8,6159,15025,0
+,,,,,,,,,ZETA DIVISION,knife,DPS,6,36,0,5,15804,0,0
+,,,,,,,,,ZETA DIVISION,Mealgaru,Tank,7,22,12,5,16164,2367,6314
+,,,,,,,,,ZETA DIVISION,Proper,DPS,8,28,0,2,8923,58,0
+,,,,,,,,,ZETA DIVISION,shu,Support,9,15,25,6,5547,13020,274
+,,,,,,,,,ZETA DIVISION,Viol2t,Support,10,19,28,5,6403,14253,2726

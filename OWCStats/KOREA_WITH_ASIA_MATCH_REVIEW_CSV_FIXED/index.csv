@@ -1,0 +1,55 @@
+﻿MatchId,Event,Match,Phase,Games,Teams,PlayerRows,CompleteGames,ReviewCsv
+asia_group_stage_day1_match1,Asia Stage,Group Stage Day 1 Match 1,Group Stage,3,T1 vs ZETA DIVISION,30,3,asia_group_stage_day1_match1_review.csv
+asia_group_stage_day1_match2,Asia Stage,Group Stage Day 1 Match 2,Group Stage,2,Crazy Raccoon vs Team Falcons,20,2,asia_group_stage_day1_match2_review.csv
+asia_group_stage_day1_match5,Asia Stage,Group Stage Day 1 Match 5,Group Stage,2,ENTER FORCE.36 vs ZETA DIVISION,20,2,asia_group_stage_day1_match5_review.csv
+asia_group_stage_day1_match6,Asia Stage,Group Stage Day 1 Match 6,Group Stage,3,Team Falcons vs VARREL,30,3,asia_group_stage_day1_match6_review.csv
+asia_group_stage_day2_match2,Asia Stage,Group Stage Day 2 Match 2,Group Stage,2,Crazy Raccoon vs Please Not Hero Ban,20,2,asia_group_stage_day2_match2_review.csv
+asia_group_stage_day2_match3,Asia Stage,Group Stage Day 2 Match 3,Group Stage,2,The Gatos Guapos vs ZETA DIVISION,20,2,asia_group_stage_day2_match3_review.csv
+asia_group_stage_day2_match4,Asia Stage,Group Stage Day 2 Match 4,Group Stage,2,Please Not Hero Ban vs Team Falcons,20,2,asia_group_stage_day2_match4_review.csv
+asia_group_stage_day2_match5,Asia Stage,Group Stage Day 2 Match 5,Group Stage,2,ENTER FORCE.36 vs T1,20,2,asia_group_stage_day2_match5_review.csv
+asia_group_stage_day2_match6,Asia Stage,Group Stage Day 2 Match 6,Group Stage,3,Crazy Raccoon vs VARREL,30,3,asia_group_stage_day2_match6_review.csv
+asia_playoff_grand_final,Asia Stage,Playoff Grand Final,Playoff,7,Crazy Raccoon vs ZETA DIVISION,70,7,asia_playoff_grand_final_review.csv
+asia_playoff_lower_bracket_final,Asia Stage,Playoff Lower Bracket Final,Playoff,3,Crazy Raccoon vs T1,30,3,asia_playoff_lower_bracket_final_review.csv
+asia_playoff_lower_bracket_semifinal,Asia Stage,Playoff Lower Bracket Semifinal,Playoff,3,T1 vs VARREL,30,3,asia_playoff_lower_bracket_semifinal_review.csv
+asia_playoff_upper_bracket_final,Asia Stage,Playoff Upper Bracket Final,Playoff,4,Crazy Raccoon vs ZETA DIVISION,40,4,asia_playoff_upper_bracket_final_review.csv
+asia_playoff_upper_bracket_semifinal_1,Asia Stage,Playoff Upper Bracket Semifinal 1,Playoff,5,VARREL vs ZETA DIVISION,50,5,asia_playoff_upper_bracket_semifinal_1_review.csv
+asia_playoff_upper_bracket_semifinal_2,Asia Stage,Playoff Upper Bracket Semifinal 2,Playoff,5,Crazy Raccoon vs T1,50,5,asia_playoff_upper_bracket_semifinal_2_review.csv
+korea_lcq_day1_match1,Korea Stage,Lcq Day 1 Match 1,LCQ,3,T1 vs ZAN Esports,30,3,korea_lcq_day1_match1_review.csv
+korea_playoff_grand_final,Korea Stage,Playoff Grand Final,Playoff,5,Team Falcons vs ZETA DIVISION,50,5,korea_playoff_grand_final_review.csv
+korea_playoff_quarterfinal_match_1,Korea Stage,Playoff Quarterfinal Match 1,Playoff,4,Team Falcons vs ZAN Esports,40,4,korea_playoff_quarterfinal_match_1_review.csv
+korea_playoff_quarterfinal_match_2,Korea Stage,Playoff Quarterfinal Match 2,Playoff,4,ONSIDE GAMING vs T1,40,4,korea_playoff_quarterfinal_match_2_review.csv
+korea_playoff_semifinal_match_1,Korea Stage,Playoff Semifinal Match 1,Playoff,6,T1 vs ZETA DIVISION,60,6,korea_playoff_semifinal_match_1_review.csv
+korea_playoff_semifinal_match_2,Korea Stage,Playoff Semifinal Match 2,Playoff,5,Crazy Raccoon vs Team Falcons,50,5,korea_playoff_semifinal_match_2_review.csv
+korea_playoff_third_place_match,Korea Stage,Playoff Third Place Match,Playoff,5,Crazy Raccoon vs T1,50,5,korea_playoff_third_place_match_review.csv
+korea_seeding_decider_match1,Korea Stage,Seeding Decider Match 1,Seeding Decider,4,ONSIDE GAMING vs ZETA DIVISION,40,4,korea_seeding_decider_match1_review.csv
+korea_seeding_decider_match2,Korea Stage,Seeding Decider Match 2,Seeding Decider,3,Crazy Raccoon vs Team Falcons,30,3,korea_seeding_decider_match2_review.csv
+korea_seeding_decider_match3,Korea Stage,Seeding Decider Match 3,Seeding Decider,4,Team Falcons vs ZETA DIVISION,40,4,korea_seeding_decider_match3_review.csv
+korea_seeding_decider_match4,Korea Stage,Seeding Decider Match 4,Seeding Decider,3,Crazy Raccoon vs ONSIDE GAMING,30,3,korea_seeding_decider_match4_review.csv
+korea_seeding_decider_match5,Korea Stage,Seeding Decider Match 5,Seeding Decider,3,Crazy Raccoon vs ZETA DIVISION,30,3,korea_seeding_decider_match5_review.csv
+korea_seeding_decider_match6,Korea Stage,Seeding Decider Match 6,Seeding Decider,3,ONSIDE GAMING vs Team Falcons,30,3,korea_seeding_decider_match6_review.csv
+korea_week1_day1_match2,Korea Stage,Week1 Day 1 Match 2,Regular Season,4,Crazy Raccoon vs ZETA DIVISION,40,4,korea_week1_day1_match2_review.csv
+korea_week1_day2_match1,Korea Stage,Week1 Day 2 Match 1,Regular Season,3,New Era vs T1,30,3,korea_week1_day2_match1_review.csv
+korea_week1_day2_match2,Korea Stage,Week1 Day 2 Match 2,Regular Season,3,Cheeseburger vs Team Falcons,30,3,korea_week1_day2_match2_review.csv
+korea_week1_day2_match3,Korea Stage,Week1 Day 2 Match 3,Regular Season,4,Crazy Raccoon vs ZAN Esports,40,4,korea_week1_day2_match3_review.csv
+korea_week1_day3_match2,Korea Stage,Week1 Day 3 Match 2,Regular Season,5,ONSIDE GAMING vs T1,50,5,korea_week1_day3_match2_review.csv
+korea_week1_day3_match3,Korea Stage,Week1 Day 3 Match 3,Regular Season,5,Team Falcons vs ZETA DIVISION,50,5,korea_week1_day3_match3_review.csv
+korea_week2_day1_match2,Korea Stage,Week2 Day 1 Match 2,Regular Season,3,Poker Face vs ZETA DIVISION,30,3,korea_week2_day1_match2_review.csv
+korea_week2_day1_match3,Korea Stage,Week2 Day 1 Match 3,Regular Season,5,Crazy Raccoon vs ONSIDE GAMING,50,5,korea_week2_day1_match3_review.csv
+korea_week2_day2_match1,Korea Stage,Week2 Day 2 Match 1,Regular Season,3,New Era vs Team Falcons,30,3,korea_week2_day2_match1_review.csv
+korea_week2_day2_match2,Korea Stage,Week2 Day 2 Match 2,Regular Season,3,Poker Face vs T1,30,3,korea_week2_day2_match2_review.csv
+korea_week2_day2_match3,Korea Stage,Week2 Day 2 Match 3,Regular Season,3,Cheeseburger vs Crazy Raccoon,30,3,korea_week2_day2_match3_review.csv
+korea_week2_day3_match2,Korea Stage,Week2 Day 3 Match 2,Regular Season,3,ZAN Esports vs ZETA DIVISION,30,3,korea_week2_day3_match2_review.csv
+korea_week2_day3_match3,Korea Stage,Week2 Day 3 Match 3,Regular Season,4,T1 vs Team Falcons,40,4,korea_week2_day3_match3_review.csv
+korea_week3_day1_match2,Korea Stage,Week3 Day 1 Match 2,Regular Season,3,Poker Face vs Team Falcons,30,3,korea_week3_day1_match2_review.csv
+korea_week3_day1_match3,Korea Stage,Week3 Day 1 Match 3,Regular Season,5,Crazy Raccoon vs T1,50,5,korea_week3_day1_match3_review.csv
+korea_week3_day2_match2,Korea Stage,Week3 Day 2 Match 2,Regular Season,5,ONSIDE GAMING vs ZETA DIVISION,50,5,korea_week3_day2_match2_review.csv
+korea_week3_day2_match3,Korea Stage,Week3 Day 2 Match 3,Regular Season,3,Cheeseburger vs T1,30,3,korea_week3_day2_match3_review.csv
+korea_week3_day3_match1,Korea Stage,Week3 Day 3 Match 1,Regular Season,3,Team Falcons vs ZAN Esports,30,3,korea_week3_day3_match1_review.csv
+korea_week3_day3_match2,Korea Stage,Week3 Day 3 Match 2,Regular Season,3,Crazy Raccoon vs Poker Face,30,3,korea_week3_day3_match2_review.csv
+korea_week3_day3_match3,Korea Stage,Week3 Day 3 Match 3,Regular Season,3,New Era vs ZETA DIVISION,30,3,korea_week3_day3_match3_review.csv
+korea_week4_day1_match2,Korea Stage,Week4 Day 1 Match 2,Regular Season,4,T1 vs ZETA DIVISION,40,4,korea_week4_day1_match2_review.csv
+korea_week4_day1_match3,Korea Stage,Week4 Day 1 Match 3,Regular Season,3,Crazy Raccoon vs New Era,30,3,korea_week4_day1_match3_review.csv
+korea_week4_day2_match1,Korea Stage,Week4 Day 2 Match 1,Regular Season,3,T1 vs ZAN Esports,30,3,korea_week4_day2_match1_review.csv
+korea_week4_day2_match2,Korea Stage,Week4 Day 2 Match 2,Regular Season,3,Cheeseburger vs ZETA DIVISION,30,3,korea_week4_day2_match2_review.csv
+korea_week4_day2_match3,Korea Stage,Week4 Day 2 Match 3,Regular Season,3,Crazy Raccoon vs Team Falcons,30,3,korea_week4_day2_match3_review.csv
+korea_week4_day3_match2,Korea Stage,Week4 Day 3 Match 2,Regular Season,5,ONSIDE GAMING vs Team Falcons,50,5,korea_week4_day3_match2_review.csv

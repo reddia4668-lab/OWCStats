@@ -1,0 +1,31 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_seeding_decider_match4,Seeding Decider Match 4,Seeding Decider,1,,Lijiang Tower,5:27,5.45,ONSIDE GAMING,Attack,Tank,1,1,0,4,4795,207,3598
+,,,,,,,,,ONSIDE GAMING,IRONY,Support,2,0,2,6,1985,5570,0
+,,,,,,,,,ONSIDE GAMING,Kilo,DPS,3,1,0,7,3683,0,999
+,,,,,,,,,ONSIDE GAMING,OPENER,Support,4,0,1,4,487,4294,0
+,,,,,,,,,ONSIDE GAMING,SP1NT,DPS,5,1,0,4,2761,74,0
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,10,11,1,1675,4160,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,16,0,0,5156,36,0
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,8,12,6,0,6060,132,3688
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,19,0,0,6505,0,658
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,11,16,1,2646,5452,0
+Korea Stage,korea_seeding_decider_match4,Seeding Decider Match 4,Seeding Decider,2,,Runasapi,10:25,10.4167,ONSIDE GAMING,Attack,Tank,1,7,7,6,8780,0,9036
+,,,,,,,,,ONSIDE GAMING,IRONY,Support,2,2,10,6,2010,16923,0
+,,,,,,,,,ONSIDE GAMING,Kilo,DPS,3,12,0,8,11219,914,0
+,,,,,,,,,ONSIDE GAMING,OPENER,Support,4,6,8,5,2305,8731,1919
+,,,,,,,,,ONSIDE GAMING,SP1NT,DPS,5,16,4,6,11074,0,0
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,12,15,3,3370,7523,1621
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,18,3,4,9820,0,0
+,,,,,,,,,Crazy Raccoon,MAX,Tank,8,19,12,5,10231,0,9557
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,25,0,4,13553,759,0
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,12,21,4,3610,16514,0
+Korea Stage,korea_seeding_decider_match4,Seeding Decider Match 4,Seeding Decider,3,,Blizzard World,14:28,14.4667,ONSIDE GAMING,Attack,Tank,1,14,5,11,13176,2011,16817
+,,,,,,,,,ONSIDE GAMING,IRONY,Support,2,3,7,12,2689,17163,1017
+,,,,,,,,,ONSIDE GAMING,Kilo,DPS,3,18,0,12,16586,1190,0
+,,,,,,,,,ONSIDE GAMING,OPENER,Support,4,4,12,11,4364,11245,2145
+,,,,,,,,,ONSIDE GAMING,SP1NT,DPS,5,12,2,10,8868,973,941
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,28,31,4,6020,8078,1891
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,38,0,5,11638,115,0
+,,,,,,,,,Crazy Raccoon,MAX,Tank,8,33,15,3,16079,494,16024
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,35,1,5,19444,1064,1007
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,16,34,5,4839,19417,0

@@ -1,0 +1,31 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_week2_day2_match1,Week2 Day 2 Match 1,Regular Season,1,,Oasis,6:46,6.7667,New Era,D0D0,DPS,1,7,0,7,5550,145,760
+,,,,,,,,,New Era,MCD,Support,2,4,5,6,1558,8432,0
+,,,,,,,,,New Era,perr,DPS,3,8,0,7,7442,515,0
+,,,,,,,,,New Era,Secret,Support,4,6,8,8,1327,4724,2665
+,,,,,,,,,New Era,SoLA,Tank,5,5,0,8,5595,0,4976
+,,,,,,,,,Team Falcons,Checkmate,DPS,6,20,4,3,5312,78,977
+,,,,,,,,,Team Falcons,ChiYo,Support,7,13,24,2,2810,5782,2793
+,,,,,,,,,Team Falcons,Fielder,Support,8,15,23,1,2823,8813,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,9,21,16,1,6842,0,5110
+,,,,,,,,,Team Falcons,MER1T,DPS,10,29,0,3,10439,734,0
+Korea Stage,korea_week2_day2_match1,Week2 Day 2 Match 1,Regular Season,2,,Havana,9:14,9.2333,New Era,D0D0,DPS,1,5,0,6,6538,117,1807
+,,,,,,,,,New Era,MCD,Support,2,2,4,7,5677,6138,116
+,,,,,,,,,New Era,perr,DPS,3,4,0,5,9264,515,0
+,,,,,,,,,New Era,Secret,Support,4,1,5,5,1913,9557,327
+,,,,,,,,,New Era,SoLA,Tank,5,3,0,5,5132,1873,13284
+,,,,,,,,,Team Falcons,Checkmate,DPS,6,18,0,1,8764,378,983
+,,,,,,,,,Team Falcons,ChiYo,Support,7,9,16,2,4167,8213,3372
+,,,,,,,,,Team Falcons,Fielder,Support,8,6,10,2,2375,10202,541
+,,,,,,,,,Team Falcons,Hanbin,Tank,9,12,3,1,4871,1840,20139
+,,,,,,,,,Team Falcons,MER1T,DPS,10,17,0,1,11996,345,0
+Korea Stage,korea_week2_day2_match1,Week2 Day 2 Match 1,Regular Season,3,,Midtown,9:07,9.1167,New Era,D0D0,DPS,1,5,3,7,6951,150,1147
+,,,,,,,,,New Era,MCD,Support,2,2,1,5,3676,6646,361
+,,,,,,,,,New Era,perr,DPS,3,5,0,4,9240,486,0
+,,,,,,,,,New Era,Secret,Support,4,1,4,6,2992,6787,0
+,,,,,,,,,New Era,SoLA,Tank,5,7,5,5,3903,1722,12759
+,,,,,,,,,Team Falcons,Checkmate,DPS,6,12,2,3,7238,8,4118
+,,,,,,,,,Team Falcons,ChiYo,Support,7,15,8,0,5066,6522,1091
+,,,,,,,,,Team Falcons,Fielder,Support,8,3,14,2,2892,10370,0
+,,,,,,,,,Team Falcons,Hanbin,Tank,9,19,7,0,6220,1779,15433
+,,,,,,,,,Team Falcons,MER1T,DPS,10,14,0,2,9212,101,28

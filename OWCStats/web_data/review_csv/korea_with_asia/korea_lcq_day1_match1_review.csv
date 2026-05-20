@@ -1,0 +1,31 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_lcq_day1_match1,Lcq Day 1 Match 1,LCQ,1,,Lijiang Tower,13:07,13.1167,T1,Bliss,Support,1,17,17,5,4419,6165,1361
+,,,,,,,,,T1,DONGHAK,Tank,2,29,10,5,13348,2261,9505
+,,,,,,,,,T1,Proud,DPS,3,25,0,7,15233,1107,0
+,,,,,,,,,T1,skewed,Support,4,17,30,4,6132,15456,0
+,,,,,,,,,T1,ZEST,DPS,5,27,2,5,12654,94,1439
+,,,,,,,,,ZAN Esports,A1IEN,DPS,6,15,0,10,13798,1270,0
+,,,,,,,,,ZAN Esports,Becky,DPS,7,21,4,8,13555,0,0
+,,,,,,,,,ZAN Esports,HEISER,Tank,8,17,5,9,9223,1182,15876
+,,,,,,,,,ZAN Esports,KIVIS,Support,9,7,12,9,5706,15564,0
+,,,,,,,,,ZAN Esports,YangJun,Support,10,10,14,6,4060,9139,2255
+Korea Stage,korea_lcq_day1_match1,Lcq Day 1 Match 1,LCQ,2,,Esperanca,6:37,6.6167,ZAN Esports,A1IEN,DPS,1,2,1,7,6454,1,827
+,,,,,,,,,ZAN Esports,Becky,DPS,2,2,0,6,2724,34,183
+,,,,,,,,,ZAN Esports,HEISER,Tank,3,3,1,7,3160,864,2579
+,,,,,,,,,ZAN Esports,KIVIS,Support,4,0,0,5,3881,3087,301
+,,,,,,,,,ZAN Esports,YangJun,Support,5,2,2,4,1298,3549,363
+,,,,,,,,,T1,Bliss,Support,6,7,18,0,667,3337,0
+,,,,,,,,,T1,DONGHAK,Tank,7,14,5,0,5114,1314,2755
+,,,,,,,,,T1,Proud,DPS,8,19,0,1,8423,0,748
+,,,,,,,,,T1,skewed,Support,9,13,9,2,4272,4047,315
+,,,,,,,,,T1,ZEST,DPS,10,20,0,1,6543,0,0
+Korea Stage,korea_lcq_day1_match1,Lcq Day 1 Match 1,LCQ,3,,Havana,6:07,6.1167,T1,Bliss,Support,1,11,12,0,1025,5020,0
+,,,,,,,,,T1,DONGHAK,Tank,2,11,7,3,4080,338,5505
+,,,,,,,,,T1,Proud,DPS,3,14,0,2,7753,0,684
+,,,,,,,,,T1,skewed,Support,4,7,9,2,2698,4484,499
+,,,,,,,,,T1,ZEST,DPS,5,12,1,2,3939,87,0
+,,,,,,,,,ZAN Esports,A1IEN,DPS,6,6,2,5,5869,0,765
+,,,,,,,,,ZAN Esports,Becky,DPS,7,4,0,5,4691,10,0
+,,,,,,,,,ZAN Esports,HEISER,Tank,8,3,0,6,3076,575,8772
+,,,,,,,,,ZAN Esports,KIVIS,Support,9,4,2,4,3126,4166,573
+,,,,,,,,,ZAN Esports,YangJun,Support,10,3,4,3,923,3474,0

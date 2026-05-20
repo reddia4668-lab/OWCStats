@@ -1,0 +1,51 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Korea Stage,korea_playoff_third_place_match,Playoff Third Place Match,Playoff,1,Playoff Third Place Match Game 1.png,Busan,9:34,9.5667,T1,Bliss,Support,1,10,14,5,1897,6071,0
+,,,,,,,,,T1,DONGHAK,Tank,2,13,1,6,7771,1199,4564
+,,,,,,,,,T1,Proud,DPS,3,17,2,8,12646,32,1182
+,,,,,,,,,T1,skewed,Support,4,7,6,6,4173,6551,710
+,,,,,,,,,T1,ZEST,DPS,5,15,0,4,6312,236,0
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,16,20,3,2277,6749,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,17,0,4,5883,225,0
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,8,20,8,4,8642,2134,6066
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,20,5,5,11391,472,1514
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,16,16,5,4185,8155,912
+Korea Stage,korea_playoff_third_place_match,Playoff Third Place Match,Playoff,2,Playoff Third Place Match Game 2.png,Havana,13:46,13.7667,Crazy Raccoon,CH0R0NG,Support,1,16,18,6,3074,11127,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,24,0,6,8000,56,0
+,,,,,,,,,Crazy Raccoon,MAX,Tank,3,26,12,4,13340,3730,21897
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,24,1,11,13623,223,2270
+,,,,,,,,,Crazy Raccoon,vigilante,Support,5,14,12,5,5801,11633,1554
+,,,,,,,,,T1,Bliss,Support,6,13,12,5,3072,9360,0
+,,,,,,,,,T1,Jasm1ne,Tank,7,20,9,6,11965,2414,24743
+,,,,,,,,,T1,Proud,DPS,8,18,3,11,15033,143,1463
+,,,,,,,,,T1,skewed,Support,9,13,13,9,6269,8892,870
+,,,,,,,,,T1,ZEST,DPS,10,19,0,7,9667,22,0
+Korea Stage,korea_playoff_third_place_match,Playoff Third Place Match,Playoff,3,Playoff Third Place Match Game 3.png,Numbani,15:58,15.9667,Crazy Raccoon,CH0R0NG,Support,1,13,16,6,2876,14922,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,19,0,9,11305,122,0
+,,,,,,,,,Crazy Raccoon,MAX,Tank,3,16,11,7,12512,144,12469
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,27,5,13,20768,209,2735
+,,,,,,,,,Crazy Raccoon,vigilante,Support,5,11,11,7,5790,13791,1163
+,,,,,,,,,T1,Bliss,Support,6,18,23,4,2326,12898,0
+,,,,,,,,,T1,Jasm1ne,Tank,7,20,10,10,10080,2760,14363
+,,,,,,,,,T1,Proud,DPS,8,27,3,10,19906,133,2633
+,,,,,,,,,T1,skewed,Support,9,15,18,8,5870,12063,1217
+,,,,,,,,,T1,ZEST,DPS,10,30,0,5,12885,111,0
+Korea Stage,korea_playoff_third_place_match,Playoff Third Place Match,Playoff,4,Playoff Third Place Match Game 4.png,Aatlis,14:10,14.1667,T1,Bliss,Support,1,17,16,5,5820,9971,2448
+,,,,,,,,,T1,DONGHAK,Tank,2,26,7,4,11801,2114,11989
+,,,,,,,,,T1,Proud,DPS,3,26,0,9,12821,0,0
+,,,,,,,,,T1,skewed,Support,4,16,26,4,7903,15692,0
+,,,,,,,,,T1,ZEST,DPS,5,25,0,2,9159,172,0
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,14,15,9,6769,6860,2011
+,,,,,,,,,Crazy Raccoon,LIP,DPS,7,13,0,10,12606,0,0
+,,,,,,,,,Crazy Raccoon,MAX,Tank,8,16,7,8,10004,3529,22639
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,17,0,10,9908,45,0
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,4,16,10,5343,12722,0
+Korea Stage,korea_playoff_third_place_match,Playoff Third Place Match,Playoff,5,Playoff Third Place Match Game 5.png,Runasapi,5:30,5.5,Crazy Raccoon,CH0R0NG,Support,1,10,7,1,2457,4024,1166
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,13,5,2,5192,0,0
+,,,,,,,,,Crazy Raccoon,MAX,Tank,3,14,4,0,6560,487,2300
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,12,0,1,6147,393,0
+,,,,,,,,,Crazy Raccoon,vigilante,Support,5,7,12,1,1209,8123,0
+,,,,,,,,,T1,Bliss,Support,6,3,1,2,2030,3230,1444
+,,,,,,,,,T1,DONGHAK,Tank,7,2,1,4,2905,1135,10092
+,,,,,,,,,T1,Proud,DPS,8,2,0,4,6843,257,0
+,,,,,,,,,T1,skewed,Support,9,1,3,3,2737,7367,0
+,,,,,,,,,T1,ZEST,DPS,10,1,0,5,4195,0,20

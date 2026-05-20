@@ -1,0 +1,31 @@
+﻿Event,MatchId,Match,Phase,Game,Source,Map,Elapsed,Minutes,Team,Player,Role,Row,E,A,D,DMG,H,MIT
+Asia Stage,asia_playoff_lower_bracket_final,Playoff Lower Bracket Final,Playoff,1,Lower Bracket Final Game 1.png,Lijiang Tower,12:54,12.9,Crazy Raccoon,CH0R0NG,Support,1,15,17,6,5379,10873,0
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,2,29,0,6,16379,2414,0
+,,,,,,,,,Crazy Raccoon,JunBin,Tank,3,30,13,7,16018,3418,8873
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,4,20,3,9,14882,695,1732
+,,,,,,,,,Crazy Raccoon,vigilante,Support,5,15,29,8,5208,17350,0
+,,,,,,,,,T1,Bliss,Support,6,21,13,6,5500,10320,0
+,,,,,,,,,T1,DONGHAK,Tank,7,19,12,10,18737,2410,10526
+,,,,,,,,,T1,Proud,DPS,8,22,4,9,18407,428,1600
+,,,,,,,,,T1,skewed,Support,9,13,21,9,5816,13805,586
+,,,,,,,,,T1,ZEST,DPS,10,25,0,8,12987,1452,0
+Asia Stage,asia_playoff_lower_bracket_final,Playoff Lower Bracket Final,Playoff,2,Lower Bracket Final Game 2.png,Aatlis,8:20,8.3333,T1,Bliss,Support,1,1,8,4,624,5931,0
+,,,,,,,,,T1,DONGHAK,Tank,2,11,2,1,5955,1619,3698
+,,,,,,,,,T1,Proud,DPS,3,10,1,4,9673,28,888
+,,,,,,,,,T1,skewed,Support,4,3,7,5,3665,6247,0
+,,,,,,,,,T1,ZEST,DPS,5,11,0,7,4287,311,371
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,7,8,4,2225,3520,505
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,12,0,3,7709,320,0
+,,,,,,,,,Crazy Raccoon,MAX,Tank,8,12,9,1,6115,2000,12672
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,15,2,4,10072,0,411
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,7,15,4,2726,8759,0
+Asia Stage,asia_playoff_lower_bracket_final,Playoff Lower Bracket Final,Playoff,3,Lower Bracket Final Game 3.png,Watchpoint: Gibraltar,13:35,13.5833,T1,Bliss,Support,1,8,11,12,5810,9191,1965
+,,,,,,,,,T1,DONGHAK,Tank,2,13,6,6,11437,1236,10818
+,,,,,,,,,T1,Proud,DPS,3,13,0,13,13334,238,2
+,,,,,,,,,T1,skewed,Support,4,7,14,8,5825,13034,0
+,,,,,,,,,T1,ZEST,DPS,5,13,2,8,10383,94,1283
+,,,,,,,,,Crazy Raccoon,CH0R0NG,Support,6,14,20,6,6343,9829,3000
+,,,,,,,,,Crazy Raccoon,HeeSang,DPS,7,28,2,4,10435,107,933
+,,,,,,,,,Crazy Raccoon,MAX,Tank,8,31,15,1,11741,2039,15828
+,,,,,,,,,Crazy Raccoon,Stalk3r,DPS,9,32,1,6,15394,313,175
+,,,,,,,,,Crazy Raccoon,vigilante,Support,10,14,36,2,4411,20878,0

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "regions": [
+    "Asia",
+    "EMEA",
+    "NA"
+  ],
+  "events": [
+    "OWCS Asia 2026 Stage 1",
+    "OWCS EMEA 2026 Stage 1",
+    "OWCS Korea 2026 Stage 1",
+    "OWCS NA 2026 Stage 1"
+  ],
+  "counts": {
+    "player_game_rows": 3440,
+    "teams": 25,
+    "players": 142
+  },
+  "files": {
+    "player_game_stats": "player_game_stats.csv",
+    "korea_review_csv": "review_csv/korea_with_asia",
+    "emea_review_csv": "review_csv/emea",
+    "na_review_csv": "review_csv/na"
+  }
+}

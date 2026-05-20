@@ -1,0 +1,22 @@
+﻿MatchId,Match,Phase,ReviewFile,Games,Teams,PlayerRows,CleanedRows,ReviewCsv
+emea_owcs_emea_2026_playoff_grand_final,Playoff Grand Final,Playoff,OWCS_EMEA_2026_PLAYOFF_GRAND_FINAL_STATS_REVIEW.md,4,Twisted Minds vs Virtus.pro,40,11,playoff_grand_final_review.csv
+emea_owcs_emea_2026_playoff_lower_bracket_final,Playoff Lower Bracket Final,Playoff,OWCS_EMEA_2026_PLAYOFF_LOWER_BRACKET_FINAL_STATS_REVIEW.md,3,Geekay Esports vs Virtus.pro,30,0,playoff_lower_bracket_final_review.csv
+emea_owcs_emea_2026_playoff_lower_bracket_semifinal,Playoff Lower Bracket Semifinal,Playoff,OWCS_EMEA_2026_PLAYOFF_LOWER_BRACKET_SEMIFINAL_STATS_REVIEW.md,3,Al Qadsiah vs Virtus.pro,30,3,playoff_lower_bracket_semifinal_review.csv
+emea_owcs_emea_2026_playoff_upper_bracket_final,Playoff Upper Bracket Final,Playoff,OWCS_EMEA_2026_PLAYOFF_UPPER_BRACKET_FINAL_STATS_REVIEW.md,3,Geekay Esports vs Twisted Minds,30,0,playoff_upper_bracket_final_review.csv
+emea_owcs_emea_2026_playoff_upper_bracket_semifinal_match_1,Playoff Upper Bracket Semifinal Match 1,Playoff,OWCS_EMEA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_1_STATS_REVIEW.md,3,Al Qadsiah vs Twisted Minds,30,2,playoff_upper_bracket_semifinal_match_1_review.csv
+emea_owcs_emea_2026_playoff_upper_bracket_semifinal_match_2,Playoff Upper Bracket Semifinal Match 2,Playoff,OWCS_EMEA_2026_PLAYOFF_UPPER_BRACKET_SEMIFINAL_MATCH_2_STATS_REVIEW.md,5,Geekay Esports vs Virtus.pro,50,0,playoff_upper_bracket_semifinal_match_2_review.csv
+emea_owcs_emea_2026_week1_day1_match1,Week 1 Day 1 Match 1,Week 1,OWCS_EMEA_2026_WEEK1_DAY1_MATCH1_STATS_REVIEW.md,4,Al Qadsiah vs Virtus.pro,40,4,week_1_day_1_match_1_review.csv
+emea_owcs_emea_2026_week1_day1_match2,Week 1 Day 1 Match 2,Week 1,OWCS_EMEA_2026_WEEK1_DAY1_MATCH2_STATS_REVIEW.md,3,Team Peps vs Twisted Minds,30,1,week_1_day_1_match_2_review.csv
+emea_owcs_emea_2026_week1_day2_match1,Week 1 Day 2 Match 1,Week 1,OWCS_EMEA_2026_WEEK1_DAY2_MATCH1_STATS_REVIEW.md,3,Geekay Esports vs Twisted Minds,30,1,week_1_day_2_match_1_review.csv
+emea_owcs_emea_2026_week1_day2_match2,Week 1 Day 2 Match 2,Week 1,OWCS_EMEA_2026_WEEK1_DAY2_MATCH2_STATS_REVIEW.md,3,Anyone's Legend vs Virtus.pro,30,11,week_1_day_2_match_2_review.csv
+emea_owcs_emea_2026_week1_day2_match3,Week 1 Day 2 Match 3,Week 1,OWCS_EMEA_2026_WEEK1_DAY2_MATCH3_STATS_REVIEW.md,4,Al Qadsiah vs Team Peps,40,11,week_1_day_2_match_3_review.csv
+emea_owcs_emea_2026_week2_day1_match1,Week 2 Day 1 Match 1,Week 2,OWCS_EMEA_2026_WEEK2_DAY1_MATCH1_STATS_REVIEW.md,5,Al Qadsiah vs Geekay Esports,50,3,week_2_day_1_match_1_review.csv
+emea_owcs_emea_2026_week2_day1_match2,Week 2 Day 1 Match 2,Week 2,OWCS_EMEA_2026_WEEK2_DAY1_MATCH2_STATS_REVIEW.md,3,Anyone's Legend vs Twisted Minds,30,5,week_2_day_1_match_2_review.csv
+emea_owcs_emea_2026_week2_day1_match3,Week 2 Day 1 Match 3,Week 2,OWCS_EMEA_2026_WEEK2_DAY1_MATCH3_STATS_REVIEW.md,3,Team Peps vs Virtus.pro,30,2,week_2_day_1_match_3_review.csv
+emea_owcs_emea_2026_week2_day2_match1,Week 2 Day 2 Match 1,Week 2,OWCS_EMEA_2026_WEEK2_DAY2_MATCH1_STATS_REVIEW.md,3,Geekay Esports vs Team Peps,30,1,week_2_day_2_match_1_review.csv
+emea_owcs_emea_2026_week2_day2_match2,Week 2 Day 2 Match 2,Week 2,OWCS_EMEA_2026_WEEK2_DAY2_MATCH2_STATS_REVIEW.md,2,Al Qadsiah vs Anyone's Legend,20,4,week_2_day_2_match_2_review.csv
+emea_owcs_emea_2026_week3_day1_match1,Week 3 Day 1 Match 1,Week 3,OWCS_EMEA_2026_WEEK3_DAY1_MATCH1_STATS_REVIEW.md,3,Al Qadsiah vs Twisted Minds,30,0,week_3_day_1_match_1_review.csv
+emea_owcs_emea_2026_week3_day1_match2,Week 3 Day 1 Match 2,Week 3,OWCS_EMEA_2026_WEEK3_DAY1_MATCH2_STATS_REVIEW.md,5,Anyone's Legend vs Team Peps,50,0,week_3_day_1_match_2_review.csv
+emea_owcs_emea_2026_week3_day1_match3,Week 3 Day 1 Match 3,Week 3,OWCS_EMEA_2026_WEEK3_DAY1_MATCH3_STATS_REVIEW.md,4,Geekay Esports vs Virtus.pro,40,1,week_3_day_1_match_3_review.csv
+emea_owcs_emea_2026_week3_day2_match1,Week 3 Day 2 Match 1,Week 3,OWCS_EMEA_2026_WEEK3_DAY2_MATCH1_STATS_REVIEW.md,3,Twisted Minds vs Virtus.pro,30,2,week_3_day_2_match_1_review.csv
+emea_owcs_emea_2026_week3_day2_match2,Week 3 Day 2 Match 2,Week 3,OWCS_EMEA_2026_WEEK3_DAY2_MATCH2_STATS_REVIEW.md,5,Anyone's Legend vs Geekay Esports,50,13,week_3_day_2_match_2_review.csv
