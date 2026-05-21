@@ -1,0 +1,507 @@
+﻿region,event,team,map_mode,hero,bans_made,bans_received,initial_bans_made,follow_up_bans_made,initial_bans_received,follow_up_bans_received
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,Emre,2,1,1,1,1,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,Symmetra,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,Lucio,1,1,0,1,0,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,Ana,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,Jetpack Cat,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,Pharah,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,Vendetta,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,Zarya,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,Bastion,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,Cassidy,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,D.Va,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,Illari,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,Mauga,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,Orisa,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,Ramattra,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Control,Roadhog,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Escort,Mauga,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Escort,Hazard,1,2,0,1,1,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Escort,Ana,1,1,0,1,0,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Escort,D.Va,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Escort,Illari,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Escort,Lucio,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Escort,Wuyang,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Escort,Pharah,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Escort,Vendetta,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Flashpoint,Mauga,1,2,1,0,1,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Flashpoint,Sojourn,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Flashpoint,Tracer,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Flashpoint,Zarya,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Flashpoint,Baptiste,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Flashpoint,Emre,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Hybrid,Kiriko,2,1,2,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Hybrid,Emre,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Hybrid,Hazard,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Hybrid,Jetpack Cat,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Hybrid,Wuyang,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Hybrid,D.Va,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Hybrid,Lucio,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Hybrid,Tracer,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Hybrid,Vendetta,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Hybrid,Winston,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Push,Symmetra,1,1,1,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Push,Jetpack Cat,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Push,Kiriko,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Push,Reaper,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Push,Zarya,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,Cheeseburger,Push,Orisa,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Control,Ana,3,1,1,2,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Control,D.Va,3,0,3,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Control,Emre,2,2,2,0,1,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Control,Wrecking Ball,1,3,0,1,2,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Control,Wuyang,1,1,1,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Control,Zarya,1,1,1,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Control,Lucio,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Control,Roadhog,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Control,Pharah,0,2,0,0,0,2
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Control,Bastion,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Control,Reaper,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Control,Sojourn,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Escort,Mei,2,1,1,1,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Escort,Vendetta,2,1,0,2,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Escort,Kiriko,2,0,0,2,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Escort,Ana,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Escort,Illari,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Escort,Moira,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Escort,Pharah,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Escort,Symmetra,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Escort,Wuyang,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Escort,Zarya,0,5,0,0,2,3
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Escort,Genji,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Escort,Lucio,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Escort,Sigma,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Escort,Tracer,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Escort,Winston,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Flashpoint,Cassidy,2,1,1,1,1,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Flashpoint,Kiriko,1,2,0,1,2,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Flashpoint,D.Va,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Flashpoint,Doomfist,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Flashpoint,Jetpack Cat,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Flashpoint,Mauga,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Flashpoint,Symmetra,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Flashpoint,Tracer,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Flashpoint,Ana,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Flashpoint,Lucio,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Flashpoint,Sojourn,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Flashpoint,Vendetta,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Flashpoint,Winston,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Flashpoint,Zarya,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Hybrid,Hazard,2,0,0,2,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Hybrid,Roadhog,1,1,0,1,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Hybrid,Ana,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Hybrid,Brigitte,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Hybrid,Emre,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Hybrid,Illari,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Hybrid,Sojourn,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Hybrid,Symmetra,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Hybrid,D.Va,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Hybrid,Jetpack Cat,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Hybrid,Lucio,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Hybrid,Mei,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Hybrid,Ramattra,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Hybrid,Tracer,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Hybrid,Winston,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Push,Hazard,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Push,Brigitte,1,1,0,1,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Push,D.Va,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Push,Kiriko,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Push,Ramattra,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Push,Bastion,0,2,0,0,2,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Push,Jetpack Cat,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Push,Winston,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Crazy Raccoon,Push,Zarya,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Control,Lucio,2,0,2,0,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Control,Zarya,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Control,Ana,1,1,0,1,1,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Control,D.Va,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Control,Jetpack Cat,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Control,Ramattra,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Control,Juno,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Control,Brigitte,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Control,Emre,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Control,Orisa,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Control,Roadhog,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Control,Torbjorn,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Escort,Wuyang,2,0,2,0,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Escort,Kiriko,1,1,1,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Escort,Illari,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Escort,Lucio,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Escort,Tracer,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Escort,Winston,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Escort,Anran,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Escort,Domina,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Escort,Hazard,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Escort,Moira,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Escort,Vendetta,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Escort,Widowmaker,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Flashpoint,Lucio,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Flashpoint,Symmetra,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Flashpoint,Cassidy,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Flashpoint,Mizuki,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Hybrid,Kiriko,4,0,4,0,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Hybrid,Vendetta,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Hybrid,Brigitte,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Hybrid,Cassidy,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Hybrid,D.Va,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Hybrid,Emre,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Hybrid,Zarya,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Push,Hazard,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Push,Tracer,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,New Era,Push,Lucio,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,New Era,Push,Mizuki,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Control,D.Va,2,2,0,2,2,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Control,Zarya,1,4,1,0,2,2
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Control,Bastion,1,1,1,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Control,Cassidy,1,1,1,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Control,Pharah,1,1,0,1,1,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Control,Ana,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Control,Brigitte,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Control,Juno,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Control,Reaper,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Control,Sojourn,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Control,Tracer,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Control,Wrecking Ball,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Control,Emre,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Control,Lucio,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Control,Vendetta,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Ana,2,1,1,1,1,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Symmetra,1,1,1,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Wuyang,1,1,0,1,1,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Domina,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Mauga,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Mei,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Orisa,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Winston,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Zarya,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Brigitte,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Hazard,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Jetpack Cat,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Lucio,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Pharah,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Sigma,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Escort,Vendetta,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Flashpoint,Mauga,2,1,1,1,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Flashpoint,Mei,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Flashpoint,Sojourn,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Flashpoint,D.Va,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Flashpoint,Kiriko,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Flashpoint,Tracer,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Hybrid,Jetpack Cat,3,0,2,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Hybrid,Zarya,2,1,1,1,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Hybrid,Illari,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Hybrid,Juno,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Hybrid,Lucio,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Hybrid,Mercy,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Hybrid,Ramattra,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Hybrid,Vendetta,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Hybrid,D.Va,0,2,0,0,2,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Hybrid,Kiriko,0,2,0,0,2,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Hybrid,Symmetra,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Hybrid,Ana,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Hybrid,Emre,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Hybrid,Hazard,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Hybrid,Pharah,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Push,Bastion,2,1,2,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Push,Brigitte,1,1,0,1,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Push,Kiriko,1,1,1,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Push,Zarya,1,1,1,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Push,Juno,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Push,Lucio,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Push,Symmetra,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Push,Vendetta,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Push,Wuyang,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Push,Hazard,0,3,0,0,1,2
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Push,Ana,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Push,Emre,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ONSIDE GAMING,Push,Ramattra,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Control,Emre,3,0,1,2,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Control,D.Va,2,1,1,1,1,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Control,Pharah,1,1,0,1,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Control,Mauga,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Control,Orisa,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Control,Sojourn,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Control,Jetpack Cat,0,2,0,0,2,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Control,Hazard,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Control,Lucio,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Control,Mercy,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Control,Symmetra,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Control,Zarya,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Escort,Hazard,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Escort,Illari,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Escort,Kiriko,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Escort,Pharah,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Escort,Vendetta,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Escort,Ana,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Escort,Bastion,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Escort,Mauga,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Escort,Wuyang,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Escort,Zarya,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Flashpoint,Kiriko,1,1,1,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Flashpoint,Orisa,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Flashpoint,Zarya,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Flashpoint,Mauga,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Flashpoint,Vendetta,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Hybrid,Tracer,3,0,2,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Hybrid,Cassidy,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Hybrid,D.Va,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Hybrid,Doomfist,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Hybrid,Kiriko,0,2,0,0,2,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Hybrid,Hazard,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Hybrid,Lifeweaver,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Hybrid,Pharah,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Hybrid,Wuyang,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Push,Zarya,2,0,2,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Push,Symmetra,1,1,0,1,1,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Push,Ana,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Push,Orisa,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Push,D.Va,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Push,Jetpack Cat,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Push,Reaper,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Poker Face,Push,Vendetta,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,T1,Control,Pharah,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Control,Wrecking Ball,1,3,0,1,1,2
+Korea,OWCS Korea 2026 Stage 1,T1,Control,Emre,1,2,1,0,1,1
+Korea,OWCS Korea 2026 Stage 1,T1,Control,Bastion,1,1,0,1,0,1
+Korea,OWCS Korea 2026 Stage 1,T1,Control,Cassidy,1,1,1,0,1,0
+Korea,OWCS Korea 2026 Stage 1,T1,Control,Ana,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Control,Brigitte,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Control,Hazard,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Control,Mauga,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Control,Mercy,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Control,Zarya,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Control,Lucio,0,2,0,0,2,0
+Korea,OWCS Korea 2026 Stage 1,T1,Control,D.Va,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,T1,Control,Jetpack Cat,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,T1,Escort,Zarya,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Escort,Ana,1,1,0,1,1,0
+Korea,OWCS Korea 2026 Stage 1,T1,Escort,D.Va,1,1,0,1,1,0
+Korea,OWCS Korea 2026 Stage 1,T1,Escort,Genji,1,1,1,0,1,0
+Korea,OWCS Korea 2026 Stage 1,T1,Escort,Bastion,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Escort,Cassidy,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Escort,Illari,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Escort,Jetpack Cat,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Escort,Vendetta,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Escort,Kiriko,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,T1,Escort,Mauga,0,2,0,0,2,0
+Korea,OWCS Korea 2026 Stage 1,T1,Escort,Wuyang,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,T1,Escort,Mei,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,T1,Flashpoint,Tracer,1,1,1,0,0,1
+Korea,OWCS Korea 2026 Stage 1,T1,Flashpoint,Cassidy,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Flashpoint,Illari,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Flashpoint,Kiriko,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Flashpoint,Mauga,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Flashpoint,Mizuki,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Flashpoint,Vendetta,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Flashpoint,Doomfist,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,T1,Flashpoint,Hazard,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,T1,Flashpoint,Jetpack Cat,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,T1,Flashpoint,Sojourn,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,T1,Flashpoint,Symmetra,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,Zarya,2,1,1,1,1,0
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,Winston,2,0,0,2,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,Ana,1,1,0,1,1,0
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,Mei,1,1,1,0,0,1
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,D.Va,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,Illari,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,Lucio,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,Pharah,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,Symmetra,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,Mercy,0,2,0,0,2,0
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,Doomfist,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,Hazard,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,Kiriko,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,Mauga,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,Roadhog,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,T1,Hybrid,Sojourn,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,T1,Push,Jetpack Cat,2,0,2,0,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Push,Vendetta,2,0,0,2,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Push,Zarya,1,2,0,1,2,0
+Korea,OWCS Korea 2026 Stage 1,T1,Push,Emre,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Push,Kiriko,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,T1,Push,Brigitte,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,T1,Push,Hazard,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,T1,Push,Lucio,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,T1,Push,Symmetra,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Wrecking Ball,3,0,3,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Jetpack Cat,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Pharah,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Zarya,2,0,0,2,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Brigitte,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Emre,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Hazard,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Illari,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Torbjorn,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Bastion,0,3,0,0,2,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,D.Va,0,3,0,0,1,2
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Ana,0,2,0,0,0,2
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Symmetra,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Domina,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Juno,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Lucio,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Control,Mauga,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Escort,Ana,2,2,0,2,1,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Escort,Sigma,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Escort,Wuyang,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Escort,Zarya,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Escort,Illari,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Escort,Tracer,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Escort,Vendetta,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Escort,Widowmaker,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Escort,Winston,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Escort,D.Va,0,4,0,0,3,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Escort,Kiriko,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Escort,Symmetra,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Escort,Baptiste,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Escort,Mei,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Escort,Reaper,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Flashpoint,Ana,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Flashpoint,Baptiste,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Flashpoint,Lifeweaver,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Flashpoint,Vendetta,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Flashpoint,D.Va,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Flashpoint,Orisa,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Flashpoint,Tracer,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Flashpoint,Zarya,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Ana,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Pharah,2,0,0,2,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Brigitte,1,1,1,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Ramattra,1,1,1,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Vendetta,1,1,0,1,0,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Illari,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Lifeweaver,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Mercy,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Roadhog,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Zarya,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Jetpack Cat,0,2,0,0,2,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Symmetra,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,D.Va,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Kiriko,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Sojourn,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Tracer,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Hybrid,Winston,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,Baptiste,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,Bastion,2,0,2,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,Ana,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,Brigitte,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,Hazard,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,Pharah,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,Tracer,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,Winston,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,Kiriko,0,2,0,0,2,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,Zarya,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,D.Va,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,Jetpack Cat,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,Mauga,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,Symmetra,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,Vendetta,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,Team Falcons,Push,Wuyang,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Control,Bastion,3,0,2,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Control,Juno,2,0,2,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Control,Emre,1,1,0,1,1,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Control,Ana,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Control,Jetpack Cat,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Control,Orisa,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Control,Wrecking Ball,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Control,Wuyang,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Control,Hazard,0,3,0,0,1,2
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Control,Zarya,0,3,0,0,1,2
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Control,Lucio,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Control,Pharah,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Control,Sojourn,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Control,Vendetta,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Escort,Ana,3,1,3,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Escort,Hazard,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Escort,Illari,1,2,0,1,1,1
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Escort,Kiriko,1,1,0,1,1,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Escort,Sigma,1,1,1,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Escort,Baptiste,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Escort,Bastion,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Escort,Genji,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Escort,Vendetta,0,2,0,0,0,2
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Escort,Cassidy,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Escort,D.Va,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Escort,Orisa,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Escort,Tracer,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Flashpoint,Tracer,2,0,2,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Flashpoint,D.Va,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Flashpoint,Emre,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Flashpoint,Kiriko,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Flashpoint,Lifeweaver,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Flashpoint,Mauga,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Flashpoint,Mei,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Hybrid,D.Va,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Hybrid,Jetpack Cat,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Hybrid,Symmetra,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Hybrid,Juno,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Hybrid,Pharah,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Hybrid,Sojourn,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Push,Zarya,2,1,1,1,0,1
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Push,Brigitte,1,1,0,1,0,1
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Push,Mauga,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Push,Mizuki,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Push,Symmetra,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Push,Baptiste,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Push,Hazard,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Push,Kiriko,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZAN Esports,Push,Vendetta,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Lucio,3,0,2,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Bastion,2,0,0,2,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Hazard,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Cassidy,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Domina,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Roadhog,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Symmetra,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Vendetta,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Zarya,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Ana,0,4,0,0,4,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Brigitte,0,2,0,0,2,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Jetpack Cat,0,2,0,0,0,2
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Pharah,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Emre,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Tracer,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Wrecking Ball,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Control,Wuyang,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Escort,D.Va,4,0,4,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Escort,Zarya,2,1,0,2,0,1
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Escort,Ana,1,4,0,1,2,2
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Escort,Anran,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Escort,Brigitte,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Escort,Kiriko,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Escort,Reaper,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Escort,Symmetra,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Escort,Vendetta,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Escort,Illari,0,5,0,0,4,1
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Escort,Winston,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Escort,Bastion,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Flashpoint,Kiriko,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Flashpoint,Doomfist,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Flashpoint,Hazard,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Flashpoint,Winston,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Flashpoint,Tracer,0,2,0,0,2,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Flashpoint,Cassidy,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Flashpoint,Illari,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Flashpoint,Symmetra,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Hybrid,D.Va,4,0,4,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Hybrid,Sojourn,2,0,1,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Hybrid,Kiriko,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Hybrid,Mauga,1,0,1,0,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Hybrid,Mei,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Hybrid,Symmetra,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Hybrid,Winston,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Hybrid,Illari,0,4,0,0,1,3
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Hybrid,Ana,0,2,0,0,0,2
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Hybrid,Jetpack Cat,0,2,0,0,1,1
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Hybrid,Zarya,0,2,0,0,2,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Hybrid,Vendetta,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Push,Zarya,3,0,1,2,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Push,Jetpack Cat,1,1,0,1,1,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Push,D.Va,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Push,Hazard,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Push,Lucio,1,0,0,1,0,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Push,Tracer,0,2,0,0,2,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Push,Ana,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Push,Baptiste,0,1,0,0,0,1
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Push,Bastion,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Push,Juno,0,1,0,0,1,0
+Korea,OWCS Korea 2026 Stage 1,ZETA DIVISION,Push,Pharah,0,1,0,0,1,0

@@ -1,0 +1,31 @@
+﻿region,event,team,map_mode,bans_made,bans_received,initial_bans_made,follow_up_bans_made,initial_bans_received,follow_up_bans_received
+EMEA,OWCS EMEA 2026 Stage 1,Al Qadsiah,Control,7,7,5,2,2,5
+EMEA,OWCS EMEA 2026 Stage 1,Al Qadsiah,Escort,5,5,4,1,1,4
+EMEA,OWCS EMEA 2026 Stage 1,Al Qadsiah,Flashpoint,4,4,3,1,1,3
+EMEA,OWCS EMEA 2026 Stage 1,Al Qadsiah,Hybrid,4,4,2,2,2,2
+EMEA,OWCS EMEA 2026 Stage 1,Al Qadsiah,Push,6,6,3,3,3,3
+EMEA,OWCS EMEA 2026 Stage 1,Anyone's Legend,Control,5,5,3,2,2,3
+EMEA,OWCS EMEA 2026 Stage 1,Anyone's Legend,Escort,3,3,2,1,1,2
+EMEA,OWCS EMEA 2026 Stage 1,Anyone's Legend,Flashpoint,3,3,1,2,2,1
+EMEA,OWCS EMEA 2026 Stage 1,Anyone's Legend,Hybrid,4,4,3,1,1,3
+EMEA,OWCS EMEA 2026 Stage 1,Anyone's Legend,Push,4,4,2,2,2,2
+EMEA,OWCS EMEA 2026 Stage 1,Geekay Esports,Control,8,8,5,3,3,5
+EMEA,OWCS EMEA 2026 Stage 1,Geekay Esports,Escort,6,6,4,2,2,4
+EMEA,OWCS EMEA 2026 Stage 1,Geekay Esports,Flashpoint,7,7,4,3,3,4
+EMEA,OWCS EMEA 2026 Stage 1,Geekay Esports,Hybrid,4,4,1,3,3,1
+EMEA,OWCS EMEA 2026 Stage 1,Geekay Esports,Push,7,7,6,1,1,6
+EMEA,OWCS EMEA 2026 Stage 1,Team Peps,Control,5,5,3,2,2,3
+EMEA,OWCS EMEA 2026 Stage 1,Team Peps,Escort,2,2,1,1,1,1
+EMEA,OWCS EMEA 2026 Stage 1,Team Peps,Flashpoint,3,3,3,0,0,3
+EMEA,OWCS EMEA 2026 Stage 1,Team Peps,Hybrid,5,5,3,2,2,3
+EMEA,OWCS EMEA 2026 Stage 1,Team Peps,Push,4,4,3,1,1,3
+EMEA,OWCS EMEA 2026 Stage 1,Twisted Minds,Control,8,8,0,8,8,0
+EMEA,OWCS EMEA 2026 Stage 1,Twisted Minds,Escort,5,5,0,5,5,0
+EMEA,OWCS EMEA 2026 Stage 1,Twisted Minds,Flashpoint,4,4,1,3,3,1
+EMEA,OWCS EMEA 2026 Stage 1,Twisted Minds,Hybrid,2,2,0,2,2,0
+EMEA,OWCS EMEA 2026 Stage 1,Twisted Minds,Push,7,7,0,7,7,0
+EMEA,OWCS EMEA 2026 Stage 1,Virtus.pro,Control,9,9,5,4,4,5
+EMEA,OWCS EMEA 2026 Stage 1,Virtus.pro,Escort,7,7,3,4,4,3
+EMEA,OWCS EMEA 2026 Stage 1,Virtus.pro,Flashpoint,5,5,1,4,4,1
+EMEA,OWCS EMEA 2026 Stage 1,Virtus.pro,Hybrid,5,5,3,2,2,3
+EMEA,OWCS EMEA 2026 Stage 1,Virtus.pro,Push,8,8,4,4,4,4
